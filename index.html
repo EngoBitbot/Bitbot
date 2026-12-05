@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f14">
+<title>Paper-Trade live</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#0b0f14;color:#e8edf3;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .wrap{max-width:480px;margin:0 auto;padding:16px 16px 40px}
+  .top{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:#8d99a8}
+  .live{display:flex;align-items:center;gap:8px;font-weight:600}
+  .dot{width:12px;height:12px;border-radius:50%;background:#e0a82e}
+  .live.on .dot{background:#2ecc71;animation:p 1.4s infinite}
+  .live.on{color:#2ecc71}.live.off{color:#e0a82e}
+  @keyframes p{0%{box-shadow:0 0 0 0 rgba(46,204,113,.7)}100%{box-shadow:0 0 0 10px rgba(46,204,113,0)}}
+  .card{background:#141b24;border-radius:20px;padding:18px 20px;margin-top:14px}
+  .label{font-size:15px;color:#8d99a8;margin-bottom:4px}
+  .coin{font-size:20px;font-weight:700}
+  .tag{display:inline-block;font-size:14px;font-weight:700;padding:3px 10px;border-radius:99px;margin-left:8px;vertical-align:middle}
+  .tag.short{background:#3a1d22;color:#ff6b6b}.tag.long{background:#173323;color:#2ecc71}
+  .price{font-size:46px;font-weight:800;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+  .pnl{font-size:60px;font-weight:800;letter-spacing:-2px;font-variant-numeric:tabular-nums;line-height:1.05}
+  .pos{color:#2ecc71}.neg{color:#ff5252}.neu{color:#e8edf3}
+  .sub{font-size:16px;color:#8d99a8;margin-top:6px}
+  .row{display:flex;gap:12px;margin-top:14px}
+  .row .card{flex:1;margin-top:0;padding:14px 16px}
+  .big{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}
+  .bar{position:relative;height:10px;background:#263140;border-radius:6px;margin:58px 6px 52px}
+  .zone{position:absolute;top:0;height:100%}
+  .zg{background:rgba(46,204,113,.55)}.zr{background:rgba(255,82,82,.55)}
+  .mk{position:absolute;top:-8px;width:3px;height:26px;background:#cfd8e3;transform:translateX(-50%);border-radius:2px}
+  .mk span{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:13px;line-height:1.2;text-align:center;color:#cfd8e3}
+  .mk.up span{bottom:32px}.mk.dn span{top:32px}
+  .mk.stop{background:#ff5252}.mk.stop span{color:#ff7b7b}
+  .mk.tgt{background:#2ecc71}.mk.tgt span{color:#5fe398}
+  .now{position:absolute;top:-7px;width:24px;height:24px;border-radius:50%;background:#fff;border:4px solid #4da3ff;transform:translateX(-50%);transition:left .4s ease;z-index:2}
+  .banner{display:none;margin-top:14px;padding:12px 16px;border-radius:14px;background:#3a2f14;color:#ffd166;font-size:16px;font-weight:600}
+  .foot{font-size:13px;color:#667383;margin-top:18px;text-align:center;line-height:1.5}
+  .hint{display:flex;justify-content:space-between;font-size:15px;margin-top:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="live off" id="live"><span class="dot"></span><span id="liveTxt">Verbinde …</span></div>
+    <div id="clock">–</div>
+  </div>
+
+  <div class="card">
+    <div class="label" id="coinLabel">Bitcoin <span id="sideTag"></span></div>
+    <div class="price" id="price">–</div>
+  </div>
+
+  <div class="card" id="pnlCard">
+    <div class="label" id="pnlLabel">Plus / Minus</div>
+    <div class="pnl neu" id="pnl">–</div>
+    <div class="sub" id="pnlSub"></div>
+  </div>
+
+  <div class="banner" id="banner"></div>
+
+  <div class="card" id="barCard">
+    <div class="label">Wo steht der Kurs?</div>
+    <div class="bar" id="bar">
+      <div class="zone zr" id="zr"></div><div class="zone zg" id="zg"></div>
+      <div class="mk stop up" id="mStop"><span>Notbremse<br><b id="vStop"></b></span></div>
+      <div class="mk dn" id="mEntry"><span>Einstieg<br><b id="vEntry"></b></span></div>
+      <div class="mk tgt up" id="mTgt"><span>Ziel<br><b id="vTgt"></b></span></div>
+      <div class="now" id="now"></div>
+    </div>
+    <div class="hint"><span class="neg" id="hintStop"></span><span class="pos" id="hintTgt"></span></div>
+  </div>
+
+  <div class="row">
+    <div class="card"><div class="label">Im Trade</div><div class="big" id="margin">–</div></div>
+    <div class="card"><div class="label">Gesamt</div><div class="big" id="total">–</div></div>
+  </div>
+  <div class="card">
+    <div class="label">Seit Start (10.000 $)</div>
+    <div class="big neu" id="change">–</div>
+  </div>
+
+  <div class="foot" id="foot">Spielgeld (Paper-Trading) – kein echtes Geld.<br>Trade-Daten Stand: <span id="stand">–</span></div>
+</div>
+
+<script>
+/* ===== Eingebettete Werte (Fallback, falls position.json nicht geladen werden kann) ===== */
+var EMBEDDED = {
+  updatedBerlin: "5. Dez. 2026, 07:50",
+  startCollateral: 10000,
+  collateral: 9635.01,
+  marginUsed: 0,
+  position: null
+};
+
+/* Optional: feste Internet-Adresse einer position.json (muss CORS erlauben, z. B. raw.githubusercontent.com).
+   Leer lassen = position.json neben der Seite, sonst eingebettete Werte. */
+var POSITION_URL = "";
+
+/* ===== Rechenlogik (rein, ohne Oberfläche – wird auch getestet) ===== */
+function calcPnl(pos, price) {
+  if (!pos) return 0;
+  return pos.side === "short" ? (pos.entry - price) * pos.size : (price - pos.entry) * pos.size;
+}
+function calcTotals(data, price) {
+  var pnl = data.position ? calcPnl(data.position, price) : 0;
+  var total = data.collateral + pnl;
+  return { pnl: pnl, total: total, change: total - data.startCollateral,
+           margin: data.position ? data.marginUsed : 0 };
+}
+function barLayout(pos, price) {
+  var vals = [pos.entry, pos.stop, pos.target, price];
+  var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+  var pad = (hi - lo) * 0.12 || 1; lo -= pad; hi += pad;
+  function pct(v) { return Math.max(0, Math.min(100, (v - lo) / (hi - lo) * 100)); }
+  return { entry: pct(pos.entry), stop: pct(pos.stop), target: pct(pos.target), now: pct(price) };
+}
+function levelHit(pos, price) {
+  if (!pos) return null;
+  var short = pos.side === "short";
+  if (short ? price >= pos.stop : price <= pos.stop) return "stop";
+  if (short ? price <= pos.target : price >= pos.target) return "target";
+  return null;
+}
+var COIN = { XBT:["Bitcoin","XBTUSD"], ETH:["Ethereum","ETHUSD"], SOL:["Solana","SOLUSD"], XRP:["XRP","XRPUSD"],
+  DOGE:["Dogecoin","DOGEUSD"], ADA:["Cardano","ADAUSD"], LINK:["Chainlink","LINKUSD"], AVAX:["Avalanche","AVAXUSD"] };
+function coinInfo(symbol) {
+  var m = /^PF_([A-Z]+)USD$/.exec(symbol || "");
+  var key = m ? m[1] : "XBT";
+  var c = COIN[key] || [key, key + "USD"];
+  return { key: key, name: c[0], spot: c[1], futures: "PF_" + key + "USD" };
+}
+function fmtUsd(v, dec) {
+  return v.toLocaleString("de-DE", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + " $";
+}
+function fmtSigned(v, dec) {
+  var s = fmtUsd(Math.abs(v), dec);
+  return (v > 0.005 ? "+" : v < -0.005 ? "−" : "") + s;
+}
+function priceDec(p) { return p >= 1000 ? 2 : p >= 10 ? 3 : 4; }
+if (typeof module !== "undefined") module.exports = { calcPnl:calcPnl, calcTotals:calcTotals, barLayout:barLayout, levelHit:levelHit, coinInfo:coinInfo };
+
+/* ===== Oberfläche & Live-Kurs ===== */
+if (typeof document !== "undefined") (function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var data = EMBEDDED, info = coinInfo(data.position && data.position.symbol);
+  var price = null, lastTick = 0, ws = null, wsOk = false;
+
+  function cls(el, c) { el.className = el.className.replace(/\b(pos|neg|neu)\b/g, "").trim() + " " + c; }
+
+  function render() {
+    var pos = data.position;
+    $("coinLabel").firstChild.nodeValue = info.name + " ";
+    $("sideTag").innerHTML = pos ? '<span class="tag ' + pos.side + '">' + (pos.side === "short" ? "SHORT (auf fallend)" : "LONG (auf steigend)") + " · " + pos.leverage + "x</span>" : "";
+    $("stand").textContent = data.updatedBerlin || "–";
+    if (price === null) return;
+    var t = calcTotals(data, price), d = priceDec(price);
+    $("price").textContent = fmtUsd(price, d);
+    $("total").textContent = fmtUsd(t.total, 2);
+    $("margin").textContent = pos ? fmtUsd(t.margin, 2) : "0,00 $";
+    $("change").textContent = fmtSigned(t.change, 2);
+    cls($("change"), t.change > 0.005 ? "pos" : t.change < -0.005 ? "neg" : "neu");
+    if (pos) {
+      $("pnlLabel").textContent = "Plus / Minus (offener Trade)";
+      $("pnl").textContent = fmtSigned(t.pnl, 2);
+      cls($("pnl"), t.pnl > 0.005 ? "pos" : t.pnl < -0.005 ? "neg" : "neu");
+      var pct = t.margin ? t.pnl / t.margin * 100 : 0;
+      $("pnlSub").textContent = (pct >= 0 ? "+" : "−") + Math.abs(pct).toLocaleString("de-DE", {maximumFractionDigits:1}) + " % von dem, was im Trade steckt";
+      $("barCard").style.display = "";
+      var L = barLayout(pos, price);
+      var lo = Math.min(L.entry, L.stop), w = Math.abs(L.stop - L.entry);
+      var gl = Math.min(L.entry, L.target), gw = Math.abs(L.target - L.entry);
+      $("zr").style.left = lo + "%"; $("zr").style.width = w + "%";
+      $("zg").style.left = gl + "%"; $("zg").style.width = gw + "%";
+      $("mStop").style.left = L.stop + "%"; $("mEntry").style.left = L.entry + "%"; $("mTgt").style.left = L.target + "%";
+      $("now").style.left = L.now + "%";
+      $("vStop").textContent = pos.stop.toLocaleString("de-DE"); $("vEntry").textContent = pos.entry.toLocaleString("de-DE"); $("vTgt").textContent = pos.target.toLocaleString("de-DE");
+      $("hintStop").textContent = "Notbremse: " + fmtSigned(calcPnl(pos, pos.stop), 0);
+      $("hintTgt").textContent = "Ziel: " + fmtSigned(calcPnl(pos, pos.target), 0);
+      var hit = levelHit(pos, price), b = $("banner");
+      if (hit) { b.style.display = "block"; b.textContent = hit === "stop" ? "Notbremse erreicht – der Trade wird gleich geschlossen." : "Ziel erreicht – der Trade wird gleich geschlossen."; }
+      else b.style.display = "none";
+    } else {
+      $("pnlLabel").textContent = "Status";
+      $("pnl").textContent = "Kein Trade offen";
+      $("pnl").style.fontSize = "34px"; cls($("pnl"), "neu");
+      $("pnlSub").textContent = "Ich warte auf ein gutes Signal.";
+      $("barCard").style.display = "none"; $("banner").style.display = "none";
+    }
+    if (pos) $("pnl").style.fontSize = "";
+  }
+
+  function berlin(ts) {
+    return new Date(ts).toLocaleTimeString("de-DE", { timeZone: "Europe/Berlin", hour: "2-digit", minute: "2-digit", second: "2-digit" });
+  }
+  function onPrice(p) {
+    if (!(p > 0)) return;
+    price = p; lastTick = Date.now(); render();
+  }
+  function status() {
+    var fresh = Date.now() - lastTick < 12000 && lastTick > 0;
+    $("live").className = "live " + (fresh ? "on" : "off");
+    $("liveTxt").textContent = fresh ? "LIVE" : (lastTick ? "Verbindung weg …" : "Verbinde …");
+    $("clock").textContent = lastTick ? "Stand " + berlin(lastTick) + " Uhr" : "–";
+  }
+  setInterval(status, 1000);
+
+  /* Quelle 1: Kraken Futures WebSocket (Mark-Preis, gleicher Kurs wie das Paper-Konto) */
+  function connectWs() {
+    try { ws = new WebSocket("wss://futures.kraken.com/ws/v1"); } catch (e) { return; }
+    ws.onopen = function () { ws.send(JSON.stringify({ event: "subscribe", feed: "ticker", product_ids: [info.futures] })); };
+    ws.onmessage = function (ev) {
+      try { var m = JSON.parse(ev.data);
+        if (m.feed === "ticker" && m.product_id === info.futures && m.markPrice) { wsOk = true; onPrice(m.markPrice); }
+      } catch (e) {}
+    };
+    ws.onclose = function () { wsOk = false; setTimeout(connectWs, 3000); };
+    ws.onerror = function () { try { ws.close(); } catch (e) {} };
+  }
+  /* Quelle 2 (Notlösung): Kraken Spot-Ticker alle 3 s, falls der WebSocket nicht liefert */
+  function pollSpot() {
+    if (wsOk && Date.now() - lastTick < 8000) return;
+    fetch("https://api.kraken.com/0/public/Ticker?pair=" + info.spot, { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { var k = Object.keys(j.result || {})[0]; if (k) onPrice(parseFloat(j.result[k].c[0])); })
+      .catch(function () {});
+  }
+  setInterval(pollSpot, 3000);
+
+  /* Position laden (position.json neben der Seite, sonst eingebettete Werte) */
+  function loadPosition() {
+    fetch((POSITION_URL || "position.json") + "?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) {
+        var oldSym = info.futures; data = j; info = coinInfo(j.position && j.position.symbol);
+        if (info.futures !== oldSym) { price = null; lastTick = 0; if (ws && ws.readyState === 1) ws.send(JSON.stringify({ event: "subscribe", feed: "ticker", product_ids: [info.futures] })); }
+        render();
+      }).catch(function () { render(); });
+  }
+  loadPosition(); setInterval(loadPosition, 60000);
+  connectWs(); pollSpot(); render();
+
+  /* Bildschirm anlassen */
+  function wake() { try { if (navigator.wakeLock) navigator.wakeLock.request("screen").catch(function(){}); } catch (e) {} }
+  wake(); document.addEventListener("visibilitychange", function () { if (!document.hidden) { wake(); if (!ws || ws.readyState > 1) connectWs(); } });
+})();
+</script>
+</body>
+</html>
