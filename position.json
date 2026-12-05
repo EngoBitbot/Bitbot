@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "5. Dez. 2026, 09:46",
+  "updatedBerlin": "5. Dez. 2026, 10:23",
   "startCollateral": 10000,
   "collateral": 9626.36,
   "marginUsed": 5763.23,
@@ -19,7 +19,7 @@
       "side": "short",
       "size": 214000,
       "entry": 0.04658,
-      "stop": 0.0488,
+      "stop": 0.0473,
       "target": 0.04325,
       "leverage": 3
     }
