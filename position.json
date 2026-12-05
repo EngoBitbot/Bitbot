@@ -1,7 +1,27 @@
 {
-  "updatedBerlin": "5. Dez. 2026, 08:23",
+  "updatedBerlin": "5. Dez. 2026, 08:25",
   "startCollateral": 10000,
-  "collateral": 9635.01,
-  "marginUsed": 0,
-  "position": null
+  "collateral": 9626.36,
+  "marginUsed": 5763.23,
+  "position": null,
+  "positions": [
+    {
+      "symbol": "PF_XRPUSD",
+      "side": "long",
+      "size": 9800.0,
+      "entry": 0.7471,
+      "stop": 0.698,
+      "target": 0.8208,
+      "leverage": 3.0
+    },
+    {
+      "symbol": "PF_DOGEUSD",
+      "side": "short",
+      "size": 214000.0,
+      "entry": 0.04658,
+      "stop": 0.0488,
+      "target": 0.04325,
+      "leverage": 3.0
+    }
+  ]
 }
