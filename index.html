@@ -40,6 +40,9 @@
   .banner{display:none;margin-top:14px;padding:12px 16px;border-radius:14px;background:#3a2f14;color:#ffd166;font-size:16px;font-weight:600}
   .foot{font-size:13px;color:#667383;margin-top:18px;text-align:center;line-height:1.5}
   .hint{display:flex;justify-content:space-between;font-size:15px;margin-top:2px}
+  .sell-btn{display:block;width:100%;margin-top:16px;padding:16px 18px;border:0;border-radius:14px;background:#c0392b;color:#fff;font-size:18px;font-weight:800;text-align:center;text-decoration:none}
+  .sell-btn.all{margin-top:14px;background:#8e2a23}
+  .sell-hint{font-size:13px;color:#667383;margin-top:10px;text-align:center;line-height:1.45}
 </style>
 </head>
 <body>
@@ -150,7 +153,12 @@ function fmtSigned(v, dec) {
   return (v > 0.005 ? "+" : v < -0.005 ? "−" : "") + s;
 }
 function priceDec(p) { return p >= 1000 ? 2 : p >= 10 ? 3 : p >= 1 ? 4 : 5; }
-if (typeof module !== "undefined") module.exports = { calcPnl:calcPnl, calcTotals:calcTotals, barLayout:barLayout, levelHit:levelHit, coinInfo:coinInfo, positionsOf:positionsOf };
+function closeIssueUrl(symbolOrAll) {
+  var title = (!symbolOrAll || symbolOrAll === "ALL") ? "CLOSE ALL" : "CLOSE " + symbolOrAll;
+  var body = "Tippe auf Submit new issue, Bitbot verkauft dann innerhalb weniger Minuten.";
+  return "https://github.com/EngoBitbot/Bitbot/issues/new?title=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
+}
+if (typeof module !== "undefined") module.exports = { calcPnl:calcPnl, calcTotals:calcTotals, barLayout:barLayout, levelHit:levelHit, coinInfo:coinInfo, positionsOf:positionsOf, closeIssueUrl:closeIssueUrl };
 
 /* ===== Oberfläche & Live-Kurs ===== */
 if (typeof document !== "undefined") (function () {
@@ -195,6 +203,7 @@ if (typeof document !== "undefined") (function () {
         "</div>" +
         '<div class="hint"><span class="neg">Notbremse: ' + fmtSigned(calcPnl(pos, pos.stop), 0) +
           '</span><span class="pos">Ziel: ' + fmtSigned(calcPnl(pos, pos.target), 0) + "</span></div>" +
+        '<a class="sell-btn" href="' + closeIssueUrl(pos.symbol) + '" target="_blank" rel="noopener noreferrer">Verkaufen</a>' +
       "</div>"
     );
   }
@@ -227,6 +236,8 @@ if (typeof document !== "undefined") (function () {
           hits.push(info.name + (hit === "stop" ? ": Notbremse erreicht" : ": Ziel erreicht"));
         }
       }
+      html += '<a class="sell-btn all" href="' + closeIssueUrl("ALL") + '" target="_blank" rel="noopener noreferrer">Alle schließen</a>';
+      html += '<p class="sell-hint">Du musst bei GitHub angemeldet sein und dann auf Submit tippen.</p>';
       $("trades").innerHTML = html;
       var b = $("banner");
       if (hits.length) { b.style.display = "block"; b.textContent = hits.join(" · ") + " – der Trade wird gleich geschlossen."; }
