@@ -6,4 +6,6 @@ Einfache Live-Ansicht der Kraken-Paper-Trades von Bitbot.
 
 Das ist Spielgeld (Paper-Trading), kein echtes Geld.
 
-Die Seite zeigt den aktuellen Kurs (live über Kraken) und lädt die Trade-Daten aus `position.json` neben der Seite, etwa einmal pro Minute. Wenn eine neue `position.json` hierhin gepusht wird, aktualisiert sich die Ansicht von allein.
+Die Seite zeigt oben das Konto (Gesamt und Plus/Minus seit 10.000 $), darunter immer den Bitcoin-Kurs live (Kraken, inkl. 24-Stunden-Änderung, Hoch/Tief und Mini-Chart), den Status von Bitbot, offene Trades mit Verkaufen-Button, eine kleine Marktübersicht und die letzten geschlossenen Trades.
+
+Die Trade-Daten kommen aus `position.json` neben der Seite (etwa einmal pro Minute). Kurse kommen öffentlich von Kraken (WebSocket und REST), ohne API-Schlüssel.

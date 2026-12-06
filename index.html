@@ -19,10 +19,12 @@
   .label{font-size:15px;color:#8d99a8;margin-bottom:4px}
   .tag{display:inline-block;font-size:14px;font-weight:700;padding:3px 10px;border-radius:99px;margin-left:8px;vertical-align:middle}
   .tag.short{background:#3a1d22;color:#ff6b6b}.tag.long{background:#173323;color:#2ecc71}
+  .tag.live{margin-left:8px;background:#173323;color:#2ecc71;font-size:12px;padding:2px 8px;vertical-align:middle}
   .price{font-size:46px;font-weight:800;letter-spacing:-1px;font-variant-numeric:tabular-nums}
   .price.sm{font-size:32px;letter-spacing:-0.5px}
   .pnl{font-size:60px;font-weight:800;letter-spacing:-2px;font-variant-numeric:tabular-nums;line-height:1.05}
   .pnl.sm{font-size:36px;letter-spacing:-1px}
+  .pnl.md{font-size:44px;letter-spacing:-1.5px}
   .pos{color:#2ecc71}.neg{color:#ff5252}.neu{color:#e8edf3}
   .sub{font-size:16px;color:#8d99a8;margin-top:6px}
   .row{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap}
@@ -43,6 +45,26 @@
   .sell-btn{display:block;width:100%;margin-top:16px;padding:16px 18px;border:0;border-radius:14px;background:#c0392b;color:#fff;font-size:18px;font-weight:800;text-align:center;text-decoration:none}
   .sell-btn.all{margin-top:14px;background:#8e2a23}
   .sell-hint{font-size:13px;color:#667383;margin-top:10px;text-align:center;line-height:1.45}
+  .hero .pnl{font-size:52px;letter-spacing:-1.5px}
+  .btc-chg{font-size:22px;font-weight:700;margin-top:8px;font-variant-numeric:tabular-nums}
+  .hl{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:14px;color:#8d99a8;font-variant-numeric:tabular-nums}
+  .hl b{color:#cfd8e3;font-weight:700}
+  .chart-wrap{margin-top:14px;height:90px}
+  .chart-wrap svg{width:100%;height:90px;display:block}
+  .chart-cap{display:flex;justify-content:space-between;font-size:12px;color:#667383;margin-top:4px}
+  .status-txt{font-size:20px;font-weight:700;line-height:1.35;margin-top:4px}
+  .mkt-row,.hist-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid #1e2833;font-variant-numeric:tabular-nums}
+  .mkt-row:first-child,.hist-row:first-child{border-top:0;padding-top:2px}
+  .mkt-name,.hist-name{font-weight:700}
+  .mkt-px{color:#cfd8e3;margin-left:auto;padding-right:10px}
+  .mkt-chg{font-weight:700;min-width:4.6em;text-align:right}
+  .hist-row{flex-wrap:wrap;align-items:flex-start}
+  .hist-main{flex:1;min-width:0}
+  .hist-meta{font-size:13px;color:#8d99a8;margin-top:3px}
+  .hist-pnl{font-weight:800;font-size:18px;white-space:nowrap}
+  .help p{font-size:15px;line-height:1.55;color:#cfd8e3;margin:8px 0 0}
+  .muted{color:#8d99a8}
+  #openBlock{display:none}
 </style>
 </head>
 <body>
@@ -52,27 +74,60 @@
     <div id="clock">–</div>
   </div>
 
-  <div class="card" id="priceCard">
-    <div class="label" id="coinLabel">Bitcoin <span id="sideTag"></span></div>
-    <div class="price" id="price">–</div>
-  </div>
-
-  <div class="card" id="pnlCard">
-    <div class="label" id="pnlLabel">Plus / Minus</div>
-    <div class="pnl neu" id="pnl">–</div>
-    <div class="sub" id="pnlSub"></div>
-  </div>
-
-  <div class="banner" id="banner"></div>
-  <div id="trades"></div>
-
-  <div class="row">
-    <div class="card"><div class="label">Im Trade</div><div class="big" id="margin">–</div></div>
-    <div class="card"><div class="label">Gesamt</div><div class="big" id="total">–</div></div>
-  </div>
-  <div class="card">
-    <div class="label">Seit Start (10.000 $)</div>
+  <div class="card hero" id="heroCard">
+    <div class="label">Dein Spielgeld-Konto</div>
+    <div class="pnl neu" id="total">–</div>
+    <div class="sub">Seit dem Start mit 10.000 $</div>
     <div class="big neu" id="change">–</div>
+  </div>
+
+  <div class="card" id="btcCard">
+    <div class="label">Bitcoin <span class="tag live">live</span></div>
+    <div class="price" id="btcPrice">–</div>
+    <div class="btc-chg neu" id="btcChg">–</div>
+    <div class="hl">
+      <span>Tief 24h<br><b id="btcLow">–</b></span>
+      <span style="text-align:right">Hoch 24h<br><b id="btcHigh">–</b></span>
+    </div>
+    <div class="chart-wrap"><svg id="btcChart" viewBox="0 0 400 90" preserveAspectRatio="none" role="img" aria-label="Bitcoin-Kurs der letzten 24 Stunden"></svg></div>
+    <div class="chart-cap"><span>vor 24 Stunden</span><span>jetzt</span></div>
+  </div>
+
+  <div class="card" id="statusCard">
+    <div class="label">Was macht der Bot gerade?</div>
+    <div class="status-txt" id="botStatus">–</div>
+    <div class="sub" id="botCheck">Letzter Check: –</div>
+  </div>
+
+  <div id="openBlock">
+    <div class="card" id="pnlCard">
+      <div class="label" id="pnlLabel">Plus / Minus (offene Trades)</div>
+      <div class="pnl sm neu" id="pnl">–</div>
+      <div class="sub" id="pnlSub"></div>
+    </div>
+    <div class="banner" id="banner"></div>
+    <div id="trades"></div>
+    <div class="row">
+      <div class="card"><div class="label">Im Trade (eingesetzt)</div><div class="big" id="margin">–</div></div>
+    </div>
+  </div>
+
+  <div class="card" id="mktCard">
+    <div class="label">Markt gerade</div>
+    <div id="mktList"><div class="muted">Lade Kurse …</div></div>
+  </div>
+
+  <div class="card" id="histCard">
+    <div class="label">Letzte Trades</div>
+    <div id="histList"></div>
+  </div>
+
+  <div class="card help" id="helpCard">
+    <div class="label">Was bedeutet das?</div>
+    <p>Das hier ist Spielgeld (Paper-Trading), kein echtes Geld. Der große Betrag oben ist das ganze Konto. Darunter siehst du, ob Bitbot seit dem Start mit 10.000 $ im Plus oder Minus ist.</p>
+    <p>Die Bitcoin-Anzeige zeigt den live Kurs und die Bewegung der letzten 24 Stunden. Darunter stehen auch Ethereum, Solana, XRP und Dogecoin.</p>
+    <p><b>Long</b> heißt: Bitbot tippt auf steigende Kurse. <b>Short</b> heißt: er tippt auf fallende Kurse. Die <b>Notbremse</b> begrenzt den Verlust, das <b>Ziel</b> ist der geplante Gewinn.</p>
+    <p>Mit „Verkaufen“ kannst du einen offenen Trade selbst schließen. Du musst dazu bei GitHub angemeldet sein und auf Submit tippen.</p>
   </div>
 
   <div class="foot" id="foot">Spielgeld (Paper-Trading) – kein echtes Geld.<br>Trade-Daten Stand: <span id="stand">–</span></div>
@@ -81,15 +136,16 @@
 <script>
 /* ===== Eingebettete Werte (Fallback, falls position.json nicht geladen werden kann) ===== */
 var EMBEDDED = {
-  updatedBerlin: "5. Dez. 2026, 08:25",
+  updatedBerlin: "6. Dez. 2026, 13:25",
   startCollateral: 10000,
-  collateral: 9626.36,
-  marginUsed: 5763.23,
+  collateral: 10057.80,
+  marginUsed: 0,
   position: null,
-  positions: [
-    {symbol:"PF_XRPUSD",side:"long",size:9800,entry:0.7471,stop:0.698,target:0.8208,leverage:3},
-    {symbol:"PF_DOGEUSD",side:"short",size:214000,entry:0.04658,stop:0.0488,target:0.04325,leverage:3}
-  ]
+  positions: [],
+  lastCheckBerlin: "6. Dez. 2026, 13:25",
+  botStatus: "Wartet auf ein gutes Setup.",
+  lastTrade: {symbol:"PF_DOGEUSD",side:"short",entry:0.04658,exit:0.04339,pnl:682.66,reason:"Ziel erreicht",exitedBerlin:"5. Dez. 2026, 13:48"},
+  recentTrades: [{"symbol": "PF_DOGEUSD", "side": "short", "entry": 0.04658, "exit": 0.04339, "pnl": 682.66, "reason": "Ziel erreicht", "exitedBerlin": "5. Dez. 2026, 13:48"}, {"symbol": "PF_XRPUSD", "side": "long", "entry": 0.7471, "exit": 0.7223, "pnl": -243.04, "reason": "Verkaufen-Button", "exitedBerlin": "5. Dez. 2026, 13:38"}, {"symbol": "PF_XBTUSD", "side": "short", "entry": 44353, "exit": 44482, "pnl": -55.47, "reason": "Notbremse", "exitedBerlin": "5. Dez. 2026, 06:45"}, {"symbol": "PF_XBTUSD", "side": "short", "entry": 43702, "exit": 44472.21, "pnl": -346.59, "reason": "Notbremse", "exitedBerlin": "5. Dez. 2026, 03:18"}, {"symbol": "PF_XBTUSD", "side": "short", "entry": 49583, "exit": 48220.96, "pnl": 204.31, "reason": "Ziel erreicht", "exitedBerlin": "4. Dez. 2026, 21:15"}, {"symbol": "PF_XBTUSD", "side": "short", "entry": 51518, "exit": 50727, "pnl": 118.65, "reason": "Manuell geschlossen", "exitedBerlin": "4. Dez. 2026, 17:49"}, {"symbol": "PF_XBTUSD", "side": "long", "entry": 53343, "exit": 51851.15, "pnl": -223.78, "reason": "Notbremse", "exitedBerlin": "3. Dez. 2026, 19:18"}]
 };
 
 /* Optional: feste Internet-Adresse einer position.json (muss CORS erlauben, z. B. raw.githubusercontent.com).
@@ -100,6 +156,11 @@ var POSITION_URL = "";
 function positionsOf(data) {
   if (data && Array.isArray(data.positions) && data.positions.length) return data.positions;
   if (data && data.position) return [data.position];
+  return [];
+}
+function recentTradesOf(data) {
+  if (data && Array.isArray(data.recentTrades) && data.recentTrades.length) return data.recentTrades;
+  if (data && data.lastTrade) return [data.lastTrade];
   return [];
 }
 function calcPnl(pos, price) {
@@ -139,6 +200,13 @@ function levelHit(pos, price) {
 }
 var COIN = { XBT:["Bitcoin","XBTUSD"], ETH:["Ethereum","ETHUSD"], SOL:["Solana","SOLUSD"], XRP:["XRP","XRPUSD"],
   DOGE:["Dogecoin","DOGEUSD"], ADA:["Cardano","ADAUSD"], LINK:["Chainlink","LINKUSD"], AVAX:["Avalanche","AVAXUSD"] };
+var MARKET = [
+  { key:"XBT", name:"Bitcoin", spot:"XBTUSD", futures:"PF_XBTUSD" },
+  { key:"ETH", name:"Ethereum", spot:"ETHUSD", futures:"PF_ETHUSD" },
+  { key:"SOL", name:"Solana", spot:"SOLUSD", futures:"PF_SOLUSD" },
+  { key:"XRP", name:"XRP", spot:"XRPUSD", futures:"PF_XRPUSD" },
+  { key:"DOGE", name:"Dogecoin", spot:"DOGEUSD", futures:"PF_DOGEUSD" }
+];
 function coinInfo(symbol) {
   var m = /^PF_([A-Z]+)USD$/.exec(symbol || "");
   var key = m ? m[1] : "XBT";
@@ -152,29 +220,107 @@ function fmtSigned(v, dec) {
   var s = fmtUsd(Math.abs(v), dec);
   return (v > 0.005 ? "+" : v < -0.005 ? "−" : "") + s;
 }
+function fmtPct(v) {
+  var n = Math.abs(v).toLocaleString("de-DE", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  return (v > 0.05 ? "+" : v < -0.05 ? "−" : "") + n + " %";
+}
 function priceDec(p) { return p >= 1000 ? 2 : p >= 10 ? 3 : p >= 1 ? 4 : 5; }
 function closeIssueUrl(symbolOrAll) {
   var title = (!symbolOrAll || symbolOrAll === "ALL") ? "CLOSE ALL" : "CLOSE " + symbolOrAll;
   var body = "Tippe auf Submit new issue, Bitbot verkauft dann innerhalb weniger Minuten.";
   return "https://github.com/EngoBitbot/Bitbot/issues/new?title=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
 }
-if (typeof module !== "undefined") module.exports = { calcPnl:calcPnl, calcTotals:calcTotals, barLayout:barLayout, levelHit:levelHit, coinInfo:coinInfo, positionsOf:positionsOf, closeIssueUrl:closeIssueUrl };
+function wantedIds(data) {
+  var poss = positionsOf(data), ids = ["PF_XBTUSD"], i, f;
+  for (i = 0; i < poss.length; i++) {
+    f = coinInfo(poss[i].symbol).futures;
+    if (ids.indexOf(f) < 0) ids.push(f);
+  }
+  return ids;
+}
+function botStatusText(data) {
+  if (data && data.botStatus) return data.botStatus;
+  var n = positionsOf(data).length;
+  if (n === 1) return "Betreut einen offenen Trade.";
+  if (n > 1) return "Betreut " + n + " offene Trades.";
+  return "Wartet auf ein gutes Setup.";
+}
+function shortReason(s) {
+  if (!s) return "Geschlossen";
+  var t = String(s), l = t.toLowerCase();
+  if (l.indexOf("button") >= 0 || l.indexOf("verkaufen") >= 0) return "Verkaufen-Button";
+  if (l.indexOf("ziel") >= 0) return "Ziel erreicht";
+  if (l.indexOf("notbremse") >= 0 || l.indexOf("stop-loss") >= 0 || l.indexOf("stop loss") >= 0) return "Notbremse";
+  if (t.length <= 28) return t;
+  return "Geschlossen";
+}
+function findTicker(result, spot) {
+  if (!result || !spot) return null;
+  if (result[spot]) return result[spot];
+  var want = spot.replace(/USD$/, "");
+  if (want === "DOGE") want = "XDG";
+  if (want === "BTC") want = "XBT";
+  var keys = Object.keys(result), i, k;
+  for (i = 0; i < keys.length; i++) {
+    k = keys[i].toUpperCase();
+    if (k.indexOf(want) >= 0 && k.indexOf("USD") >= 0) return result[keys[i]];
+  }
+  return null;
+}
+function change24(last, open24) {
+  if (!(last > 0) || !(open24 > 0)) return null;
+  return { usd: last - open24, pct: (last - open24) / open24 * 100 };
+}
+function ohlcCloses(rows, hours) {
+  if (!rows || !rows.length) return [];
+  var n = hours || 24;
+  var slice = rows.length > n + 1 ? rows.slice(-(n + 1)) : rows.slice();
+  var out = [], i, close;
+  for (i = 0; i < slice.length; i++) {
+    close = parseFloat(slice[i][4]);
+    if (close > 0) out.push(close);
+  }
+  return out;
+}
+function sparkSvg(closes, w, h) {
+  if (!closes || closes.length < 2) return "";
+  var padT = 6, padX = 4, padB = 8;
+  var lo = Math.min.apply(null, closes), hi = Math.max.apply(null, closes);
+  var span = hi - lo || 1, pts = [], i, x, y;
+  for (i = 0; i < closes.length; i++) {
+    x = padX + i * (w - 2 * padX) / (closes.length - 1);
+    y = padT + (1 - (closes[i] - lo) / span) * (h - padT - padB);
+    pts.push(x.toFixed(1) + "," + y.toFixed(1));
+  }
+  var d = "M" + pts.join(" L");
+  var last = pts[pts.length - 1].split(",");
+  var area = d + " L" + (w - padX).toFixed(1) + "," + (h - 2) + " L" + padX.toFixed(1) + "," + (h - 2) + " Z";
+  var up = closes[closes.length - 1] >= closes[0];
+  var col = up ? "#2ecc71" : "#ff5252";
+  var fill = up ? "rgba(46,204,113,.18)" : "rgba(255,82,82,.18)";
+  return '<path d="' + area + '" fill="' + fill + '"></path>' +
+    '<path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"></path>' +
+    '<circle cx="' + last[0] + '" cy="' + last[1] + '" r="3.2" fill="' + col + '"></circle>';
+}
+if (typeof module !== "undefined") module.exports = {
+  calcPnl:calcPnl, calcTotals:calcTotals, barLayout:barLayout, levelHit:levelHit,
+  coinInfo:coinInfo, positionsOf:positionsOf, closeIssueUrl:closeIssueUrl,
+  wantedIds:wantedIds, botStatusText:botStatusText, shortReason:shortReason,
+  findTicker:findTicker, change24:change24, ohlcCloses:ohlcCloses, sparkSvg:sparkSvg,
+  recentTradesOf:recentTradesOf, fmtPct:fmtPct, MARKET:MARKET
+};
 
 /* ===== Oberfläche & Live-Kurs ===== */
 if (typeof document !== "undefined") (function () {
   var $ = function (id) { return document.getElementById(id); };
   var data = EMBEDDED, prices = {}, lastTick = 0, ws = null, wsOk = false, wanted = [];
+  var btcStats = { last: 0, open24: 0, high: 0, low: 0 }, mktStats = {}, histDrawn = false;
 
-  function cls(el, c) { el.className = el.className.replace(/\b(pos|neg|neu)\b/g, "").trim() + " " + c; }
-  function wantedIds() {
-    var poss = positionsOf(data), ids = [], i, f;
-    for (i = 0; i < poss.length; i++) {
-      f = coinInfo(poss[i].symbol).futures;
-      if (ids.indexOf(f) < 0) ids.push(f);
-    }
-    if (!ids.length) ids.push("PF_XBTUSD");
-    return ids;
+  function cls(el, c) {
+    if (!el) return;
+    el.className = el.className.replace(/\b(pos|neg|neu)\b/g, "").trim() + " " + c;
   }
+  function tone(v) { return v > 0.005 ? "pos" : v < -0.005 ? "neg" : "neu"; }
   function tagHtml(pos) {
     return '<span class="tag ' + pos.side + '">' + (pos.side === "short" ? "SHORT (auf fallend)" : "LONG (auf steigend)") + " · " + pos.leverage + "x</span>";
   }
@@ -186,7 +332,7 @@ if (typeof document !== "undefined") (function () {
     var L = has ? barLayout(pos, price) : barLayout(pos, pos.entry);
     var lo = Math.min(L.entry, L.stop), w = Math.abs(L.stop - L.entry);
     var gl = Math.min(L.entry, L.target), gw = Math.abs(L.target - L.entry);
-    var pnlCls = !has ? "neu" : (pnl > 0.005 ? "pos" : pnl < -0.005 ? "neg" : "neu");
+    var pnlCls = !has ? "neu" : tone(pnl);
     return (
       '<div class="card" data-trade="' + i + '">' +
         '<div class="label">' + info.name + " " + tagHtml(pos) + "</div>" +
@@ -207,22 +353,80 @@ if (typeof document !== "undefined") (function () {
       "</div>"
     );
   }
+  function histHtml(list) {
+    if (!list.length) return '<div class="muted">Noch keine geschlossenen Trades.</div>';
+    var html = "", i, t, info, d;
+    for (i = 0; i < list.length; i++) {
+      t = list[i];
+      info = coinInfo(t.symbol);
+      d = t.exit > 0 ? priceDec(t.exit) : (t.entry > 0 ? priceDec(t.entry) : 2);
+      html += '<div class="hist-row">' +
+        '<div class="hist-main"><div class="hist-name">' + info.name +
+          ' <span class="tag ' + (t.side || "") + '">' + (t.side === "short" ? "SHORT" : t.side === "long" ? "LONG" : "") + "</span></div>" +
+          '<div class="hist-meta">' + shortReason(t.reason) +
+            (t.exitedBerlin ? " · " + t.exitedBerlin + " Uhr" : "") +
+            (t.entry > 0 && t.exit > 0 ? "<br>" + fmtUsd(t.entry, d) + " → " + fmtUsd(t.exit, d) : "") +
+          "</div></div>" +
+        '<div class="hist-pnl ' + tone(t.pnl) + '">' + fmtSigned(t.pnl, 2) + "</div>" +
+      "</div>";
+    }
+    return html;
+  }
+  function mktHtml() {
+    var html = "", i, c, st, last, ch, dec;
+    for (i = 0; i < MARKET.length; i++) {
+      c = MARKET[i];
+      st = mktStats[c.futures] || {};
+      last = prices[c.futures] || st.last;
+      ch = change24(last, st.open24);
+      dec = last > 0 ? priceDec(last) : 2;
+      html += '<div class="mkt-row">' +
+        '<span class="mkt-name">' + c.name + "</span>" +
+        '<span class="mkt-px">' + (last > 0 ? fmtUsd(last, dec) : "–") + "</span>" +
+        '<span class="mkt-chg ' + (ch ? tone(ch.usd) : "neu") + '">' + (ch ? fmtPct(ch.pct) : "–") + "</span>" +
+      "</div>";
+    }
+    return html;
+  }
+
+  function renderBtc() {
+    var last = prices.PF_XBTUSD || btcStats.last;
+    var ch = change24(last, btcStats.open24);
+    if (last > 0) $("btcPrice").textContent = fmtUsd(last, priceDec(last));
+    if (ch) {
+      $("btcChg").textContent = fmtSigned(ch.usd, 0) + "  ·  " + fmtPct(ch.pct) + " in 24 Stunden";
+      cls($("btcChg"), tone(ch.usd));
+    } else if (last > 0) {
+      $("btcChg").textContent = "24-Stunden-Änderung wird geladen …";
+      cls($("btcChg"), "neu");
+    }
+    if (btcStats.low > 0) $("btcLow").textContent = fmtUsd(btcStats.low, priceDec(btcStats.low));
+    if (btcStats.high > 0) $("btcHigh").textContent = fmtUsd(btcStats.high, priceDec(btcStats.high));
+  }
 
   function render() {
     var poss = positionsOf(data);
-    $("stand").textContent = data.updatedBerlin || "–";
+    $("stand").textContent = data.updatedBerlin || data.lastCheckBerlin || "–";
     var t = calcTotals(data, prices);
     $("total").textContent = fmtUsd(t.total, 2);
-    $("margin").textContent = poss.length ? fmtUsd(t.margin, 2) : "0,00 $";
+    cls($("total"), tone(t.change));
     $("change").textContent = fmtSigned(t.change, 2);
-    cls($("change"), t.change > 0.005 ? "pos" : t.change < -0.005 ? "neg" : "neu");
+    cls($("change"), tone(t.change));
+    $("botStatus").textContent = botStatusText(data);
+    $("botCheck").textContent = "Letzter Check: " + (data.lastCheckBerlin || data.updatedBerlin || "–") + " Uhr";
+    renderBtc();
+    $("mktList").innerHTML = mktHtml();
+    if (!histDrawn) {
+      $("histList").innerHTML = histHtml(recentTradesOf(data));
+      histDrawn = true;
+    }
 
     if (poss.length) {
-      $("priceCard").style.display = "none";
+      $("openBlock").style.display = "block";
+      $("margin").textContent = fmtUsd(t.margin, 2);
       $("pnlLabel").textContent = poss.length === 1 ? "Plus / Minus (offener Trade)" : "Plus / Minus (alle offenen Trades)";
-      $("pnl").style.fontSize = "";
       $("pnl").textContent = fmtSigned(t.pnl, 2);
-      cls($("pnl"), t.pnl > 0.005 ? "pos" : t.pnl < -0.005 ? "neg" : "neu");
+      cls($("pnl"), tone(t.pnl));
       var pct = t.margin ? t.pnl / t.margin * 100 : 0;
       $("pnlSub").textContent = (pct >= 0 ? "+" : "−") + Math.abs(pct).toLocaleString("de-DE", {maximumFractionDigits:1}) + " % von dem, was im Trade steckt";
       var html = "", hits = [], i, pos, pr, hit, info;
@@ -243,17 +447,9 @@ if (typeof document !== "undefined") (function () {
       if (hits.length) { b.style.display = "block"; b.textContent = hits.join(" · ") + " – der Trade wird gleich geschlossen."; }
       else b.style.display = "none";
     } else {
-      $("priceCard").style.display = "";
-      var btc = prices.PF_XBTUSD;
-      $("coinLabel").firstChild.nodeValue = "Bitcoin ";
-      $("sideTag").innerHTML = "";
-      if (btc > 0) $("price").textContent = fmtUsd(btc, priceDec(btc));
-      $("pnlLabel").textContent = "Status";
-      $("pnl").textContent = "Kein Trade offen";
-      $("pnl").style.fontSize = "34px"; cls($("pnl"), "neu");
-      $("pnlSub").textContent = "Ich warte auf ein gutes Signal.";
+      $("openBlock").style.display = "none";
       $("trades").innerHTML = "";
-      $("banner").style.display = "none";
+      if ($("banner")) $("banner").style.display = "none";
     }
   }
 
@@ -262,7 +458,9 @@ if (typeof document !== "undefined") (function () {
   }
   function onPrice(sym, p) {
     if (!(p > 0) || !sym) return;
-    prices[sym] = p; lastTick = Date.now(); render();
+    prices[sym] = p; lastTick = Date.now();
+    if (sym === "PF_XBTUSD") btcStats.last = p;
+    render();
   }
   function status() {
     var fresh = Date.now() - lastTick < 12000 && lastTick > 0;
@@ -289,7 +487,7 @@ if (typeof document !== "undefined") (function () {
   function pollSpot() {
     if (wsOk && Date.now() - lastTick < 8000) return;
     var seen = {}, i, info, poss = positionsOf(data);
-    var list = poss.length ? poss.map(function (p) { return coinInfo(p.symbol); }) : [coinInfo("PF_XBTUSD")];
+    var list = [coinInfo("PF_XBTUSD")].concat(poss.map(function (p) { return coinInfo(p.symbol); }));
     for (i = 0; i < list.length; i++) {
       info = list[i];
       if (seen[info.spot]) continue;
@@ -297,15 +495,76 @@ if (typeof document !== "undefined") (function () {
       (function (info) {
         fetch("https://api.kraken.com/0/public/Ticker?pair=" + info.spot, { cache: "no-store" })
           .then(function (r) { return r.json(); })
-          .then(function (j) { var k = Object.keys(j.result || {})[0]; if (k) onPrice(info.futures, parseFloat(j.result[k].c[0])); })
+          .then(function (j) {
+            var row = findTicker(j.result, info.spot);
+            if (row) onPrice(info.futures, parseFloat(row.c[0]));
+          })
           .catch(function () {});
       })(info);
     }
   }
   setInterval(pollSpot, 3000);
 
+  function applyTicker(result) {
+    var i, c, row, last, high, low;
+    for (i = 0; i < MARKET.length; i++) {
+      c = MARKET[i];
+      row = findTicker(result, c.spot);
+      if (!row) continue;
+      last = parseFloat(row.c[0]);
+      high = parseFloat((row.h && row.h[1]) || row.h);
+      low = parseFloat((row.l && row.l[1]) || row.l);
+      if (!mktStats[c.futures]) mktStats[c.futures] = {};
+      if (last > 0) {
+        mktStats[c.futures].last = last;
+        if (!prices[c.futures]) prices[c.futures] = last;
+      }
+      if (high > 0) mktStats[c.futures].high = high;
+      if (low > 0) mktStats[c.futures].low = low;
+      if (c.futures === "PF_XBTUSD") {
+        if (last > 0 && !prices.PF_XBTUSD) { btcStats.last = last; prices.PF_XBTUSD = last; lastTick = Date.now(); }
+        if (high > 0) btcStats.high = high;
+        if (low > 0) btcStats.low = low;
+      }
+    }
+  }
+  function loadTickers() {
+    var pairs = MARKET.map(function (c) { return c.spot; }).join(",");
+    fetch("https://api.kraken.com/0/public/Ticker?pair=" + pairs, { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { if (j && j.result) { applyTicker(j.result); render(); } })
+      .catch(function () {});
+  }
+  function loadOhlc(spot, futures, forChart) {
+    fetch("https://api.kraken.com/0/public/OHLC?pair=" + spot + "&interval=60", { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        var row = findTicker(j.result, spot);
+        var closes = ohlcCloses(row, 24);
+        if (closes.length >= 2) {
+          if (!mktStats[futures]) mktStats[futures] = {};
+          mktStats[futures].open24 = closes[0];
+          if (futures === "PF_XBTUSD") {
+            btcStats.open24 = closes[0];
+            if (forChart) $("btcChart").innerHTML = sparkSvg(closes, 400, 90);
+          }
+        }
+        render();
+      })
+      .catch(function () {});
+  }
+  function loadCharts() {
+    var i, c;
+    for (i = 0; i < MARKET.length; i++) {
+      c = MARKET[i];
+      loadOhlc(c.spot, c.futures, c.futures === "PF_XBTUSD");
+    }
+  }
+  setInterval(loadTickers, 30000);
+  setInterval(loadCharts, 300000);
+
   function syncWanted() {
-    var next = wantedIds(), same = next.length === wanted.length && next.every(function (s, i) { return s === wanted[i]; });
+    var next = wantedIds(data), same = next.length === wanted.length && next.every(function (s, i) { return s === wanted[i]; });
     if (same) return;
     wanted = next;
     if (ws && ws.readyState === 1) ws.send(JSON.stringify({ event: "subscribe", feed: "ticker", product_ids: wanted }));
@@ -315,12 +574,12 @@ if (typeof document !== "undefined") (function () {
     fetch((POSITION_URL || "position.json") + "?t=" + Date.now(), { cache: "no-store" })
       .then(function (r) { if (!r.ok) throw 0; return r.json(); })
       .then(function (j) {
-        data = j; syncWanted(); render();
+        data = j; histDrawn = false; syncWanted(); render();
       }).catch(function () { syncWanted(); render(); });
   }
-  wanted = wantedIds();
+  wanted = wantedIds(data);
   loadPosition(); setInterval(loadPosition, 60000);
-  connectWs(); pollSpot(); render();
+  connectWs(); pollSpot(); loadTickers(); loadCharts(); render();
 
   function wake() { try { if (navigator.wakeLock) navigator.wakeLock.request("screen").catch(function(){}); } catch (e) {} }
   wake(); document.addEventListener("visibilitychange", function () { if (!document.hidden) { wake(); if (!ws || ws.readyState > 1) connectWs(); } });
