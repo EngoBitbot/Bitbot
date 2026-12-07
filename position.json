@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "7. Dez. 2026, 19:57",
+  "updatedBerlin": "7. Dez. 2026, 20:09",
   "startCollateral": 10000,
   "collateral": 10056.66,
   "marginUsed": 457.71,
@@ -23,7 +23,7 @@
       "leverage": 5.0
     }
   ],
-  "lastCheckBerlin": "7. Dez. 2026, 19:57",
+  "lastCheckBerlin": "7. Dez. 2026, 20:09",
   "botStatus": "Betreut einen offenen Bitcoin-Short (Auftrag im Chat).",
   "lastTrade": {
     "symbol": "PF_DOGEUSD",
