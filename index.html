@@ -64,6 +64,10 @@
   .hist-pnl{font-weight:800;font-size:18px;white-space:nowrap}
   .help p{font-size:15px;line-height:1.55;color:#cfd8e3;margin:8px 0 0}
   .muted{color:#8d99a8}
+  .range-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .range-pills button{appearance:none;border:0;background:#1e2833;color:#cfd8e3;font:inherit;font-size:13px;font-weight:700;padding:8px 12px;border-radius:99px;min-height:36px;min-width:48px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .range-pills button.on{background:#2ecc71;color:#0b0f14}
+  .hl24{font-size:13px;color:#667383;margin-top:8px;font-variant-numeric:tabular-nums}
   #openBlock{display:none}
 </style>
 </head>
@@ -86,11 +90,20 @@
     <div class="price" id="btcPrice">–</div>
     <div class="btc-chg neu" id="btcChg">–</div>
     <div class="hl">
-      <span>Tief 24h<br><b id="btcLow">–</b></span>
-      <span style="text-align:right">Hoch 24h<br><b id="btcHigh">–</b></span>
+      <span><span id="btcLowLabel">Tief 24h</span><br><b id="btcLow">–</b></span>
+      <span style="text-align:right"><span id="btcHighLabel">Hoch 24h</span><br><b id="btcHigh">–</b></span>
+    </div>
+    <div class="hl24" id="btc24hl"></div>
+    <div class="range-pills" id="btcRanges" role="group" aria-label="Zeitraum für den Bitcoin-Chart">
+      <button type="button" data-range="24h" class="on" aria-pressed="true">24h</button>
+      <button type="button" data-range="12h" aria-pressed="false">12h</button>
+      <button type="button" data-range="6h" aria-pressed="false">6h</button>
+      <button type="button" data-range="1h" aria-pressed="false">1h</button>
+      <button type="button" data-range="30m" aria-pressed="false">30 Min</button>
+      <button type="button" data-range="10m" aria-pressed="false">10 Min</button>
     </div>
     <div class="chart-wrap"><svg id="btcChart" viewBox="0 0 400 90" preserveAspectRatio="none" role="img" aria-label="Bitcoin-Kurs der letzten 24 Stunden"></svg></div>
-    <div class="chart-cap"><span>vor 24 Stunden</span><span>jetzt</span></div>
+    <div class="chart-cap"><span id="chartCapStart">vor 24 Stunden</span><span>jetzt</span></div>
   </div>
 
   <div class="card" id="statusCard">
@@ -125,7 +138,7 @@
   <div class="card help" id="helpCard">
     <div class="label">Was bedeutet das?</div>
     <p>Das hier ist Spielgeld (Paper-Trading), kein echtes Geld. Der große Betrag oben ist das ganze Konto. Darunter siehst du, ob Bitbot seit dem Start mit 10.000 $ im Plus oder Minus ist.</p>
-    <p>Die Bitcoin-Anzeige zeigt den live Kurs und die Bewegung der letzten 24 Stunden. Darunter stehen auch Ethereum, Solana, XRP und Dogecoin.</p>
+    <p>Die Bitcoin-Anzeige zeigt den live Kurs. Über die Knöpfe (24h bis 10 Min) kannst du den Zeitraum des Charts wählen. Darunter stehen auch Ethereum, Solana, XRP und Dogecoin.</p>
     <p><b>Long</b> heißt: Bitbot tippt auf steigende Kurse. <b>Short</b> heißt: er tippt auf fallende Kurse. Die <b>Notbremse</b> begrenzt den Verlust, das <b>Ziel</b> ist der geplante Gewinn.</p>
     <p>Mit „Verkaufen“ kannst du einen offenen Trade selbst schließen. Du musst dazu bei GitHub angemeldet sein und auf Submit tippen.</p>
   </div>
@@ -282,6 +295,61 @@ function ohlcCloses(rows, hours) {
   }
   return out;
 }
+var CHART_RANGE_DEFAULT = "24h";
+var CHART_RANGE_KEY = "bitbot-btc-range";
+var CHART_RANGES = [
+  { id:"24h", label:"24h", minutes:1440, interval:15, cap:"vor 24 Stunden", chg:"in 24 Stunden" },
+  { id:"12h", label:"12h", minutes:720, interval:15, cap:"vor 12 Stunden", chg:"in 12 Stunden" },
+  { id:"6h", label:"6h", minutes:360, interval:5, cap:"vor 6 Stunden", chg:"in 6 Stunden" },
+  { id:"1h", label:"1h", minutes:60, interval:1, cap:"vor 1 Stunde", chg:"in 1 Stunde" },
+  { id:"30m", label:"30 Min", minutes:30, interval:1, cap:"vor 30 Minuten", chg:"in 30 Minuten" },
+  { id:"10m", label:"10 Min", minutes:10, interval:1, cap:"vor 10 Minuten", chg:"in 10 Minuten" }
+];
+function chartRangeOf(id) {
+  var i;
+  for (i = 0; i < CHART_RANGES.length; i++) if (CHART_RANGES[i].id === id) return CHART_RANGES[i];
+  return CHART_RANGES[0];
+}
+function ohlcWindow(rows, minutes, nowSec) {
+  if (!rows || !rows.length || !(minutes > 0)) return [];
+  var now = nowSec > 0 ? nowSec : Math.floor(Date.now() / 1000);
+  var from = now - minutes * 60;
+  var out = [], i, t;
+  for (i = 0; i < rows.length; i++) {
+    t = parseInt(rows[i][0], 10);
+    if (t >= from && t <= now + 180) out.push(rows[i]);
+  }
+  return out;
+}
+function ohlcClosesOf(rows) {
+  var out = [], i, c;
+  for (i = 0; i < (rows || []).length; i++) {
+    c = parseFloat(rows[i][4]);
+    if (c > 0) out.push(c);
+  }
+  return out;
+}
+function ohlcHighLow(rows) {
+  var hi = 0, lo = 0, i, h, l;
+  for (i = 0; i < (rows || []).length; i++) {
+    h = parseFloat(rows[i][2]);
+    l = parseFloat(rows[i][3]);
+    if (h > 0 && (!hi || h > hi)) hi = h;
+    if (l > 0 && (!lo || l < lo)) lo = l;
+  }
+  return { high: hi, low: lo };
+}
+function chartSeries(rows, livePrice, intervalMin, nowSec) {
+  var closes = ohlcClosesOf(rows);
+  if (!(livePrice > 0)) return closes;
+  if (!closes.length) return [livePrice];
+  var lastT = rows && rows.length ? parseInt(rows[rows.length - 1][0], 10) || 0 : 0;
+  var now = nowSec > 0 ? nowSec : Math.floor(Date.now() / 1000);
+  var dur = (intervalMin > 0 ? intervalMin : 1) * 60;
+  if (lastT && now < lastT + dur + 5) closes[closes.length - 1] = livePrice;
+  else closes.push(livePrice);
+  return closes;
+}
 function sparkSvg(closes, w, h) {
   if (!closes || closes.length < 2) return "";
   var padT = 6, padX = 4, padB = 8;
@@ -307,7 +375,10 @@ if (typeof module !== "undefined") module.exports = {
   coinInfo:coinInfo, positionsOf:positionsOf, closeIssueUrl:closeIssueUrl,
   wantedIds:wantedIds, botStatusText:botStatusText, shortReason:shortReason,
   findTicker:findTicker, change24:change24, ohlcCloses:ohlcCloses, sparkSvg:sparkSvg,
-  recentTradesOf:recentTradesOf, fmtPct:fmtPct, MARKET:MARKET
+  recentTradesOf:recentTradesOf, fmtPct:fmtPct, MARKET:MARKET,
+  CHART_RANGES:CHART_RANGES, chartRangeOf:chartRangeOf, ohlcWindow:ohlcWindow,
+  ohlcHighLow:ohlcHighLow, chartSeries:chartSeries, ohlcClosesOf:ohlcClosesOf,
+  CHART_RANGE_DEFAULT:CHART_RANGE_DEFAULT, CHART_RANGE_KEY:CHART_RANGE_KEY
 };
 
 /* ===== Oberfläche & Live-Kurs ===== */
@@ -315,6 +386,12 @@ if (typeof document !== "undefined") (function () {
   var $ = function (id) { return document.getElementById(id); };
   var data = EMBEDDED, prices = {}, lastTick = 0, ws = null, wsOk = false, wanted = [];
   var btcStats = { last: 0, open24: 0, high: 0, low: 0 }, mktStats = {}, histDrawn = false;
+  var btcRows = [], chartRangeId = CHART_RANGE_DEFAULT;
+  try {
+    var stored = localStorage.getItem(CHART_RANGE_KEY);
+    if (stored) chartRangeId = chartRangeOf(stored).id;
+  } catch (e) {}
+
 
   function cls(el, c) {
     if (!el) return;
@@ -390,18 +467,67 @@ if (typeof document !== "undefined") (function () {
   }
 
   function renderBtc() {
+    var range = chartRangeOf(chartRangeId);
     var last = prices.PF_XBTUSD || btcStats.last;
-    var ch = change24(last, btcStats.open24);
     if (last > 0) $("btcPrice").textContent = fmtUsd(last, priceDec(last));
+    var base = 0;
+    if (btcRows.length) base = parseFloat(btcRows[0][4]) || 0;
+    else if (range.id === "24h") base = btcStats.open24;
+    var ch = change24(last, base);
     if (ch) {
-      $("btcChg").textContent = fmtSigned(ch.usd, 0) + "  ·  " + fmtPct(ch.pct) + " in 24 Stunden";
+      $("btcChg").textContent = fmtSigned(ch.usd, 0) + "  ·  " + fmtPct(ch.pct) + " " + range.chg;
       cls($("btcChg"), tone(ch.usd));
     } else if (last > 0) {
-      $("btcChg").textContent = "24-Stunden-Änderung wird geladen …";
+      $("btcChg").textContent = "Änderung wird geladen …";
       cls($("btcChg"), "neu");
     }
-    if (btcStats.low > 0) $("btcLow").textContent = fmtUsd(btcStats.low, priceDec(btcStats.low));
-    if (btcStats.high > 0) $("btcHigh").textContent = fmtUsd(btcStats.high, priceDec(btcStats.high));
+    var hl = ohlcHighLow(btcRows);
+    if (last > 0) {
+      if (!hl.high || last > hl.high) hl.high = last;
+      if (!hl.low || last < hl.low) hl.low = last;
+    }
+    if (range.id === "24h" && !(hl.low > 0) && btcStats.low > 0) { hl.low = btcStats.low; hl.high = btcStats.high; }
+    $("btcLowLabel").textContent = "Tief " + range.label;
+    $("btcHighLabel").textContent = "Hoch " + range.label;
+    if (hl.low > 0) $("btcLow").textContent = fmtUsd(hl.low, priceDec(hl.low));
+    if (hl.high > 0) $("btcHigh").textContent = fmtUsd(hl.high, priceDec(hl.high));
+    var line24 = $("btc24hl");
+    if (btcStats.low > 0 && btcStats.high > 0 && range.id !== "24h") {
+      line24.style.display = "";
+      line24.textContent = "24 Stunden: Tief " + fmtUsd(btcStats.low, priceDec(btcStats.low)) +
+        "  ·  Hoch " + fmtUsd(btcStats.high, priceDec(btcStats.high));
+    } else {
+      line24.textContent = "";
+      line24.style.display = "none";
+    }
+    var closes = chartSeries(btcRows, last, range.interval);
+    var svg = $("btcChart");
+    if (svg && closes.length >= 2) {
+      svg.innerHTML = sparkSvg(closes, 400, 90);
+      svg.setAttribute("aria-label", "Bitcoin-Kurs der letzten " + range.label);
+    }
+    if ($("chartCapStart")) $("chartCapStart").textContent = range.cap;
+  }
+  function syncRangeButtons() {
+    var box = $("btcRanges");
+    if (!box) return;
+    var btns = box.querySelectorAll("button[data-range]"), i, on;
+    for (i = 0; i < btns.length; i++) {
+      on = btns[i].getAttribute("data-range") === chartRangeId;
+      btns[i].className = on ? "on" : "";
+      btns[i].setAttribute("aria-pressed", on ? "true" : "false");
+    }
+  }
+  function setChartRange(id) {
+    var next = chartRangeOf(id).id;
+    if (next !== chartRangeId) {
+      chartRangeId = next;
+      btcRows = [];
+      try { localStorage.setItem(CHART_RANGE_KEY, next); } catch (e) {}
+    }
+    syncRangeButtons();
+    loadBtcChart();
+    renderBtc();
   }
 
   function render() {
@@ -535,7 +661,7 @@ if (typeof document !== "undefined") (function () {
       .then(function (j) { if (j && j.result) { applyTicker(j.result); render(); } })
       .catch(function () {});
   }
-  function loadOhlc(spot, futures, forChart) {
+  function loadOhlc(spot, futures) {
     fetch("https://api.kraken.com/0/public/OHLC?pair=" + spot + "&interval=60", { cache: "no-store" })
       .then(function (r) { return r.json(); })
       .then(function (j) {
@@ -544,10 +670,7 @@ if (typeof document !== "undefined") (function () {
         if (closes.length >= 2) {
           if (!mktStats[futures]) mktStats[futures] = {};
           mktStats[futures].open24 = closes[0];
-          if (futures === "PF_XBTUSD") {
-            btcStats.open24 = closes[0];
-            if (forChart) $("btcChart").innerHTML = sparkSvg(closes, 400, 90);
-          }
+          if (futures === "PF_XBTUSD") btcStats.open24 = closes[0];
         }
         render();
       })
@@ -557,11 +680,27 @@ if (typeof document !== "undefined") (function () {
     var i, c;
     for (i = 0; i < MARKET.length; i++) {
       c = MARKET[i];
-      loadOhlc(c.spot, c.futures, c.futures === "PF_XBTUSD");
+      loadOhlc(c.spot, c.futures);
     }
+  }
+  function loadBtcChart() {
+    var range = chartRangeOf(chartRangeId);
+    var since = Math.floor(Date.now() / 1000) - (range.minutes + range.interval) * 60;
+    fetch("https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=" + range.interval + "&since=" + since, { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (chartRangeOf(chartRangeId).interval !== range.interval || chartRangeId !== range.id) return;
+        var row = findTicker(j.result, "XBTUSD");
+        var nowSec = Math.floor(Date.now() / 1000);
+        btcRows = ohlcWindow(row, range.minutes, nowSec);
+        if (range.id === "24h" && btcRows.length) btcStats.open24 = parseFloat(btcRows[0][4]) || btcStats.open24;
+        render();
+      })
+      .catch(function () {});
   }
   setInterval(loadTickers, 30000);
   setInterval(loadCharts, 300000);
+  setInterval(loadBtcChart, 60000);
 
   function syncWanted() {
     var next = wantedIds(data), same = next.length === wanted.length && next.every(function (s, i) { return s === wanted[i]; });
@@ -579,10 +718,17 @@ if (typeof document !== "undefined") (function () {
   }
   wanted = wantedIds(data);
   loadPosition(); setInterval(loadPosition, 60000);
-  connectWs(); pollSpot(); loadTickers(); loadCharts(); render();
+  if ($("btcRanges")) $("btcRanges").addEventListener("click", function (ev) {
+    var btn = ev.target.closest ? ev.target.closest("button[data-range]") : null;
+    if (!btn) return;
+    setChartRange(btn.getAttribute("data-range"));
+  });
+  syncRangeButtons();
+  connectWs(); pollSpot(); loadTickers(); loadCharts(); loadBtcChart(); render();
+
 
   function wake() { try { if (navigator.wakeLock) navigator.wakeLock.request("screen").catch(function(){}); } catch (e) {} }
-  wake(); document.addEventListener("visibilitychange", function () { if (!document.hidden) { wake(); if (!ws || ws.readyState > 1) connectWs(); } });
+  wake(); document.addEventListener("visibilitychange", function () { if (!document.hidden) { wake(); if (!ws || ws.readyState > 1) connectWs(); loadBtcChart(); } });
 })();
 </script>
 </body>
