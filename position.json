@@ -1,11 +1,11 @@
 {
-  "updatedBerlin": "7. Dez. 2026, 11:28",
+  "updatedBerlin": "7. Dez. 2026, 11:45",
   "startCollateral": 10000,
   "collateral": 10057.8,
   "marginUsed": 0,
   "position": null,
   "positions": [],
-  "lastCheckBerlin": "7. Dez. 2026, 11:28",
+  "lastCheckBerlin": "7. Dez. 2026, 11:45",
   "botStatus": "Wartet auf ein gutes Setup.",
   "lastTrade": {
     "symbol": "PF_DOGEUSD",
