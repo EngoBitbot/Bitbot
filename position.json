@@ -1,12 +1,12 @@
 {
-  "updatedBerlin": "9. Dez. 2026, 18:40",
+  "updatedBerlin": "9. Dez. 2026, 18:56",
   "startCollateral": 10000,
-  "collateral": 10056.75,
-  "marginUsed": 457.71,
+  "collateral": 9964.79,
+  "marginUsed": 228.86,
   "position": {
     "symbol": "PF_XBTUSD",
     "side": "short",
-    "size": 0.0486,
+    "size": 0.0243,
     "entry": 47090,
     "stop": 51176,
     "target": 40703,
@@ -16,14 +16,14 @@
     {
       "symbol": "PF_XBTUSD",
       "side": "short",
-      "size": 0.0486,
+      "size": 0.0243,
       "entry": 47090,
       "stop": 51176,
       "target": 40703,
       "leverage": 5
     }
   ],
-  "lastCheckBerlin": "9. Dez. 2026, 18:40",
+  "lastCheckBerlin": "9. Dez. 2026, 18:56",
   "botStatus": "Betreut einen offenen Bitcoin-Short (Auftrag im Chat).",
   "lastTrade": {
     "symbol": "PF_DOGEUSD",
