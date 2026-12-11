@@ -1,30 +1,30 @@
 {
-  "updatedBerlin": "11. Dez. 2026, 17:27",
+  "updatedBerlin": "11. Dez. 2026, 17:33",
   "startCollateral": 10000,
-  "collateral": 9972.42,
+  "collateral": 9973.25,
   "marginUsed": 0,
   "position": null,
   "positions": [],
-  "lastCheckBerlin": "11. Dez. 2026, 17:27",
-  "botStatus": "Kein offener Trade – sucht kurze Trades für schnelle, kleine Gewinne.",
+  "lastCheckBerlin": "11. Dez. 2026, 17:33",
+  "botStatus": "Keine offene Position – wartet auf das nächste kurze Setup (Long oder Short).",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
     "side": "short",
     "entry": 47090.0,
-    "exit": 46751.0,
-    "pnl": 8.24,
+    "exit": 46717.0,
+    "pnl": 7.98,
     "reason": "Geschlossen",
-    "exitedBerlin": "11. Dez. 2026, 17:27"
+    "exitedBerlin": "11. Dez. 2026, 17:33"
   },
   "recentTrades": [
     {
       "symbol": "PF_XBTUSD",
       "side": "short",
       "entry": 47090.0,
-      "exit": 46751.0,
-      "pnl": 8.24,
+      "exit": 46717.0,
+      "pnl": 7.98,
       "reason": "Geschlossen",
-      "exitedBerlin": "11. Dez. 2026, 17:27"
+      "exitedBerlin": "11. Dez. 2026, 17:33"
     },
     {
       "symbol": "PF_DOGEUSD",
