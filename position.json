@@ -1,40 +1,31 @@
 {
-  "updatedBerlin": "11. Dez. 2026, 17:18",
+  "updatedBerlin": "11. Dez. 2026, 17:27",
   "startCollateral": 10000,
-  "collateral": 9964.75,
-  "marginUsed": 228.86,
-  "position": {
+  "collateral": 9972.42,
+  "marginUsed": 0,
+  "position": null,
+  "positions": [],
+  "lastCheckBerlin": "11. Dez. 2026, 17:27",
+  "botStatus": "Kein offener Trade – sucht kurze Trades für schnelle, kleine Gewinne.",
+  "lastTrade": {
     "symbol": "PF_XBTUSD",
     "side": "short",
-    "size": 0.0243,
-    "entry": 47090,
-    "stop": 51176,
-    "target": 40703,
-    "leverage": 5
+    "entry": 47090.0,
+    "exit": 46751.0,
+    "pnl": 8.24,
+    "reason": "Geschlossen",
+    "exitedBerlin": "11. Dez. 2026, 17:27"
   },
-  "positions": [
+  "recentTrades": [
     {
       "symbol": "PF_XBTUSD",
       "side": "short",
-      "size": 0.0243,
-      "entry": 47090,
-      "stop": 51176,
-      "target": 40703,
-      "leverage": 5
-    }
-  ],
-  "lastCheckBerlin": "11. Dez. 2026, 17:18",
-  "botStatus": "Betreut einen offenen Bitcoin-Short (Auftrag im Chat).",
-  "lastTrade": {
-    "symbol": "PF_DOGEUSD",
-    "side": "short",
-    "entry": 0.04658,
-    "exit": 0.04339,
-    "pnl": 682.66,
-    "reason": "Ziel erreicht",
-    "exitedBerlin": "5. Dez. 2026, 13:48"
-  },
-  "recentTrades": [
+      "entry": 47090.0,
+      "exit": 46751.0,
+      "pnl": 8.24,
+      "reason": "Geschlossen",
+      "exitedBerlin": "11. Dez. 2026, 17:27"
+    },
     {
       "symbol": "PF_DOGEUSD",
       "side": "short",
@@ -88,15 +79,6 @@
       "pnl": 118.65,
       "reason": "Manuell geschlossen",
       "exitedBerlin": "4. Dez. 2026, 17:49"
-    },
-    {
-      "symbol": "PF_XBTUSD",
-      "side": "long",
-      "entry": 53343.0,
-      "exit": 51851.15,
-      "pnl": -223.78,
-      "reason": "Notbremse",
-      "exitedBerlin": "3. Dez. 2026, 19:18"
     }
   ]
 }
