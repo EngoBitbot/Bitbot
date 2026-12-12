@@ -1,12 +1,30 @@
 {
-  "updatedBerlin": "12. Dez. 2026, 05:40",
+  "updatedBerlin": "12. Dez. 2026, 05:54",
   "startCollateral": 10000,
-  "collateral": 9882.34,
-  "marginUsed": 0,
-  "position": null,
-  "positions": [],
-  "lastCheckBerlin": "12. Dez. 2026, 05:40",
-  "botStatus": "Kein offener Trade. Wartet auf das nächste saubere Kurz-Setup.",
+  "collateral": 9877.58,
+  "marginUsed": 4762.5,
+  "position": {
+    "symbol": "PF_XBTUSD",
+    "side": "long",
+    "size": 0.2,
+    "entry": 47625,
+    "stop": 46950,
+    "target": 48150,
+    "leverage": 2
+  },
+  "positions": [
+    {
+      "symbol": "PF_XBTUSD",
+      "side": "long",
+      "size": 0.2,
+      "entry": 47625,
+      "stop": 46950,
+      "target": 48150,
+      "leverage": 2
+    }
+  ],
+  "lastCheckBerlin": "12. Dez. 2026, 05:54",
+  "botStatus": "Long Bitcoin offen (Ausbruch über 47.620). Wird geschlossen, sobald nach Gebühren im Plus.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
     "side": "long",
