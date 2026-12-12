@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "12. Dez. 2026, 07:41",
+  "updatedBerlin": "12. Dez. 2026, 07:47",
   "startCollateral": 10000,
   "collateral": 9877.58,
   "marginUsed": 4762.5,
@@ -23,7 +23,7 @@
       "leverage": 2
     }
   ],
-  "lastCheckBerlin": "12. Dez. 2026, 07:41",
+  "lastCheckBerlin": "12. Dez. 2026, 07:47",
   "botStatus": "Long Bitcoin offen (Ausbruch über 47.620). Wird geschlossen, sobald nach Gebühren im Plus.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
