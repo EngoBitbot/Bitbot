@@ -1,47 +1,38 @@
 {
-  "updatedBerlin": "12. Dez. 2026, 01:00",
+  "updatedBerlin": "12. Dez. 2026, 01:09",
   "startCollateral": 10000,
-  "collateral": 9970.46,
-  "marginUsed": 1114.99,
-  "position": {
-    "symbol": "PF_XBTUSD",
-    "side": "short",
-    "size": 0.12,
-    "entry": 46458,
-    "stop": 47270,
-    "target": 45950,
-    "leverage": 5
-  },
-  "positions": [
-    {
-      "symbol": "PF_XBTUSD",
-      "side": "short",
-      "size": 0.12,
-      "entry": 46458,
-      "stop": 47270,
-      "target": 45950,
-      "leverage": 5
-    }
-  ],
-  "lastCheckBerlin": "12. Dez. 2026, 01:00",
-  "botStatus": "Betreut einen kurzen Bitcoin-Short (Ziel 45.950, Stop 47.270).",
+  "collateral": 9875.95,
+  "marginUsed": 0,
+  "position": null,
+  "positions": [],
+  "lastCheckBerlin": "12. Dez. 2026, 01:09",
+  "botStatus": "Kein offener Trade. Wartet auf das nächste saubere Kurz-Setup.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
     "side": "short",
-    "entry": 47090.0,
-    "exit": 46717.0,
-    "pnl": 7.98,
-    "reason": "Geschlossen",
-    "exitedBerlin": "11. Dez. 2026, 17:33"
+    "entry": 46458.0,
+    "exit": 47222.0,
+    "pnl": -97.3,
+    "reason": "Notbremse",
+    "exitedBerlin": "12. Dez. 2026, 01:09"
   },
   "recentTrades": [
+    {
+      "symbol": "PF_XBTUSD",
+      "side": "short",
+      "entry": 46458.0,
+      "exit": 47222.0,
+      "pnl": -97.3,
+      "reason": "Notbremse",
+      "exitedBerlin": "12. Dez. 2026, 01:09"
+    },
     {
       "symbol": "PF_XBTUSD",
       "side": "short",
       "entry": 47090.0,
       "exit": 46717.0,
       "pnl": 7.98,
-      "reason": "Geschlossen",
+      "reason": "Kleiner Gewinn gesichert",
       "exitedBerlin": "11. Dez. 2026, 17:33"
     },
     {
@@ -88,15 +79,6 @@
       "pnl": 204.31,
       "reason": "Ziel erreicht",
       "exitedBerlin": "4. Dez. 2026, 21:15"
-    },
-    {
-      "symbol": "PF_XBTUSD",
-      "side": "short",
-      "entry": 51518.0,
-      "exit": 50727.0,
-      "pnl": 118.65,
-      "reason": "Manuell geschlossen",
-      "exitedBerlin": "4. Dez. 2026, 17:49"
     }
   ]
 }
