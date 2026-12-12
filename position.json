@@ -1,11 +1,11 @@
 {
-  "updatedBerlin": "12. Dez. 2026, 13:31",
+  "updatedBerlin": "12. Dez. 2026, 13:44",
   "startCollateral": 10000,
   "collateral": 9881.21,
   "marginUsed": 0,
   "position": null,
   "positions": [],
-  "lastCheckBerlin": "12. Dez. 2026, 13:31",
+  "lastCheckBerlin": "12. Dez. 2026, 13:44",
   "botStatus": "Kein Trade offen – suche nach dem nächsten kurzen Einstieg (Long oder Short).",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
