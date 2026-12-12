@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "12. Dez. 2026, 16:45",
+  "updatedBerlin": "12. Dez. 2026, 16:48",
   "startCollateral": 10000,
   "collateral": 9888.72,
   "marginUsed": 3245.4,
@@ -23,7 +23,7 @@
       "leverage": 4
     }
   ],
-  "lastCheckBerlin": "12. Dez. 2026, 16:45",
+  "lastCheckBerlin": "12. Dez. 2026, 16:48",
   "botStatus": "BTC-Long offen (0,27 BTC @ 48080) – Rücksetzer zur 15m-EMA9 im 1h-Aufwärtstrend; Stop 47715, Ziel 48450. Schließe sofort, sobald nach beiden Gebühren im Plus.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
