@@ -1,12 +1,30 @@
 {
-  "updatedBerlin": "12. Dez. 2026, 17:30",
+  "updatedBerlin": "12. Dez. 2026, 17:41",
   "startCollateral": 10000,
-  "collateral": 9901.12,
-  "marginUsed": 0,
-  "position": null,
-  "positions": [],
-  "lastCheckBerlin": "12. Dez. 2026, 17:30",
-  "botStatus": "Flat – BTC-Long mit +5.91 USD netto geschlossen. Warte auf nächstes sauberes Kurzfrist-Setup.",
+  "collateral": 9894.62,
+  "marginUsed": 3248.17,
+  "position": {
+    "symbol": "PF_XBTUSD",
+    "side": "long",
+    "size": 0.27,
+    "entry": 48121.0,
+    "stop": 47760,
+    "target": 48490,
+    "leverage": 4
+  },
+  "positions": [
+    {
+      "symbol": "PF_XBTUSD",
+      "side": "long",
+      "size": 0.27,
+      "entry": 48121.0,
+      "stop": 47760,
+      "target": 48490,
+      "leverage": 4
+    }
+  ],
+  "lastCheckBerlin": "12. Dez. 2026, 17:41",
+  "botStatus": "BTC-Long offen (0,27 BTC @ 48121) – Rücksetzer zur 15m-EMA9 im 1h-Aufwärtstrend; Stop 47760, Ziel 48490. Schließe sofort, sobald nach beiden Gebühren im Plus.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
     "side": "long",
