@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "12. Dez. 2026, 00:48",
+  "updatedBerlin": "12. Dez. 2026, 01:00",
   "startCollateral": 10000,
   "collateral": 9970.46,
   "marginUsed": 1114.99,
@@ -23,7 +23,7 @@
       "leverage": 5
     }
   ],
-  "lastCheckBerlin": "12. Dez. 2026, 00:48",
+  "lastCheckBerlin": "12. Dez. 2026, 01:00",
   "botStatus": "Betreut einen kurzen Bitcoin-Short (Ziel 45.950, Stop 47.270).",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
