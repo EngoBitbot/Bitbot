@@ -1,40 +1,31 @@
 {
-  "updatedBerlin": "12. Dez. 2026, 02:52",
+  "updatedBerlin": "12. Dez. 2026, 03:06",
   "startCollateral": 10000,
-  "collateral": 9871.68,
-  "marginUsed": 2848.2,
-  "position": {
+  "collateral": 9882.34,
+  "marginUsed": 0,
+  "position": null,
+  "positions": [],
+  "lastCheckBerlin": "12. Dez. 2026, 03:06",
+  "botStatus": "Kein offener Trade. Wartet auf das nächste saubere Kurz-Setup.",
+  "lastTrade": {
     "symbol": "PF_XBTUSD",
     "side": "long",
-    "size": 0.18,
     "entry": 47470.0,
-    "stop": 46940.0,
-    "target": 47950.0,
-    "leverage": 3
+    "exit": 47553.0,
+    "pnl": 6.39,
+    "reason": "Geschlossen",
+    "exitedBerlin": "12. Dez. 2026, 03:05"
   },
-  "positions": [
+  "recentTrades": [
     {
       "symbol": "PF_XBTUSD",
       "side": "long",
-      "size": 0.18,
       "entry": 47470.0,
-      "stop": 46940.0,
-      "target": 47950.0,
-      "leverage": 3
-    }
-  ],
-  "lastCheckBerlin": "12. Dez. 2026, 02:52",
-  "botStatus": "BTC-Long offen – wird geschlossen, sobald er nach Gebühren im Plus ist.",
-  "lastTrade": {
-    "symbol": "PF_XBTUSD",
-    "side": "short",
-    "entry": 46458.0,
-    "exit": 47222.0,
-    "pnl": -97.3,
-    "reason": "Notbremse",
-    "exitedBerlin": "12. Dez. 2026, 01:09"
-  },
-  "recentTrades": [
+      "exit": 47553.0,
+      "pnl": 6.39,
+      "reason": "Geschlossen",
+      "exitedBerlin": "12. Dez. 2026, 03:05"
+    },
     {
       "symbol": "PF_XBTUSD",
       "side": "short",
@@ -88,15 +79,6 @@
       "pnl": -346.59,
       "reason": "Notbremse",
       "exitedBerlin": "5. Dez. 2026, 03:18"
-    },
-    {
-      "symbol": "PF_XBTUSD",
-      "side": "short",
-      "entry": 49583.0,
-      "exit": 48220.96,
-      "pnl": 204.31,
-      "reason": "Ziel erreicht",
-      "exitedBerlin": "4. Dez. 2026, 21:15"
     }
   ]
 }
