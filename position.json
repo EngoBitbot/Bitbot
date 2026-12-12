@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "12. Dez. 2026, 15:57",
+  "updatedBerlin": "12. Dez. 2026, 16:13",
   "startCollateral": 10000,
   "collateral": 9881.5,
   "marginUsed": 3362.17,
@@ -23,7 +23,7 @@
       "leverage": 4
     }
   ],
-  "lastCheckBerlin": "12. Dez. 2026, 15:57",
+  "lastCheckBerlin": "12. Dez. 2026, 16:13",
   "botStatus": "BTC-Long offen (0,28 BTC @ 48031) – Rücksetzer nach Ausbruch; Stop 47680, Ziel 48400. Schließe sofort, sobald nach beiden Gebühren im Plus.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
