@@ -1,48 +1,39 @@
 {
-  "updatedBerlin": "12. Dez. 2026, 10:01",
+  "updatedBerlin": "12. Dez. 2026, 10:10",
   "startCollateral": 10000,
-  "collateral": 9877.58,
-  "marginUsed": 4762.5,
-  "position": {
-    "symbol": "PF_XBTUSD",
-    "side": "long",
-    "size": 0.2,
-    "entry": 47625,
-    "stop": 46950,
-    "target": 48150,
-    "leverage": 2
-  },
-  "positions": [
-    {
-      "symbol": "PF_XBTUSD",
-      "side": "long",
-      "size": 0.2,
-      "entry": 47625,
-      "stop": 46950,
-      "target": 48150,
-      "leverage": 2
-    }
-  ],
-  "lastCheckBerlin": "12. Dez. 2026, 10:01",
-  "botStatus": "Long Bitcoin offen (Ausbruch über 47.620). Wird geschlossen, sobald nach Gebühren im Plus.",
+  "collateral": 9881.21,
+  "marginUsed": 0,
+  "position": null,
+  "positions": [],
+  "lastCheckBerlin": "12. Dez. 2026, 10:10",
+  "botStatus": "Kein Trade offen – suche nach dem nächsten kurzen Einstieg (Long oder Short).",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
     "side": "long",
-    "entry": 47470.0,
-    "exit": 47553.0,
-    "pnl": 6.39,
+    "entry": 47625.0,
+    "exit": 47667.0,
+    "pnl": 8.4,
     "reason": "Geschlossen",
-    "exitedBerlin": "12. Dez. 2026, 03:05"
+    "exitedBerlin": "12. Dez. 2026, 10:10"
   },
   "recentTrades": [
     {
       "symbol": "PF_XBTUSD",
       "side": "long",
-      "entry": 47470.0,
-      "exit": 47553.0,
-      "pnl": 6.39,
+      "entry": 47625.0,
+      "exit": 47667.0,
+      "pnl": 8.4,
       "reason": "Geschlossen",
-      "exitedBerlin": "12. Dez. 2026, 03:05"
+      "exitedBerlin": "12. Dez. 2026, 10:10"
+    },
+    {
+      "symbol": "PF_XBTUSD",
+      "side": "long",
+      "entry": 47625.0,
+      "exit": 47667.0,
+      "pnl": -1.13,
+      "reason": "Geschlossen",
+      "exitedBerlin": "12. Dez. 2026, 10:10"
     },
     {
       "symbol": "PF_XBTUSD",
@@ -88,15 +79,6 @@
       "pnl": -55.47,
       "reason": "Notbremse",
       "exitedBerlin": "5. Dez. 2026, 06:45"
-    },
-    {
-      "symbol": "PF_XBTUSD",
-      "side": "short",
-      "entry": 43702.0,
-      "exit": 44472.21,
-      "pnl": -346.59,
-      "reason": "Notbremse",
-      "exitedBerlin": "5. Dez. 2026, 03:18"
     }
   ]
 }
