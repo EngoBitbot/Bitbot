@@ -1,11 +1,11 @@
 {
-  "updatedBerlin": "13. Dez. 2026, 07:38",
+  "updatedBerlin": "13. Dez. 2026, 07:54",
   "startCollateral": 10000,
   "collateral": 9588.28,
   "marginUsed": 0,
   "position": null,
   "positions": [],
-  "lastCheckBerlin": "13. Dez. 2026, 07:38",
+  "lastCheckBerlin": "13. Dez. 2026, 07:54",
   "botStatus": "Keine Position offen. Bitcoin-Short wurde per Notbremse mit -176,76 USD geschlossen (Kurssprung auf 48.700). Warte auf das nächste saubere Setup.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
