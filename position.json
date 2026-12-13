@@ -1,12 +1,30 @@
 {
-  "updatedBerlin": "13. Dez. 2026, 23:53",
+  "updatedBerlin": "14. Dez. 2026, 00:05",
   "startCollateral": 10000,
-  "collateral": 9592.67,
-  "marginUsed": 0,
-  "position": null,
-  "positions": [],
-  "lastCheckBerlin": "13. Dez. 2026, 23:53",
-  "botStatus": "Keine offene Position. Heute 3 Verlust-Trades -> Pause bis morgen (14. Dez.), dann wieder neue Trades.",
+  "collateral": 9586.91,
+  "marginUsed": 2879.57,
+  "position": {
+    "symbol": "PF_ETHUSD",
+    "side": "short",
+    "size": 7.8,
+    "entry": 1476.7,
+    "stop": 1496.5,
+    "target": 1465,
+    "leverage": 4
+  },
+  "positions": [
+    {
+      "symbol": "PF_ETHUSD",
+      "side": "short",
+      "size": 7.8,
+      "entry": 1476.7,
+      "stop": 1496.5,
+      "target": 1465,
+      "leverage": 4
+    }
+  ],
+  "lastCheckBerlin": "14. Dez. 2026, 00:05",
+  "botStatus": "Pause vorbei. Offen: ETH Short 7,8 @ 1476,70 (Stop 1496,50, Ziel 1465). Wird geschlossen, sobald netto im Plus.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
     "side": "long",
