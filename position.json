@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "14. Dez. 2026, 00:55",
+  "updatedBerlin": "14. Dez. 2026, 00:56",
   "startCollateral": 10000,
   "collateral": 9592.61,
   "marginUsed": 2857.26,
@@ -23,7 +23,7 @@
       "leverage": 4.0
     }
   ],
-  "lastCheckBerlin": "14. Dez. 2026, 00:55",
+  "lastCheckBerlin": "14. Dez. 2026, 00:56",
   "botStatus": "Offen: BTC Long 0,24 @ 47.621 (Chart sagte Short, per Nutzerregel umgedreht). Stop 47.030, Ziel 47.900.",
   "lastTrade": {
     "symbol": "PF_ETHUSD",
