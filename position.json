@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "13. Dez. 2026, 03:33",
+  "updatedBerlin": "13. Dez. 2026, 03:43",
   "startCollateral": 10000,
   "collateral": 9858.63,
   "marginUsed": 2856,
@@ -23,7 +23,7 @@
       "leverage": 4
     }
   ],
-  "lastCheckBerlin": "13. Dez. 2026, 03:33",
+  "lastCheckBerlin": "13. Dez. 2026, 03:43",
   "botStatus": "Short auf Bitcoin offen (Chart sagte Long, laut deiner Regel umgedreht). Notbremse 48.020, Ziel 47.420 – sobald nach beiden Gebühren im Plus, wird geschlossen.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
