@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "13. Dez. 2026, 11:46",
+  "updatedBerlin": "13. Dez. 2026, 11:54",
   "startCollateral": 10000,
   "collateral": 9589.93,
   "marginUsed": 2025.17,
@@ -23,7 +23,7 @@
       "leverage": 4
     }
   ],
-  "lastCheckBerlin": "13. Dez. 2026, 11:46",
+  "lastCheckBerlin": "13. Dez. 2026, 11:54",
   "botStatus": "Long Bitcoin 0.17 @ 47.651 offen (Chart sagte Short, laut deiner Regel umgedreht). Stop 47.090, Ziel 47.950; wird schon bei kleinem Netto-Plus geschlossen.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
