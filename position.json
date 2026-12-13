@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "13. Dez. 2026, 09:49",
+  "updatedBerlin": "13. Dez. 2026, 09:56",
   "startCollateral": 10000,
   "collateral": 9582.97,
   "marginUsed": 2655.29,
@@ -23,7 +23,7 @@
       "leverage": 4
     }
   ],
-  "lastCheckBerlin": "13. Dez. 2026, 09:49",
+  "lastCheckBerlin": "13. Dez. 2026, 09:56",
   "botStatus": "Bitcoin-Short offen (0,22 BTC @ 48.278). Das Chart-Signal war Long, laut deiner Regel umgedreht. Stop 48.740, Ziel 47.950. Wird geschlossen, sobald er nach beiden Gebühren im Plus ist.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
