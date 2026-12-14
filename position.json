@@ -1,11 +1,11 @@
 {
-  "updatedBerlin": "14. Dez. 2026, 04:02",
+  "updatedBerlin": "14. Dez. 2026, 04:15",
   "startCollateral": 10000,
   "collateral": 9701.42,
   "marginUsed": 0,
   "position": null,
   "positions": [],
-  "lastCheckBerlin": "14. Dez. 2026, 04:02",
+  "lastCheckBerlin": "14. Dez. 2026, 04:15",
   "botStatus": "Keine offene Position. Letzter Trade: ETH Short +9,56 USD netto. Suche weiter nach kleinen Gewinnen.",
   "lastTrade": {
     "symbol": "PF_ETHUSD",
