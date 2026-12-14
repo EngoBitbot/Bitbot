@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "14. Dez. 2026, 05:37",
+  "updatedBerlin": "14. Dez. 2026, 05:51",
   "startCollateral": 10000,
   "collateral": 9711.51,
   "marginUsed": 2479.63,
@@ -23,7 +23,7 @@
       "leverage": 4
     }
   ],
-  "lastCheckBerlin": "14. Dez. 2026, 05:37",
+  "lastCheckBerlin": "14. Dez. 2026, 05:51",
   "botStatus": "Offen: Bitcoin Long 0,21 @ 47.231 (Chart-Signal Short, per Regel umgekehrt). Stop 46.600, Ziel 47.550.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
