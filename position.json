@@ -1,11 +1,11 @@
 {
-  "updatedBerlin": "14. Dez. 2026, 08:37",
+  "updatedBerlin": "14. Dez. 2026, 08:47",
   "startCollateral": 10000,
   "collateral": 9724.4,
   "marginUsed": 0,
   "position": null,
   "positions": [],
-  "lastCheckBerlin": "14. Dez. 2026, 08:37",
+  "lastCheckBerlin": "14. Dez. 2026, 08:47",
   "botStatus": "Keine offene Position. Letzter Trade: BTC Long +7,92 USD netto. Tageslimit (8 Einstiege) erreicht, neue Trades ab Mitternacht.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
