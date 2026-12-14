@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "14. Dez. 2026, 03:41",
+  "updatedBerlin": "14. Dez. 2026, 03:50",
   "startCollateral": 10000,
   "collateral": 9687.49,
   "marginUsed": 2186.54,
@@ -23,7 +23,7 @@
       "leverage": 4.0
     }
   ],
-  "lastCheckBerlin": "14. Dez. 2026, 03:41",
+  "lastCheckBerlin": "14. Dez. 2026, 03:50",
   "botStatus": "ETH Short 5,9 offen seit 03:41 (Chart zeigte Long, per Regel umgedreht). Stop 1.506, Ziel 1.472.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
