@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "14. Dez. 2026, 01:47",
+  "updatedBerlin": "14. Dez. 2026, 02:06",
   "startCollateral": 10000,
   "collateral": 9637.02,
   "marginUsed": 2656.62,
@@ -23,7 +23,7 @@
       "leverage": 4.0
     }
   ],
-  "lastCheckBerlin": "14. Dez. 2026, 01:47",
+  "lastCheckBerlin": "14. Dez. 2026, 02:06",
   "botStatus": "Offen: ETH Short 7,2 @ 1.475,90 (Chart sagte Long, per Nutzerregel umgedreht). Stop 1.497,50, Ziel 1.466.",
   "lastTrade": {
     "symbol": "PF_ETHUSD",
