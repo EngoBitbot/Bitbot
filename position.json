@@ -1,48 +1,30 @@
 {
-  "updatedBerlin": "14. Dez. 2026, 00:56",
+  "updatedBerlin": "14. Dez. 2026, 01:12",
   "startCollateral": 10000,
-  "collateral": 9592.61,
-  "marginUsed": 2857.26,
-  "position": {
+  "collateral": 9613.28,
+  "marginUsed": 0,
+  "position": null,
+  "positions": [],
+  "lastCheckBerlin": "14. Dez. 2026, 01:12",
+  "botStatus": "Keine offene Position. Letzter Trade: BTC Long +14,96 USD netto. Suche weiter nach kleinen Gewinnen.",
+  "lastTrade": {
     "symbol": "PF_XBTUSD",
     "side": "long",
-    "size": 0.24,
     "entry": 47621.0,
-    "stop": 47030.0,
-    "target": 47900.0,
-    "leverage": 4.0
-  },
-  "positions": [
-    {
-      "symbol": "PF_XBTUSD",
-      "side": "long",
-      "size": 0.24,
-      "entry": 47621.0,
-      "stop": 47030.0,
-      "target": 47900.0,
-      "leverage": 4.0
-    }
-  ],
-  "lastCheckBerlin": "14. Dez. 2026, 00:56",
-  "botStatus": "Offen: BTC Long 0,24 @ 47.621 (Chart sagte Short, per Nutzerregel umgedreht). Stop 47.030, Ziel 47.900.",
-  "lastTrade": {
-    "symbol": "PF_ETHUSD",
-    "side": "short",
-    "entry": 1476.7,
-    "exit": 1474.5,
-    "pnl": 5.65,
+    "exit": 47731.0,
+    "pnl": 14.96,
     "reason": "Geschlossen",
-    "exitedBerlin": "14. Dez. 2026, 00:15"
+    "exitedBerlin": "14. Dez. 2026, 01:12"
   },
   "recentTrades": [
     {
-      "symbol": "PF_ETHUSD",
-      "side": "short",
-      "entry": 1476.7,
-      "exit": 1474.5,
-      "pnl": 5.65,
+      "symbol": "PF_XBTUSD",
+      "side": "long",
+      "entry": 47621.0,
+      "exit": 47731.0,
+      "pnl": 14.96,
       "reason": "Geschlossen",
-      "exitedBerlin": "14. Dez. 2026, 00:15"
+      "exitedBerlin": "14. Dez. 2026, 01:12"
     },
     {
       "symbol": "PF_XBTUSD",
