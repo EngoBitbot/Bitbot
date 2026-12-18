@@ -1,30 +1,30 @@
 {
-  "updatedBerlin": "19. Dez. 2026, 00:03",
+  "updatedBerlin": "19. Dez. 2026, 00:10",
   "startCollateral": 10000,
-  "collateral": 9618.31,
-  "marginUsed": 2025.87,
+  "collateral": 9620.25,
+  "marginUsed": 2018.45,
   "position": {
-    "symbol": "PF_ETHUSD",
+    "symbol": "PF_SOLUSD",
     "side": "short",
-    "size": 4,
-    "entry": 1519.4,
-    "stop": 1555,
-    "target": 1485,
+    "size": 105,
+    "entry": 57.67,
+    "stop": 59,
+    "target": 56.3,
     "leverage": 3
   },
   "positions": [
     {
-      "symbol": "PF_ETHUSD",
+      "symbol": "PF_SOLUSD",
       "side": "short",
-      "size": 4,
-      "entry": 1519.4,
-      "stop": 1555,
-      "target": 1485,
+      "size": 105,
+      "entry": 57.67,
+      "stop": 59,
+      "target": 56.3,
       "leverage": 3
     }
   ],
-  "lastCheckBerlin": "19. Dez. 2026, 00:03",
-  "botStatus": "Aktiv: 1 Position offen (ETH Short; 1/8 Tages-Einstiege, 1 Gewinn / 0 Verluste heute).",
+  "lastCheckBerlin": "19. Dez. 2026, 00:10",
+  "botStatus": "Aktiv: 1 Position offen (SOL Short; 2/8 Tages-Einstiege, 2 Gewinne / 0 Verluste heute).",
   "lastTrade": null,
   "recentTrades": [
     {
