@@ -1,9 +1,17 @@
 {
-  "updatedBerlin": "18. Dez. 2026, 21:22",
+  "updatedBerlin": "18. Dez. 2026, 21:32",
   "startCollateral": 10000,
-  "collateral": 9731.34,
-  "marginUsed": 3989.64,
-  "position": null,
+  "collateral": 9734.11,
+  "marginUsed": 2133.66,
+  "position": {
+    "symbol": "PF_ETHUSD",
+    "side": "short",
+    "size": 4.3,
+    "entry": 1488.6,
+    "stop": 1520,
+    "target": 1460,
+    "leverage": 3
+  },
   "positions": [
     {
       "symbol": "PF_ETHUSD",
@@ -13,21 +21,29 @@
       "stop": 1520,
       "target": 1460,
       "leverage": 3
-    },
+    }
+  ],
+  "lastCheckBerlin": "18. Dez. 2026, 21:32",
+  "botStatus": "Aktiv: 1 Position offen (ETH Short; FET Long mit +0,91 USD netto geschlossen; 4/8 Tages-Einstiege, 3 Gewinne / 0 Verluste heute).",
+  "lastTrade": {
+    "symbol": "PF_FETUSD",
+    "side": "long",
+    "entry": 0.08838,
+    "exit": null,
+    "pnl": 4.62,
+    "reason": "Geschlossen",
+    "exitedBerlin": ""
+  },
+  "recentTrades": [
     {
       "symbol": "PF_FETUSD",
       "side": "long",
-      "size": 42000,
       "entry": 0.08838,
-      "stop": 0.0862,
-      "target": 0.0902,
-      "leverage": 2
-    }
-  ],
-  "lastCheckBerlin": "18. Dez. 2026, 21:22",
-  "botStatus": "Aktiv: 2 Positionen offen (ETH Short + FET Long, 4/8 Tages-Einstiege, 2 Gewinne / 0 Verluste heute).",
-  "lastTrade": null,
-  "recentTrades": [
+      "exit": null,
+      "pnl": 4.62,
+      "reason": "Geschlossen",
+      "exitedBerlin": ""
+    },
     {
       "symbol": "PF_XBTUSD",
       "side": "long",
@@ -81,15 +97,6 @@
       "pnl": -55.47,
       "reason": "Notbremse",
       "exitedBerlin": "5. Dez. 2026, 06:45"
-    },
-    {
-      "symbol": "PF_XBTUSD",
-      "side": "short",
-      "entry": 43702.0,
-      "exit": 44472.21,
-      "pnl": -346.59,
-      "reason": "Notbremse",
-      "exitedBerlin": "5. Dez. 2026, 03:18"
     }
   ]
 }
