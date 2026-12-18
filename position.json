@@ -1,17 +1,9 @@
 {
-  "updatedBerlin": "18. Dez. 2026, 21:08",
+  "updatedBerlin": "18. Dez. 2026, 21:22",
   "startCollateral": 10000,
-  "collateral": 9733.2,
-  "marginUsed": 2133.66,
-  "position": {
-    "symbol": "PF_ETHUSD",
-    "side": "short",
-    "size": 4.3,
-    "entry": 1488.6,
-    "stop": 1520,
-    "target": 1460,
-    "leverage": 3
-  },
+  "collateral": 9731.34,
+  "marginUsed": 3989.64,
+  "position": null,
   "positions": [
     {
       "symbol": "PF_ETHUSD",
@@ -21,9 +13,18 @@
       "stop": 1520,
       "target": 1460,
       "leverage": 3
+    },
+    {
+      "symbol": "PF_FETUSD",
+      "side": "long",
+      "size": 42000,
+      "entry": 0.08838,
+      "stop": 0.0862,
+      "target": 0.0902,
+      "leverage": 2
     }
   ],
-  "lastCheckBerlin": "18. Dez. 2026, 21:08",
+  "lastCheckBerlin": "18. Dez. 2026, 21:22",
   "botStatus": "Offener Trade: ETH Short 4,3 ETH (3x) ab 1.488,60 USD, Stop 1.520,00 USD, Ziel 1.460,00 USD. Schließt sofort bei Netto-Plus nach beiden Gebühren.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
