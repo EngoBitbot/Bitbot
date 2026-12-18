@@ -1,12 +1,30 @@
 {
-  "updatedBerlin": "14. Dez. 2026, 12:14",
+  "updatedBerlin": "18. Dez. 2026, 17:38",
   "startCollateral": 10000,
-  "collateral": 9724.4,
-  "marginUsed": 0,
-  "position": null,
-  "positions": [],
-  "lastCheckBerlin": "14. Dez. 2026, 12:14",
-  "botStatus": "Keine offene Position. Letzter Trade: BTC Long +7,92 USD netto. Tageslimit (8 Einstiege) erreicht, neue Trades ab Mitternacht.",
+  "collateral": 9721.04,
+  "marginUsed": 2241,
+  "position": {
+    "symbol": "PF_ETHUSD",
+    "side": "short",
+    "size": 4.5,
+    "entry": 1494,
+    "stop": 1525,
+    "target": 1465,
+    "leverage": 3
+  },
+  "positions": [
+    {
+      "symbol": "PF_ETHUSD",
+      "side": "short",
+      "size": 4.5,
+      "entry": 1494,
+      "stop": 1525,
+      "target": 1465,
+      "leverage": 3
+    }
+  ],
+  "lastCheckBerlin": "18. Dez. 2026, 17:38",
+  "botStatus": "Offener Trade: ETH Short 4,5 ETH (3x) ab 1.494,00 USD, Stop 1.525,00 USD, Ziel 1.465,00 USD. Schließt sofort bei Netto-Plus nach beiden Gebühren.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
     "side": "long",
