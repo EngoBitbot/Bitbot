@@ -1,48 +1,48 @@
 {
-  "updatedBerlin": "18. Dez. 2026, 18:01",
+  "updatedBerlin": "18. Dez. 2026, 18:12",
   "startCollateral": 10000,
-  "collateral": 9721.04,
-  "marginUsed": 2241,
+  "collateral": 9727.33,
+  "marginUsed": 1926.4,
   "position": {
-    "symbol": "PF_ETHUSD",
+    "symbol": "PF_XBTUSD",
     "side": "short",
-    "size": 4.5,
-    "entry": 1494,
-    "stop": 1525,
-    "target": 1465,
-    "leverage": 3
+    "size": 0.17,
+    "entry": 45327,
+    "stop": 46200,
+    "target": 44850,
+    "leverage": 4
   },
   "positions": [
     {
-      "symbol": "PF_ETHUSD",
+      "symbol": "PF_XBTUSD",
       "side": "short",
-      "size": 4.5,
-      "entry": 1494,
-      "stop": 1525,
-      "target": 1465,
-      "leverage": 3
+      "size": 0.17,
+      "entry": 45327,
+      "stop": 46200,
+      "target": 44850,
+      "leverage": 4
     }
   ],
-  "lastCheckBerlin": "18. Dez. 2026, 18:01",
-  "botStatus": "Offener Trade: ETH Short 4,5 ETH (3x) ab 1.494,00 USD, Stop 1.525,00 USD, Ziel 1.465,00 USD. Schließt sofort bei Netto-Plus nach beiden Gebühren.",
+  "lastCheckBerlin": "18. Dez. 2026, 18:12",
+  "botStatus": "Offener Trade: BTC Short 0,17 BTC (4x) ab 45.327,00 USD, Stop 46.200,00 USD, Ziel 44.850,00 USD. Schließt sofort bei Netto-Plus nach beiden Gebühren.",
   "lastTrade": {
-    "symbol": "PF_XBTUSD",
-    "side": "long",
-    "entry": 47231.0,
-    "exit": 47316.0,
-    "pnl": 7.92,
+    "symbol": "PF_ETHUSD",
+    "side": "short",
+    "entry": 1494.0,
+    "exit": 1491.0,
+    "pnl": 6.78,
     "reason": "Geschlossen",
-    "exitedBerlin": "14. Dez. 2026, 06:07"
+    "exitedBerlin": "18. Dez. 2026, 18:12"
   },
   "recentTrades": [
     {
-      "symbol": "PF_XBTUSD",
-      "side": "long",
-      "entry": 47231.0,
-      "exit": 47316.0,
-      "pnl": 7.92,
+      "symbol": "PF_ETHUSD",
+      "side": "short",
+      "entry": 1494.0,
+      "exit": 1491.0,
+      "pnl": 6.78,
       "reason": "Geschlossen",
-      "exitedBerlin": "14. Dez. 2026, 06:07"
+      "exitedBerlin": "18. Dez. 2026, 18:12"
     },
     {
       "symbol": "PF_XBTUSD",
