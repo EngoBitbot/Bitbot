@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "18. Dez. 2026, 18:53",
+  "updatedBerlin": "18. Dez. 2026, 19:03",
   "startCollateral": 10000,
   "collateral": 9733.2,
   "marginUsed": 2133.66,
@@ -23,7 +23,7 @@
       "leverage": 3
     }
   ],
-  "lastCheckBerlin": "18. Dez. 2026, 18:53",
+  "lastCheckBerlin": "18. Dez. 2026, 19:03",
   "botStatus": "Offener Trade: ETH Short 4,3 ETH (3x) ab 1.488,60 USD, Stop 1.520,00 USD, Ziel 1.460,00 USD. Schließt sofort bei Netto-Plus nach beiden Gebühren.",
   "lastTrade": {
     "symbol": "PF_XBTUSD",
