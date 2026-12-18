@@ -1,0 +1,490 @@
+{
+  "paper_only": true,
+  "badge": "PAPER / Spielgeld",
+  "updated_at": "2026-12-18T22:06:30Z",
+  "started_at": "2026-12-18T21:36:57Z",
+  "uptime_hours": 0.49,
+  "bot_status": "running",
+  "wallet": {
+    "start_usd": 1000.0,
+    "cash_usd": 929.5206,
+    "open_value_usd": 72.435,
+    "equity_usd": 1001.9556,
+    "realized_pnl_usd": 4.5206,
+    "unrealized_pnl_usd": -2.565,
+    "total_pnl_usd": 1.9556,
+    "total_pnl_pct": 0.2
+  },
+  "stats": {
+    "cycles": 71,
+    "trade_count": 9,
+    "open_count": 3,
+    "closed_count": 6,
+    "green_count": 3,
+    "red_count": 3,
+    "win_rate_pct": 50.0,
+    "coins_scanned": 3829,
+    "coins_signaled": 36,
+    "coins_rejected": 28,
+    "rejects_by_gate": {
+      "gate1_authority": 0,
+      "gate2_sell_sim": 5,
+      "gate3_liquidity": 11,
+      "gate4_holders": 1,
+      "gate5_creator": 1,
+      "gate6_chase_impact": 9,
+      "gate7_freshness": 1
+    }
+  },
+  "signal_panel": {
+    "symbol": "PAW",
+    "score": 72,
+    "dev_wallet": {
+      "meter_pct": 72,
+      "flat": true,
+      "label": "0-Bag (kein Dump)"
+    },
+    "whales": {
+      "meter_pct": 68,
+      "label": "Top-10: 14.5% (<30%)"
+    },
+    "insiders": {
+      "meter_pct": 90,
+      "label": "Kein Cluster erkannt"
+    },
+    "kols": {
+      "meter_pct": 15,
+      "configured_count": 0,
+      "label": "Liste leer (keine Gratis-Live-API)"
+    }
+  },
+  "lead_position": {
+    "mint": "DmgHB6B3JjuwB6jNupRJsVWthixqkYgY8ziDAb5Rpump",
+    "symbol": "PAW",
+    "name": "The Lucky Paw",
+    "pair_url": "https://dexscreener.com/solana/2nhytdftdnzbpdrhsjqva2ma7qoxwwmw6bnrhbwyhmgp",
+    "market_cap_usd": 3727.47,
+    "volume_h1_usd": 4800.36,
+    "liquidity_usd": 3929.58,
+    "holders": 28,
+    "entry_price_usd": 4.02476931738036e-06,
+    "last_price_usd": 3.946350712000521e-06,
+    "pnl_usd": -0.4871,
+    "pnl_pct": -1.95,
+    "dev_flat": true,
+    "signal_score": 72,
+    "tp_stage": 0,
+    "stop_price_usd": 3.0185769880352698e-06
+  },
+  "open_positions": [
+    {
+      "trade_id": "P-0001",
+      "mint": "HuxjYtizsnppHDmragXZkTW28MBxMjZVrf1iPvropump",
+      "symbol": "altman",
+      "name": "altman",
+      "pair_url": "https://dexscreener.com/solana/gmjybomkh3wtqxqygcfkqn8s3er675ewmfwd9ufpjpaf",
+      "entry_usd": 25.0,
+      "current_value_usd": 23.8974,
+      "entry_price_usd": 1.6606174899938128e-06,
+      "last_price_usd": 1.5873770848175288e-06,
+      "stop_price_usd": 1.2454631174953596e-06,
+      "pnl_usd": -1.1026,
+      "pnl_pct": -4.41,
+      "tp_stage": 0,
+      "signal_score": 61,
+      "dev_flat": true,
+      "top10_pct": 0.27,
+      "market_cap_usd": 1605.04,
+      "volume_h1_usd": 13768.54,
+      "liquidity_usd": 9801.19,
+      "holders": 51
+    },
+    {
+      "trade_id": "P-0007",
+      "mint": "88QUkTiX1RhtLcau5ZH2ro2NG25hRgA5mBtGVumXpump",
+      "symbol": "GUT",
+      "name": "Gently Used Tesla",
+      "pair_url": "https://dexscreener.com/solana/3xibjtegyg4mkorekirznugwtca3vwxs3tcs5ohheft8",
+      "entry_usd": 25.0,
+      "current_value_usd": 24.0247,
+      "entry_price_usd": 1.6519709122910278e-06,
+      "last_price_usd": 1.5875226371686543e-06,
+      "stop_price_usd": 1.2389781842182708e-06,
+      "pnl_usd": -0.9753,
+      "pnl_pct": -3.9,
+      "tp_stage": 0,
+      "signal_score": 66,
+      "dev_flat": true,
+      "top10_pct": 0.0,
+      "market_cap_usd": 1605.2,
+      "volume_h1_usd": 8419.71,
+      "liquidity_usd": 3606.37,
+      "holders": 50
+    },
+    {
+      "trade_id": "P-0009",
+      "mint": "DmgHB6B3JjuwB6jNupRJsVWthixqkYgY8ziDAb5Rpump",
+      "symbol": "PAW",
+      "name": "The Lucky Paw",
+      "pair_url": "https://dexscreener.com/solana/2nhytdftdnzbpdrhsjqva2ma7qoxwwmw6bnrhbwyhmgp",
+      "entry_usd": 25.0,
+      "current_value_usd": 24.5129,
+      "entry_price_usd": 4.02476931738036e-06,
+      "last_price_usd": 3.946350712000521e-06,
+      "stop_price_usd": 3.0185769880352698e-06,
+      "pnl_usd": -0.4871,
+      "pnl_pct": -1.95,
+      "tp_stage": 0,
+      "signal_score": 72,
+      "dev_flat": true,
+      "top10_pct": 14.52,
+      "market_cap_usd": 3727.47,
+      "volume_h1_usd": 4800.36,
+      "liquidity_usd": 3929.58,
+      "holders": 28
+    }
+  ],
+  "recent_logs": [
+    {
+      "ts": "2026-12-18T22:04:34Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "PAW",
+      "mint": "DmgHB6B3JjuwB6jNupRJsVWthixqkYgY8ziDAb5Rpump",
+      "note": "P-0009 $25.00 @ $0.00000402 | score=72 | no_history_halved_50pct | top10=14.52%"
+    },
+    {
+      "ts": "2026-12-18T22:04:27Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "VECTORX",
+      "mint": "HV3ZoZCH3o4jKXUQApwX2toCMJ4X6mph7WVejoRpFztz",
+      "note": "score=67 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-18T22:03:11Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "Zoose",
+      "mint": "AZVihsqSi6FUHzK5xjHsgUnYAeQa4LZULhKRccJKNug3",
+      "note": "score=53 | Round-trip loss 99.99% / excess tax 0.00% (limit <10% tax, <15% total)"
+    },
+    {
+      "ts": "2026-12-18T22:02:51Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "TRD",
+      "mint": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump",
+      "note": "score=54 | Chased +52.16% vs signal price (limit <=+15%)"
+    },
+    {
+      "ts": "2026-12-18T22:02:43Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "Tesla",
+      "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
+      "note": "P-0008 TP3 (+48.3%) | exit=$11.12 | total PnL=$+7.62 (+30.5%)"
+    },
+    {
+      "ts": "2026-12-18T22:00:12Z",
+      "level": "TP",
+      "action": "PARTIAL_TP2",
+      "symbol": "Tesla",
+      "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
+      "note": "sold 50% for $10.20 (PnL +$2.70, +35.6%)"
+    },
+    {
+      "ts": "2026-12-18T21:59:47Z",
+      "level": "TP",
+      "action": "PARTIAL_TP1",
+      "symbol": "Tesla",
+      "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
+      "note": "sold 40% for $11.30 (PnL +$1.30, +12.0%)"
+    },
+    {
+      "ts": "2026-12-18T21:59:06Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "Tesla",
+      "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
+      "note": "P-0008 $25.00 @ $0.00003941 | score=77 | no_history_halved_50pct | top10=15.76%"
+    },
+    {
+      "ts": "2026-12-18T21:58:08Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "ComeSee",
+      "mint": "GbV251rGPibo7gNg7sGUTABbxDQgSDDGoKoERyBtpump",
+      "note": "score=55 | Jupiter 100% sell sim failed (possible honeypot): HTTP 400"
+    },
+    {
+      "ts": "2026-12-18T21:57:53Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "AGI",
+      "mint": "E47fD2t1tUfDebhfY8SkLtr11BkvpiF3rynxk3LAWmH",
+      "note": "score=95 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-18T21:57:49Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "Solmance",
+      "mint": "292BGwTpU6K6Gk3TAmJjF4itaLYy1bxCRPoNZCa1pump",
+      "note": "score=68 | Price impact 3.42% (limit <=3%)"
+    },
+    {
+      "ts": "2026-12-18T21:57:43Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "AURA",
+      "mint": "FHBRQojMU1XFg8LinP7aSyBUcmB5KpZF73FiK3tXvReE",
+      "note": "score=52 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-18T21:57:19Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "Jesus",
+      "mint": "8EK61xdz2UcbvvCpK2SGSY7auVMP42DGsUxoLvUKWCTz",
+      "note": "score=66 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-18T21:57:00Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "AGNTS",
+      "mint": "CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS",
+      "note": "score=78 | Price impact 4.25% (limit <=3%)"
+    },
+    {
+      "ts": "2026-12-18T21:56:53Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "SLOP",
+      "mint": "AH8Quw5Q4ezdthGVn9PUeHeEL2PL9jp6s1TLqK7wnuaR",
+      "note": "score=57 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-18T21:56:04Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "rawr",
+      "mint": "2928yCrr43GjEWm7L2rpr4xUo5RTGhzEkrCkXAaPpump",
+      "note": "score=78 | Price impact 3.63% (limit <=3%)"
+    },
+    {
+      "ts": "2026-12-18T21:55:52Z",
+      "level": "INFO",
+      "action": "REJECT[gate5_creator]",
+      "symbol": "SLOP",
+      "mint": "EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump",
+      "note": "score=76 | Creator rugged 2 of last 9 launches (limit <2)"
+    },
+    {
+      "ts": "2026-12-18T21:55:45Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "AGI",
+      "mint": "5FUyehPxLxbyZzZdpCxsf8Sp1X4ZS9Z7qGT5wF5fkog6",
+      "note": "score=77 | Round-trip loss 99.29% / excess tax 0.00% (limit <10% tax, <15% total)"
+    },
+    {
+      "ts": "2026-12-18T21:55:41Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "SLOP",
+      "mint": "EfZoB6tsEetAUL5P53JkNQiN8UVgm6cwM5TD7GVRVHjb",
+      "note": "score=64 | Round-trip loss 100.00% / excess tax 0.00% (limit <10% tax, <15% total)"
+    },
+    {
+      "ts": "2026-12-18T21:55:37Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "MACH",
+      "mint": "9ZFzWhyNjSVKPovTQbCqV7MTCuR2hfuSLnf88BfUg7LY",
+      "note": "score=73 | No verified burned/locked (>=30d) LP found"
+    }
+  ],
+  "entries": [
+    {
+      "trade_id": "P-0009",
+      "ts": "2026-12-18T22:04:34Z",
+      "mint": "DmgHB6B3JjuwB6jNupRJsVWthixqkYgY8ziDAb5Rpump",
+      "symbol": "PAW",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 4.02476931738036e-06,
+      "signal_score": 72,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
+    {
+      "trade_id": "P-0008",
+      "ts": "2026-12-18T21:59:06Z",
+      "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
+      "symbol": "Tesla",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 3.94094316299277e-05,
+      "signal_score": 77,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "WIN",
+      "pnl_usd": 7.6156,
+      "pnl_pct": 30.46,
+      "exit_reason": "TP3 (+48.3%)",
+      "closed_at": "2026-12-18T22:02:43Z"
+    },
+    {
+      "trade_id": "P-0007",
+      "ts": "2026-12-18T21:49:54Z",
+      "mint": "88QUkTiX1RhtLcau5ZH2ro2NG25hRgA5mBtGVumXpump",
+      "symbol": "GUT",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 1.6519709122910278e-06,
+      "signal_score": 66,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
+    {
+      "trade_id": "P-0006",
+      "ts": "2026-12-18T21:47:48Z",
+      "mint": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM",
+      "symbol": "iSWARM",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 1.1737394217551855e-05,
+      "signal_score": 56,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "WIN",
+      "pnl_usd": 9.8029,
+      "pnl_pct": 39.21,
+      "exit_reason": "TP3 (+50.9%)",
+      "closed_at": "2026-12-18T21:49:38Z"
+    },
+    {
+      "trade_id": "P-0005",
+      "ts": "2026-12-18T21:47:35Z",
+      "mint": "47miQAsYcy3s7F6SSz6c1HYMxfZqs1rTCeQT4X7Hpump",
+      "symbol": "AGI",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 4.20992703406164e-06,
+      "signal_score": 61,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "LOSS",
+      "pnl_usd": -7.0019,
+      "pnl_pct": -28.01,
+      "exit_reason": "STOP_LOSS (-28.0%)",
+      "closed_at": "2026-12-18T21:55:30Z"
+    },
+    {
+      "trade_id": "P-0004",
+      "ts": "2026-12-18T21:43:50Z",
+      "mint": "CYbqp68FwEBDTRDjSEWtHSUZNxRNxNBSjDcKjKfspump",
+      "symbol": "RATLA",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 2.8905585667100836e-06,
+      "signal_score": 66,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "LOSS",
+      "pnl_usd": -9.1719,
+      "pnl_pct": -36.69,
+      "exit_reason": "STOP_LOSS (-36.7%)",
+      "closed_at": "2026-12-18T21:46:16Z"
+    },
+    {
+      "trade_id": "P-0003",
+      "ts": "2026-12-18T21:37:38Z",
+      "mint": "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM",
+      "symbol": "iSWARM",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 2.7149694398540222e-05,
+      "signal_score": 61,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "LOSS",
+      "pnl_usd": -4.595,
+      "pnl_pct": -18.38,
+      "exit_reason": "STOP_LOSS (-38.2%)",
+      "closed_at": "2026-12-18T21:47:30Z"
+    },
+    {
+      "trade_id": "P-0002",
+      "ts": "2026-12-18T21:37:33Z",
+      "mint": "2928yCrr43GjEWm7L2rpr4xUo5RTGhzEkrCkXAaPpump",
+      "symbol": "rawr",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 4.9856869997366005e-06,
+      "signal_score": 53,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "WIN",
+      "pnl_usd": 7.8709,
+      "pnl_pct": 31.48,
+      "exit_reason": "TP3 (+41.8%)",
+      "closed_at": "2026-12-18T21:40:46Z"
+    },
+    {
+      "trade_id": "P-0001",
+      "ts": "2026-12-18T21:37:02Z",
+      "mint": "HuxjYtizsnppHDmragXZkTW28MBxMjZVrf1iPvropump",
+      "symbol": "altman",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 1.6606174899938128e-06,
+      "signal_score": 61,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    }
+  ],
+  "audit": {
+    "rejected_then_ran": [
+      {
+        "mint": "FD2tagqfP3GZJZqdMCzpkSWRqAaJnpU1qe2oe8mzQ7i4",
+        "symbol": "CATGPT",
+        "max_mult": 45094.48,
+        "gate_failed": "gate3_liquidity",
+        "reason": "No verified burned/locked (>=30d) LP found",
+        "signal_price_usd": 8.256e-06,
+        "max_price_usd": 0.3723
+      },
+      {
+        "mint": "EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump",
+        "symbol": "SLOP",
+        "max_mult": 4.2,
+        "gate_failed": "gate5_creator",
+        "reason": "Creator rugged 2 of last 9 launches (limit <2)",
+        "signal_price_usd": 6.539e-06,
+        "max_price_usd": 2.745e-05
+      },
+      {
+        "mint": "8eJLRGsTppJz31crv6a5bnrz5zbeQRYyVDpg1mebzLNz",
+        "symbol": "Spacecat",
+        "max_mult": 4.14,
+        "gate_failed": "gate3_liquidity",
+        "reason": "No verified burned/locked (>=30d) LP found",
+        "signal_price_usd": 0.0009694,
+        "max_price_usd": 0.004011
+      },
+      {
+        "mint": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump",
+        "symbol": "TRD",
+        "max_mult": 2.67,
+        "gate_failed": "gate6_chase_impact",
+        "reason": "Price impact 3.20% (limit <=3%)",
+        "signal_price_usd": 2.158e-05,
+        "max_price_usd": 5.769e-05
+      }
+    ],
+    "passed_then_rugged": []
+  }
+}
