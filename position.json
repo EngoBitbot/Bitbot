@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "18. Dez. 2026, 22:14",
+  "updatedBerlin": "18. Dez. 2026, 22:24",
   "startCollateral": 10000,
   "collateral": 9732.12,
   "marginUsed": 4115.23,
@@ -24,8 +24,8 @@
       "leverage": 2
     }
   ],
-  "lastCheckBerlin": "18. Dez. 2026, 22:14",
-  "botStatus": "Aktiv: 2 Positionen offen (ETH Short + FET Long neu bei 0,08807 USD; 5/8 Tages-Einstiege, 3 Gewinne / 0 Verluste heute).",
+  "lastCheckBerlin": "18. Dez. 2026, 22:24",
+  "botStatus": "Aktiv: 2 Positionen offen (ETH Short + FET Long; 5/8 Tages-Einstiege, 3 Gewinne / 0 Verluste heute).",
   "lastTrade": null,
   "recentTrades": [
     {
