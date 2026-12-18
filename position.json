@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "18. Dez. 2026, 21:42",
+  "updatedBerlin": "18. Dez. 2026, 21:51",
   "startCollateral": 10000,
   "collateral": 9734.11,
   "marginUsed": 2133.66,
@@ -23,7 +23,7 @@
       "leverage": 3
     }
   ],
-  "lastCheckBerlin": "18. Dez. 2026, 21:42",
+  "lastCheckBerlin": "18. Dez. 2026, 21:51",
   "botStatus": "Aktiv: 1 Position offen (ETH Short; FET Long mit +0,91 USD netto geschlossen; 4/8 Tages-Einstiege, 3 Gewinne / 0 Verluste heute).",
   "lastTrade": {
     "symbol": "PF_FETUSD",
