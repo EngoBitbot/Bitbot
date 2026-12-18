@@ -1,30 +1,30 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-18T23:03:05Z",
+  "updated_at": "2026-12-18T23:04:53Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 1.44,
+  "uptime_hours": 1.47,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 972.1726,
-    "open_value_usd": 35.3909,
-    "equity_usd": 1007.5635,
-    "realized_pnl_usd": 9.6726,
-    "unrealized_pnl_usd": -2.1091,
-    "total_pnl_usd": 7.5635,
-    "total_pnl_pct": 0.76
+    "cash_usd": 968.1503,
+    "open_value_usd": 43.0818,
+    "equity_usd": 1011.2321,
+    "realized_pnl_usd": 8.1503,
+    "unrealized_pnl_usd": 5.1961,
+    "total_pnl_usd": 11.2321,
+    "total_pnl_pct": 1.12
   },
   "stats": {
-    "cycles": 156,
-    "trade_count": 11,
+    "cycles": 160,
+    "trade_count": 12,
     "open_count": 3,
-    "closed_count": 8,
+    "closed_count": 9,
     "green_count": 3,
-    "red_count": 5,
-    "win_rate_pct": 37.5,
-    "coins_scanned": 8273,
-    "coins_signaled": 43,
+    "red_count": 6,
+    "win_rate_pct": 33.3,
+    "coins_scanned": 8459,
+    "coins_signaled": 44,
     "coins_rejected": 33,
     "rejects_by_gate": {
       "gate1_authority": 0,
@@ -37,19 +37,19 @@
     }
   },
   "signal_panel": {
-    "symbol": "ATTENTION",
-    "score": 74,
+    "symbol": "1CLICK",
+    "score": 68,
     "dev_wallet": {
-      "meter_pct": 100,
+      "meter_pct": 72,
       "flat": true,
-      "label": "Hält (Flat)"
+      "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 65,
-      "label": "Top-10: 15.8% (<30%)"
+      "meter_pct": 44,
+      "label": "Top-10: 25.4% (<30%)"
     },
     "insiders": {
-      "meter_pct": 90,
+      "meter_pct": 65,
       "label": "Kein Cluster erkannt"
     },
     "kols": {
@@ -59,46 +59,24 @@
     }
   },
   "lead_position": {
-    "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
-    "symbol": "ATTENTION",
-    "name": "Attention Market",
-    "pair_url": "https://dexscreener.com/solana/75x1cqagsul7kghmhnqanccbq7ip7br7acg34djrpoca",
-    "market_cap_usd": 102450.0,
-    "volume_h1_usd": 276404.96,
-    "liquidity_usd": 20174.32,
-    "holders": 1174,
-    "entry_price_usd": 9.513207234427236e-05,
-    "last_price_usd": 0.0001057384866167065,
-    "pnl_usd": 2.7756,
-    "pnl_pct": 11.15,
+    "mint": "9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump",
+    "symbol": "1CLICK",
+    "name": "All it takes is",
+    "pair_url": "https://dexscreener.com/solana/hwled28xwjrh2yf1bqg9erazzffvu718il7usbug6hqf",
+    "market_cap_usd": 9531.6,
+    "volume_h1_usd": 0.0,
+    "liquidity_usd": 4072.09,
+    "holders": 208,
+    "entry_price_usd": 1.0642384736209321e-05,
+    "last_price_usd": 1.0642384736209321e-05,
+    "pnl_usd": 0.0,
+    "pnl_pct": 0.0,
     "dev_flat": true,
-    "signal_score": 74,
-    "tp_stage": 1,
-    "stop_price_usd": 9.513207234427236e-05
+    "signal_score": 68,
+    "tp_stage": 0,
+    "stop_price_usd": 7.981788552156991e-06
   },
   "open_positions": [
-    {
-      "trade_id": "P-0009",
-      "mint": "DmgHB6B3JjuwB6jNupRJsVWthixqkYgY8ziDAb5Rpump",
-      "symbol": "PAW",
-      "name": "The Lucky Paw",
-      "pair_url": "https://dexscreener.com/solana/2nhytdftdnzbpdrhsjqva2ma7qoxwwmw6bnrhbwyhmgp",
-      "entry_usd": 25.0,
-      "current_value_usd": 11.3898,
-      "entry_price_usd": 4.02476931738036e-06,
-      "last_price_usd": 3.056079520216665e-06,
-      "stop_price_usd": 4.02476931738036e-06,
-      "pnl_usd": -1.9684,
-      "pnl_pct": -24.07,
-      "tp_stage": 1,
-      "signal_score": 72,
-      "dev_flat": true,
-      "top10_pct": 14.52,
-      "market_cap_usd": 3103.7,
-      "volume_h1_usd": 7007.8,
-      "liquidity_usd": 3929.58,
-      "holders": 28
-    },
     {
       "trade_id": "P-0010",
       "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
@@ -106,19 +84,19 @@
       "name": "Attention Market",
       "pair_url": "https://dexscreener.com/solana/75x1cqagsul7kghmhnqanccbq7ip7br7acg34djrpoca",
       "entry_usd": 25.0,
-      "current_value_usd": 16.6724,
+      "current_value_usd": 9.9346,
       "entry_price_usd": 9.513207234427236e-05,
-      "last_price_usd": 0.0001057384866167065,
+      "last_price_usd": 0.00012398200218295027,
       "stop_price_usd": 9.513207234427236e-05,
-      "pnl_usd": 2.7756,
-      "pnl_pct": 11.15,
-      "tp_stage": 1,
+      "pnl_usd": 7.7664,
+      "pnl_pct": 30.33,
+      "tp_stage": 2,
       "signal_score": 74,
       "dev_flat": true,
       "top10_pct": 15.84,
-      "market_cap_usd": 102450.0,
-      "volume_h1_usd": 276404.96,
-      "liquidity_usd": 20174.32,
+      "market_cap_usd": 100640.0,
+      "volume_h1_usd": 274081.48,
+      "liquidity_usd": 20026.43,
       "holders": 1174
     },
     {
@@ -128,23 +106,69 @@
       "name": "Artificial Golden Intelligence",
       "pair_url": "https://dexscreener.com/solana/9uqszdn6hts5nwtspzkpadefqw6uenaiewnhgtnjwwas",
       "entry_usd": 25.0,
-      "current_value_usd": 7.3287,
+      "current_value_usd": 8.1472,
       "entry_price_usd": 9.254778202220801e-05,
-      "last_price_usd": 9.043427449323783e-05,
+      "last_price_usd": 0.00010053369311292313,
       "stop_price_usd": 9.254778202220801e-05,
-      "pnl_usd": 4.617,
-      "pnl_pct": -2.28,
+      "pnl_usd": 5.4355,
+      "pnl_pct": 8.63,
       "tp_stage": 2,
       "signal_score": 67,
       "dev_flat": true,
       "top10_pct": 9.43,
-      "market_cap_usd": 91613.0,
-      "volume_h1_usd": 191939.95,
-      "liquidity_usd": 19557.58,
+      "market_cap_usd": 101136.0,
+      "volume_h1_usd": 194366.06,
+      "liquidity_usd": 20586.11,
       "holders": 800
+    },
+    {
+      "trade_id": "P-0012",
+      "mint": "9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump",
+      "symbol": "1CLICK",
+      "name": "All it takes is",
+      "pair_url": "https://dexscreener.com/solana/hwled28xwjrh2yf1bqg9erazzffvu718il7usbug6hqf",
+      "entry_usd": 25.0,
+      "current_value_usd": 25.0,
+      "entry_price_usd": 1.0642384736209321e-05,
+      "last_price_usd": 1.0642384736209321e-05,
+      "stop_price_usd": 7.981788552156991e-06,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "tp_stage": 0,
+      "signal_score": 68,
+      "dev_flat": true,
+      "top10_pct": 25.41,
+      "market_cap_usd": 9531.6,
+      "volume_h1_usd": 0.0,
+      "liquidity_usd": 4072.09,
+      "holders": 208
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-18T23:04:51Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "1CLICK",
+      "mint": "9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump",
+      "note": "P-0012 $25.00 @ $0.00001064 | score=68 | no_history_halved_50pct | top10=25.41%"
+    },
+    {
+      "ts": "2026-12-18T23:04:44Z",
+      "level": "TP",
+      "action": "PARTIAL_TP2",
+      "symbol": "ATTENTION",
+      "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
+      "note": "sold 50% for $9.61 (PnL +$2.11, +30.3%)"
+    },
+    {
+      "ts": "2026-12-18T23:04:41Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "PAW",
+      "mint": "DmgHB6B3JjuwB6jNupRJsVWthixqkYgY8ziDAb5Rpump",
+      "note": "P-0009 TIME_EXIT (60m, -24.2%) | exit=$11.36 | total PnL=$-1.99 (-8.0%)"
+    },
     {
       "ts": "2026-12-18T22:55:30Z",
       "level": "TP",
@@ -280,33 +304,23 @@
       "symbol": "TRD",
       "mint": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump",
       "note": "score=54 | Chased +52.16% vs signal price (limit <=+15%)"
-    },
-    {
-      "ts": "2026-12-18T22:02:43Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "Tesla",
-      "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
-      "note": "P-0008 TP3 (+48.3%) | exit=$11.12 | total PnL=$+7.62 (+30.5%)"
-    },
-    {
-      "ts": "2026-12-18T22:00:12Z",
-      "level": "TP",
-      "action": "PARTIAL_TP2",
-      "symbol": "Tesla",
-      "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
-      "note": "sold 50% for $10.20 (PnL +$2.70, +35.6%)"
-    },
-    {
-      "ts": "2026-12-18T21:59:47Z",
-      "level": "TP",
-      "action": "PARTIAL_TP1",
-      "symbol": "Tesla",
-      "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
-      "note": "sold 40% for $11.30 (PnL +$1.30, +12.0%)"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0012",
+      "ts": "2026-12-18T23:04:51Z",
+      "mint": "9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump",
+      "symbol": "1CLICK",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 1.0642384736209321e-05,
+      "signal_score": 68,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
     {
       "trade_id": "P-0011",
       "ts": "2026-12-18T22:50:20Z",
@@ -345,9 +359,11 @@
       "price_usd": 4.02476931738036e-06,
       "signal_score": 72,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0
+      "status": "LOSS",
+      "pnl_usd": -1.9948,
+      "pnl_pct": -7.98,
+      "exit_reason": "TIME_EXIT (60m, -24.2%)",
+      "closed_at": "2026-12-18T23:04:41Z"
     },
     {
       "trade_id": "P-0008",
@@ -510,11 +526,11 @@
       {
         "mint": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump",
         "symbol": "TRD",
-        "max_mult": 4.75,
+        "max_mult": 6.86,
         "gate_failed": "gate6_chase_impact",
         "reason": "Price impact 3.20% (limit <=3%)",
         "signal_price_usd": 2.158e-05,
-        "max_price_usd": 0.0001025
+        "max_price_usd": 0.0001481
       },
       {
         "mint": "EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump",
