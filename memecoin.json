@@ -1,44 +1,44 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-18T23:31:00Z",
+  "updated_at": "2026-12-18T23:35:13Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 1.9,
+  "uptime_hours": 1.97,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 958.7218,
-    "open_value_usd": 57.5675,
-    "equity_usd": 1016.2893,
-    "realized_pnl_usd": 23.7218,
-    "unrealized_pnl_usd": -7.4325,
-    "total_pnl_usd": 16.2893,
-    "total_pnl_pct": 1.63
+    "cash_usd": 954.0916,
+    "open_value_usd": 47.5796,
+    "equity_usd": 1001.6712,
+    "realized_pnl_usd": -0.9084,
+    "unrealized_pnl_usd": 4.9697,
+    "total_pnl_usd": 1.6712,
+    "total_pnl_pct": 0.17
   },
   "stats": {
-    "cycles": 207,
-    "trade_count": 14,
+    "cycles": 217,
+    "trade_count": 16,
     "open_count": 3,
-    "closed_count": 11,
+    "closed_count": 13,
     "green_count": 5,
-    "red_count": 6,
-    "win_rate_pct": 45.5,
-    "coins_scanned": 10902,
-    "coins_signaled": 50,
-    "coins_rejected": 38,
+    "red_count": 8,
+    "win_rate_pct": 38.5,
+    "coins_scanned": 11408,
+    "coins_signaled": 55,
+    "coins_rejected": 41,
     "rejects_by_gate": {
       "gate1_authority": 0,
       "gate2_sell_sim": 5,
       "gate3_liquidity": 15,
-      "gate4_holders": 2,
+      "gate4_holders": 4,
       "gate5_creator": 1,
-      "gate6_chase_impact": 13,
+      "gate6_chase_impact": 14,
       "gate7_freshness": 2
     }
   },
   "signal_panel": {
     "symbol": "KING",
-    "score": 74,
+    "score": 61,
     "dev_wallet": {
       "meter_pct": 100,
       "flat": true,
@@ -63,18 +63,18 @@
     "symbol": "KING",
     "name": "KING",
     "pair_url": "https://dexscreener.com/solana/dl7jtyrq8jmp3iqis8xwq1r1zos97mtjucoluqzdypeh",
-    "market_cap_usd": 39213.0,
-    "volume_h1_usd": 126354.71,
-    "liquidity_usd": 11915.94,
-    "holders": 1044,
-    "entry_price_usd": 4.1777786131051894e-05,
-    "last_price_usd": 3.4225357545423354e-05,
-    "pnl_usd": -9.0388,
-    "pnl_pct": -18.08,
+    "market_cap_usd": 30181.0,
+    "volume_h1_usd": 130000.78,
+    "liquidity_usd": 10273.53,
+    "holders": 1053,
+    "entry_price_usd": 2.7298248653951848e-05,
+    "last_price_usd": 3.0225822032596262e-05,
+    "pnl_usd": 7.7523,
+    "pnl_pct": 10.72,
     "dev_flat": true,
-    "signal_score": 74,
-    "tp_stage": 0,
-    "stop_price_usd": 3.133333959828892e-05
+    "signal_score": 61,
+    "tp_stage": 1,
+    "stop_price_usd": 2.7298248653951848e-05
   },
   "open_positions": [
     {
@@ -84,19 +84,19 @@
       "name": "Attention Market",
       "pair_url": "https://dexscreener.com/solana/75x1cqagsul7kghmhnqanccbq7ip7br7acg34djrpoca",
       "entry_usd": 25.0,
-      "current_value_usd": 7.2146,
+      "current_value_usd": 7.255,
       "entry_price_usd": 9.513207234427236e-05,
-      "last_price_usd": 9.151173888260252e-05,
+      "last_price_usd": 9.202466564812565e-05,
       "stop_price_usd": 9.513207234427236e-05,
-      "pnl_usd": 2.9321,
-      "pnl_pct": -3.81,
+      "pnl_usd": 2.9725,
+      "pnl_pct": -3.27,
       "tp_stage": 2,
       "signal_score": 74,
       "dev_flat": true,
       "top10_pct": 15.84,
-      "market_cap_usd": 97116.0,
-      "volume_h1_usd": 123890.73,
-      "liquidity_usd": 19620.02,
+      "market_cap_usd": 94537.0,
+      "volume_h1_usd": 92564.51,
+      "liquidity_usd": 19282.45,
       "holders": 1174
     },
     {
@@ -106,45 +106,109 @@
       "name": "Nuko",
       "pair_url": "https://dexscreener.com/solana/2xhrqqtaytvptgh5dc769nc9jkednfygjh7qlsyj2fqu",
       "entry_usd": 25.0,
-      "current_value_usd": 9.3917,
+      "current_value_usd": 7.3525,
       "entry_price_usd": 8.282519653666794e-06,
-      "last_price_usd": 1.0371552221408823e-05,
+      "last_price_usd": 8.119636726486562e-06,
       "stop_price_usd": 8.282519653666794e-06,
-      "pnl_usd": 5.4086,
-      "pnl_pct": 25.22,
+      "pnl_usd": 3.3694,
+      "pnl_pct": -1.97,
       "tp_stage": 2,
       "signal_score": 76,
       "dev_flat": true,
       "top10_pct": 25.79,
-      "market_cap_usd": 10383.46,
-      "volume_h1_usd": 22237.49,
+      "market_cap_usd": 7974.41,
+      "volume_h1_usd": 23126.15,
       "liquidity_usd": 3689.83,
       "holders": 161
     },
     {
-      "trade_id": "P-0014",
+      "trade_id": "P-0016",
       "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
       "symbol": "KING",
       "name": "KING",
       "pair_url": "https://dexscreener.com/solana/dl7jtyrq8jmp3iqis8xwq1r1zos97mtjucoluqzdypeh",
       "entry_usd": 50.0,
-      "current_value_usd": 40.9612,
-      "entry_price_usd": 4.1777786131051894e-05,
-      "last_price_usd": 3.4225357545423354e-05,
-      "stop_price_usd": 3.133333959828892e-05,
-      "pnl_usd": -9.0388,
-      "pnl_pct": -18.08,
-      "tp_stage": 0,
-      "signal_score": 74,
+      "current_value_usd": 32.9721,
+      "entry_price_usd": 2.7298248653951848e-05,
+      "last_price_usd": 3.0225822032596262e-05,
+      "stop_price_usd": 2.7298248653951848e-05,
+      "pnl_usd": 7.7523,
+      "pnl_pct": 10.72,
+      "tp_stage": 1,
+      "signal_score": 61,
       "dev_flat": true,
       "top10_pct": 18.75,
-      "market_cap_usd": 39213.0,
-      "volume_h1_usd": 126354.71,
-      "liquidity_usd": 11915.94,
-      "holders": 1044
+      "market_cap_usd": 30181.0,
+      "volume_h1_usd": 130000.78,
+      "liquidity_usd": 10273.53,
+      "holders": 1053
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-18T23:35:12Z",
+      "level": "TP",
+      "action": "PARTIAL_TP1",
+      "symbol": "KING",
+      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+      "note": "sold 40% for $22.39 (PnL +$2.39, +10.7%)"
+    },
+    {
+      "ts": "2026-12-18T23:33:15Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "KING",
+      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+      "note": "P-0016 $50.00 @ $0.00002730 | score=61 | clean | top10=18.75%"
+    },
+    {
+      "ts": "2026-12-18T23:33:09Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "KONTORA",
+      "mint": "4BrdhDkPha3WqRnWhCbHPc51U33ZogcMmgrAYnYKpump",
+      "note": "score=81 | Real top-10 holders = 48.95% (limit <30%)"
+    },
+    {
+      "ts": "2026-12-18T23:33:04Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "KING",
+      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+      "note": "P-0015 STOP_LOSS (-28.8%) | exit=$35.61 | total PnL=$-14.39 (-28.8%)"
+    },
+    {
+      "ts": "2026-12-18T23:31:40Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "KING",
+      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+      "note": "P-0015 $50.00 @ $0.00003131 | score=64 | clean | top10=18.75%"
+    },
+    {
+      "ts": "2026-12-18T23:31:34Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "Polly",
+      "mint": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
+      "note": "score=54 | Chased +19.44% vs signal price (limit <=+15%)"
+    },
+    {
+      "ts": "2026-12-18T23:31:28Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "1B",
+      "mint": "4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump",
+      "note": "score=58 | Real top-10 holders = 31.45% (limit <30%)"
+    },
+    {
+      "ts": "2026-12-18T23:31:23Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "KING",
+      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+      "note": "P-0014 STOP_LOSS (-25.3%) | exit=$37.37 | total PnL=$-12.63 (-25.3%)"
+    },
     {
       "ts": "2026-12-18T23:29:43Z",
       "level": "TP",
@@ -240,73 +304,39 @@
       "symbol": "AGI",
       "mint": "Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump",
       "note": "pullback -13.3% with dev flat -> running 7 gates"
-    },
-    {
-      "ts": "2026-12-18T23:16:43Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "AGI",
-      "mint": "Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump",
-      "note": "P-0011 TP3 (+48.2%) | exit=$11.11 | total PnL=$+8.40 (+33.6%)"
-    },
-    {
-      "ts": "2026-12-18T23:06:51Z",
-      "level": "TP",
-      "action": "PARTIAL_TP2",
-      "symbol": "1CLICK",
-      "mint": "9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump",
-      "note": "sold 50% for $10.70 (PnL +$3.20, +42.4%)"
-    },
-    {
-      "ts": "2026-12-18T23:06:26Z",
-      "level": "TP",
-      "action": "PARTIAL_TP1",
-      "symbol": "1CLICK",
-      "mint": "9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump",
-      "note": "sold 40% for $11.81 (PnL +$1.81, +17.6%)"
-    },
-    {
-      "ts": "2026-12-18T23:04:51Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "1CLICK",
-      "mint": "9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump",
-      "note": "P-0012 $25.00 @ $0.00001064 | score=68 | no_history_halved_50pct | top10=25.41%"
-    },
-    {
-      "ts": "2026-12-18T23:04:44Z",
-      "level": "TP",
-      "action": "PARTIAL_TP2",
-      "symbol": "ATTENTION",
-      "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
-      "note": "sold 50% for $9.61 (PnL +$2.11, +30.3%)"
-    },
-    {
-      "ts": "2026-12-18T23:04:41Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "PAW",
-      "mint": "DmgHB6B3JjuwB6jNupRJsVWthixqkYgY8ziDAb5Rpump",
-      "note": "P-0009 TIME_EXIT (60m, -24.2%) | exit=$11.36 | total PnL=$-1.99 (-8.0%)"
-    },
-    {
-      "ts": "2026-12-18T22:55:30Z",
-      "level": "TP",
-      "action": "PARTIAL_TP2",
-      "symbol": "AGI",
-      "mint": "Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump",
-      "note": "sold 50% for $9.97 (PnL +$2.47, +33.4%)"
-    },
-    {
-      "ts": "2026-12-18T22:54:39Z",
-      "level": "TP",
-      "action": "PARTIAL_TP1",
-      "symbol": "AGI",
-      "mint": "Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump",
-      "note": "sold 40% for $12.32 (PnL +$2.32, +19.1%)"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0016",
+      "ts": "2026-12-18T23:33:15Z",
+      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+      "symbol": "KING",
+      "action": "BUY",
+      "usd": 50.0,
+      "price_usd": 2.7298248653951848e-05,
+      "signal_score": 61,
+      "gate5_note": "clean",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
+    {
+      "trade_id": "P-0015",
+      "ts": "2026-12-18T23:31:40Z",
+      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+      "symbol": "KING",
+      "action": "BUY",
+      "usd": 50.0,
+      "price_usd": 3.1307292530278243e-05,
+      "signal_score": 64,
+      "gate5_note": "clean",
+      "status": "LOSS",
+      "pnl_usd": -14.3917,
+      "pnl_pct": -28.78,
+      "exit_reason": "STOP_LOSS (-28.8%)",
+      "closed_at": "2026-12-18T23:33:04Z"
+    },
     {
       "trade_id": "P-0014",
       "ts": "2026-12-18T23:27:03Z",
@@ -317,9 +347,11 @@
       "price_usd": 4.1777786131051894e-05,
       "signal_score": 74,
       "gate5_note": "clean",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0
+      "status": "LOSS",
+      "pnl_usd": -12.6286,
+      "pnl_pct": -25.26,
+      "exit_reason": "STOP_LOSS (-25.3%)",
+      "closed_at": "2026-12-18T23:31:23Z"
     },
     {
       "trade_id": "P-0013",
@@ -608,6 +640,24 @@
         "reason": "Chased +29.83% vs signal price (limit <=+15%)",
         "signal_price_usd": 6.396e-06,
         "max_price_usd": 1.939e-05
+      },
+      {
+        "mint": "BJeTXbLnNWJP7rSpPXa4VJN2KEA6U9py1sr41Uso5iRV",
+        "symbol": "马始皇",
+        "max_mult": 2.74,
+        "gate_failed": "gate3_liquidity",
+        "reason": "No verified burned/locked (>=30d) LP found",
+        "signal_price_usd": 7.619e-06,
+        "max_price_usd": 2.09e-05
+      },
+      {
+        "mint": "GbqAQpLam4n4ziNNJaUhamYWiyXjN5AavkLXf3Chgdfb",
+        "symbol": "kingelon",
+        "max_mult": 2.31,
+        "gate_failed": "gate3_liquidity",
+        "reason": "No verified burned/locked (>=30d) LP found",
+        "signal_price_usd": 1.461e-05,
+        "max_price_usd": 3.379e-05
       }
     ],
     "passed_then_rugged": [
