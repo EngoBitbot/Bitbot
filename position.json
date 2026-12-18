@@ -25,26 +25,9 @@
     }
   ],
   "lastCheckBerlin": "18. Dez. 2026, 21:22",
-  "botStatus": "Offener Trade: ETH Short 4,3 ETH (3x) ab 1.488,60 USD, Stop 1.520,00 USD, Ziel 1.460,00 USD. Schließt sofort bei Netto-Plus nach beiden Gebühren.",
-  "lastTrade": {
-    "symbol": "PF_XBTUSD",
-    "side": "short",
-    "entry": 45327.0,
-    "exit": 45251.0,
-    "pnl": 5.22,
-    "reason": "Geschlossen",
-    "exitedBerlin": "18. Dez. 2026, 18:19"
-  },
+  "botStatus": "Aktiv: 2 Positionen offen (ETH Short + FET Long, 4/8 Tages-Einstiege, 2 Gewinne / 0 Verluste heute).",
+  "lastTrade": null,
   "recentTrades": [
-    {
-      "symbol": "PF_XBTUSD",
-      "side": "short",
-      "entry": 45327.0,
-      "exit": 45251.0,
-      "pnl": 5.22,
-      "reason": "Geschlossen",
-      "exitedBerlin": "18. Dez. 2026, 18:19"
-    },
     {
       "symbol": "PF_XBTUSD",
       "side": "long",
@@ -98,6 +81,15 @@
       "pnl": -55.47,
       "reason": "Notbremse",
       "exitedBerlin": "5. Dez. 2026, 06:45"
+    },
+    {
+      "symbol": "PF_XBTUSD",
+      "side": "short",
+      "entry": 43702.0,
+      "exit": 44472.21,
+      "pnl": -346.59,
+      "reason": "Notbremse",
+      "exitedBerlin": "5. Dez. 2026, 03:18"
     }
   ]
 }
