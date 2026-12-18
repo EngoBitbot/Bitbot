@@ -1,35 +1,35 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-18T23:24:46Z",
+  "updated_at": "2026-12-18T23:30:09Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 1.8,
+  "uptime_hours": 1.89,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 976.7738,
-    "open_value_usd": 40.9406,
-    "equity_usd": 1017.7144,
-    "realized_pnl_usd": 16.7738,
-    "unrealized_pnl_usd": 0.9406,
-    "total_pnl_usd": 17.7144,
-    "total_pnl_pct": 1.77
+    "cash_usd": 958.7218,
+    "open_value_usd": 65.6594,
+    "equity_usd": 1024.3812,
+    "realized_pnl_usd": 23.7218,
+    "unrealized_pnl_usd": 0.6594,
+    "total_pnl_usd": 24.3812,
+    "total_pnl_pct": 2.44
   },
   "stats": {
-    "cycles": 195,
-    "trade_count": 13,
+    "cycles": 205,
+    "trade_count": 14,
     "open_count": 3,
-    "closed_count": 10,
-    "green_count": 4,
+    "closed_count": 11,
+    "green_count": 5,
     "red_count": 6,
-    "win_rate_pct": 40.0,
-    "coins_scanned": 10261,
-    "coins_signaled": 46,
-    "coins_rejected": 35,
+    "win_rate_pct": 45.5,
+    "coins_scanned": 10791,
+    "coins_signaled": 50,
+    "coins_rejected": 38,
     "rejects_by_gate": {
       "gate1_authority": 0,
       "gate2_sell_sim": 5,
-      "gate3_liquidity": 12,
+      "gate3_liquidity": 15,
       "gate4_holders": 2,
       "gate5_creator": 1,
       "gate6_chase_impact": 13,
@@ -37,19 +37,19 @@
     }
   },
   "signal_panel": {
-    "symbol": "NUKO",
-    "score": 76,
+    "symbol": "KING",
+    "score": 74,
     "dev_wallet": {
       "meter_pct": 100,
       "flat": true,
       "label": "Hält (Flat)"
     },
     "whales": {
-      "meter_pct": 43,
-      "label": "Top-10: 25.8% (<30%)"
+      "meter_pct": 59,
+      "label": "Top-10: 18.8% (<30%)"
     },
     "insiders": {
-      "meter_pct": 65,
+      "meter_pct": 90,
       "label": "Kein Cluster erkannt"
     },
     "kols": {
@@ -59,22 +59,22 @@
     }
   },
   "lead_position": {
-    "mint": "CmQYVotMH6JFtud7RzmPWvbew3h4BkhPoEiyCvgKpump",
-    "symbol": "NUKO",
-    "name": "Nuko",
-    "pair_url": "https://dexscreener.com/solana/2xhrqqtaytvptgh5dc769nc9jkednfygjh7qlsyj2fqu",
-    "market_cap_usd": 7886.05,
-    "volume_h1_usd": 19914.81,
-    "liquidity_usd": 3689.83,
-    "holders": 161,
-    "entry_price_usd": 8.282519653666794e-06,
-    "last_price_usd": 8.357681200418317e-06,
-    "pnl_usd": 0.2269,
-    "pnl_pct": 0.91,
+    "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+    "symbol": "KING",
+    "name": "KING",
+    "pair_url": "https://dexscreener.com/solana/dl7jtyrq8jmp3iqis8xwq1r1zos97mtjucoluqzdypeh",
+    "market_cap_usd": 41795.0,
+    "volume_h1_usd": 125770.31,
+    "liquidity_usd": 12310.28,
+    "holders": 1044,
+    "entry_price_usd": 4.1777786131051894e-05,
+    "last_price_usd": 4.041906056160326e-05,
+    "pnl_usd": -1.6261,
+    "pnl_pct": -3.25,
     "dev_flat": true,
-    "signal_score": 76,
+    "signal_score": 74,
     "tp_stage": 0,
-    "stop_price_usd": 6.211889740250095e-06
+    "stop_price_usd": 3.133333959828892e-05
   },
   "open_positions": [
     {
@@ -84,42 +84,20 @@
       "name": "Attention Market",
       "pair_url": "https://dexscreener.com/solana/75x1cqagsul7kghmhnqanccbq7ip7br7acg34djrpoca",
       "entry_usd": 25.0,
-      "current_value_usd": 6.9255,
+      "current_value_usd": 7.5762,
       "entry_price_usd": 9.513207234427236e-05,
-      "last_price_usd": 8.784552639435518e-05,
+      "last_price_usd": 9.609894398962104e-05,
       "stop_price_usd": 9.513207234427236e-05,
-      "pnl_usd": 2.643,
-      "pnl_pct": -7.66,
+      "pnl_usd": 3.2937,
+      "pnl_pct": 1.02,
       "tp_stage": 2,
       "signal_score": 74,
       "dev_flat": true,
       "top10_pct": 15.84,
-      "market_cap_usd": 91784.0,
-      "volume_h1_usd": 127607.38,
-      "liquidity_usd": 18991.46,
+      "market_cap_usd": 94987.0,
+      "volume_h1_usd": 124499.77,
+      "liquidity_usd": 19363.34,
       "holders": 1174
-    },
-    {
-      "trade_id": "P-0012",
-      "mint": "9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump",
-      "symbol": "1CLICK",
-      "name": "All it takes is",
-      "pair_url": "https://dexscreener.com/solana/hwled28xwjrh2yf1bqg9erazzffvu718il7usbug6hqf",
-      "entry_usd": 25.0,
-      "current_value_usd": 8.7882,
-      "entry_price_usd": 1.0642384736209321e-05,
-      "last_price_usd": 1.2470259722150861e-05,
-      "stop_price_usd": 1.0642384736209321e-05,
-      "pnl_usd": 6.2981,
-      "pnl_pct": 17.18,
-      "tp_stage": 2,
-      "signal_score": 68,
-      "dev_flat": true,
-      "top10_pct": 25.41,
-      "market_cap_usd": 12718.61,
-      "volume_h1_usd": 36207.46,
-      "liquidity_usd": 4072.09,
-      "holders": 208
     },
     {
       "trade_id": "P-0013",
@@ -128,23 +106,109 @@
       "name": "Nuko",
       "pair_url": "https://dexscreener.com/solana/2xhrqqtaytvptgh5dc769nc9jkednfygjh7qlsyj2fqu",
       "entry_usd": 25.0,
-      "current_value_usd": 25.2269,
+      "current_value_usd": 9.7093,
       "entry_price_usd": 8.282519653666794e-06,
-      "last_price_usd": 8.357681200418317e-06,
-      "stop_price_usd": 6.211889740250095e-06,
-      "pnl_usd": 0.2269,
-      "pnl_pct": 0.91,
-      "tp_stage": 0,
+      "last_price_usd": 1.0722283798662686e-05,
+      "stop_price_usd": 8.282519653666794e-06,
+      "pnl_usd": 5.7262,
+      "pnl_pct": 29.46,
+      "tp_stage": 2,
       "signal_score": 76,
       "dev_flat": true,
       "top10_pct": 25.79,
-      "market_cap_usd": 7886.05,
-      "volume_h1_usd": 19914.81,
+      "market_cap_usd": 9298.98,
+      "volume_h1_usd": 21493.81,
       "liquidity_usd": 3689.83,
       "holders": 161
+    },
+    {
+      "trade_id": "P-0014",
+      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+      "symbol": "KING",
+      "name": "KING",
+      "pair_url": "https://dexscreener.com/solana/dl7jtyrq8jmp3iqis8xwq1r1zos97mtjucoluqzdypeh",
+      "entry_usd": 50.0,
+      "current_value_usd": 48.3739,
+      "entry_price_usd": 4.1777786131051894e-05,
+      "last_price_usd": 4.041906056160326e-05,
+      "stop_price_usd": 3.133333959828892e-05,
+      "pnl_usd": -1.6261,
+      "pnl_pct": -3.25,
+      "tp_stage": 0,
+      "signal_score": 74,
+      "dev_flat": true,
+      "top10_pct": 18.75,
+      "market_cap_usd": 41795.0,
+      "volume_h1_usd": 125770.31,
+      "liquidity_usd": 12310.28,
+      "holders": 1044
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-18T23:29:43Z",
+      "level": "TP",
+      "action": "PARTIAL_TP2",
+      "symbol": "NUKO",
+      "mint": "CmQYVotMH6JFtud7RzmPWvbew3h4BkhPoEiyCvgKpump",
+      "note": "sold 50% for $9.93 (PnL +$2.43, +32.0%)"
+    },
+    {
+      "ts": "2026-12-18T23:29:17Z",
+      "level": "TP",
+      "action": "PARTIAL_TP1",
+      "symbol": "NUKO",
+      "mint": "CmQYVotMH6JFtud7RzmPWvbew3h4BkhPoEiyCvgKpump",
+      "note": "sold 40% for $11.09 (PnL +$1.09, +10.5%)"
+    },
+    {
+      "ts": "2026-12-18T23:29:09Z",
+      "level": "WARN",
+      "action": "SELL_QUOTE_FAIL",
+      "symbol": "NUKO",
+      "mint": "CmQYVotMH6JFtud7RzmPWvbew3h4BkhPoEiyCvgKpump",
+      "note": "streak=1 err=Remote end closed connection without response"
+    },
+    {
+      "ts": "2026-12-18T23:27:03Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "KING",
+      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+      "note": "P-0014 $50.00 @ $0.00004178 | score=74 | clean | top10=18.75%"
+    },
+    {
+      "ts": "2026-12-18T23:26:56Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "a/tism",
+      "mint": "H9dUNP3CiFUW2gUTFcvfRaMJP4fZgg4LJVX8uio5pump",
+      "note": "score=60 | Order $50 is 3.00% of pool ($1664, max 2.0%)"
+    },
+    {
+      "ts": "2026-12-18T23:26:39Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "kingelon",
+      "mint": "GbqAQpLam4n4ziNNJaUhamYWiyXjN5AavkLXf3Chgdfb",
+      "note": "score=77 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-18T23:26:33Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "马始皇",
+      "mint": "BJeTXbLnNWJP7rSpPXa4VJN2KEA6U9py1sr41Uso5iRV",
+      "note": "score=77 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-18T23:26:25Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "1CLICK",
+      "mint": "9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump",
+      "note": "P-0012 TP3 (+45.7%) | exit=$10.93 | total PnL=$+8.44 (+33.8%)"
+    },
     {
       "ts": "2026-12-18T23:20:25Z",
       "level": "BUY",
@@ -240,73 +304,23 @@
       "symbol": "AGI",
       "mint": "Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump",
       "note": "sold 40% for $12.32 (PnL +$2.32, +19.1%)"
-    },
-    {
-      "ts": "2026-12-18T22:50:20Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "AGI",
-      "mint": "Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump",
-      "note": "P-0011 $25.00 @ $0.00009255 | score=67 | no_history_halved_50pct | top10=9.43%"
-    },
-    {
-      "ts": "2026-12-18T22:50:15Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "tism",
-      "mint": "292DwoPq5nSFcMHmSQQ1gnUTtXaCvkxaeUjpepu4pump",
-      "note": "score=66 | Real top-10 holders = 34.06% (limit <30%)"
-    },
-    {
-      "ts": "2026-12-18T22:50:10Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "DecemBEAR",
-      "mint": "FxMEXBPE699uqrBu9sATvvJYZJ6Tch3i8GP7r5CNpump",
-      "note": "score=73 | Chased +73.18% vs signal price (limit <=+15%)"
-    },
-    {
-      "ts": "2026-12-18T22:50:01Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "GUT",
-      "mint": "88QUkTiX1RhtLcau5ZH2ro2NG25hRgA5mBtGVumXpump",
-      "note": "P-0007 TIME_EXIT (60m, -4.5%) | exit=$23.88 | total PnL=$-1.12 (-4.5%)"
-    },
-    {
-      "ts": "2026-12-18T22:46:18Z",
-      "level": "TP",
-      "action": "PARTIAL_TP1",
-      "symbol": "ATTENTION",
-      "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
-      "note": "sold 40% for $11.10 (PnL +$1.10, +10.9%)"
-    },
-    {
-      "ts": "2026-12-18T22:44:03Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "ATTENTION",
-      "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
-      "note": "P-0010 $25.00 @ $0.00009513 | score=74 | no_history_halved_50pct | top10=15.84%"
-    },
-    {
-      "ts": "2026-12-18T22:43:57Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "LIT",
-      "mint": "L1TB9WDY4EtjrhtPNLCnQ55QnELvmn2QsTpjEMqM7RE",
-      "note": "score=64 | Chased +15.86% vs signal price (limit <=+15%)"
-    },
-    {
-      "ts": "2026-12-18T22:43:51Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "VECTORX",
-      "mint": "H7Y2KbTNi4KehHrqgV8jNFLTXxP2Lsyj6yQiMZnrpump",
-      "note": "score=53 | Price impact 4.74% (limit <=3%)"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0014",
+      "ts": "2026-12-18T23:27:03Z",
+      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
+      "symbol": "KING",
+      "action": "BUY",
+      "usd": 50.0,
+      "price_usd": 4.1777786131051894e-05,
+      "signal_score": 74,
+      "gate5_note": "clean",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
     {
       "trade_id": "P-0013",
       "ts": "2026-12-18T23:20:25Z",
@@ -331,9 +345,11 @@
       "price_usd": 1.0642384736209321e-05,
       "signal_score": 68,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0
+      "status": "WIN",
+      "pnl_usd": 8.441,
+      "pnl_pct": 33.76,
+      "exit_reason": "TP3 (+45.7%)",
+      "closed_at": "2026-12-18T23:26:25Z"
     },
     {
       "trade_id": "P-0011",
