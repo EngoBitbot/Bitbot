@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "19. Dez. 2026, 00:31",
+  "updatedBerlin": "19. Dez. 2026, 00:47",
   "startCollateral": 10000,
   "collateral": 9618.34,
   "marginUsed": 3926.73,
@@ -24,7 +24,7 @@
       "leverage": 2
     }
   ],
-  "lastCheckBerlin": "19. Dez. 2026, 00:31",
+  "lastCheckBerlin": "19. Dez. 2026, 00:47",
   "botStatus": "2 offene Positionen (SOL Short 3x, FET Long 2x)",
   "lastTrade": null,
   "recentTrades": [
