@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "18. Dez. 2026, 23:44",
+  "updatedBerlin": "18. Dez. 2026, 23:55",
   "startCollateral": 10000,
   "collateral": 9610.96,
   "marginUsed": 2134.39,
@@ -23,7 +23,7 @@
       "leverage": 3
     }
   ],
-  "lastCheckBerlin": "18. Dez. 2026, 23:44",
+  "lastCheckBerlin": "18. Dez. 2026, 23:55",
   "botStatus": "Aktiv: 1 Position offen (BTC Short; 8/8 Tages-Einstiege, 6 Gewinne / 1 Verlust heute).",
   "lastTrade": null,
   "recentTrades": [
