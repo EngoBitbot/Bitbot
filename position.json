@@ -1,48 +1,48 @@
 {
-  "updatedBerlin": "18. Dez. 2026, 18:12",
+  "updatedBerlin": "18. Dez. 2026, 18:19",
   "startCollateral": 10000,
-  "collateral": 9727.33,
-  "marginUsed": 1926.4,
+  "collateral": 9733.2,
+  "marginUsed": 2133.66,
   "position": {
-    "symbol": "PF_XBTUSD",
+    "symbol": "PF_ETHUSD",
     "side": "short",
-    "size": 0.17,
-    "entry": 45327,
-    "stop": 46200,
-    "target": 44850,
-    "leverage": 4
+    "size": 4.3,
+    "entry": 1488.6,
+    "stop": 1520,
+    "target": 1460,
+    "leverage": 3
   },
   "positions": [
     {
-      "symbol": "PF_XBTUSD",
+      "symbol": "PF_ETHUSD",
       "side": "short",
-      "size": 0.17,
-      "entry": 45327,
-      "stop": 46200,
-      "target": 44850,
-      "leverage": 4
+      "size": 4.3,
+      "entry": 1488.6,
+      "stop": 1520,
+      "target": 1460,
+      "leverage": 3
     }
   ],
-  "lastCheckBerlin": "18. Dez. 2026, 18:12",
-  "botStatus": "Offener Trade: BTC Short 0,17 BTC (4x) ab 45.327,00 USD, Stop 46.200,00 USD, Ziel 44.850,00 USD. Schließt sofort bei Netto-Plus nach beiden Gebühren.",
+  "lastCheckBerlin": "18. Dez. 2026, 18:19",
+  "botStatus": "Offener Trade: ETH Short 4,3 ETH (3x) ab 1.488,60 USD, Stop 1.520,00 USD, Ziel 1.460,00 USD. Schließt sofort bei Netto-Plus nach beiden Gebühren.",
   "lastTrade": {
-    "symbol": "PF_ETHUSD",
+    "symbol": "PF_XBTUSD",
     "side": "short",
-    "entry": 1494.0,
-    "exit": 1491.0,
-    "pnl": 6.78,
+    "entry": 45327.0,
+    "exit": 45251.0,
+    "pnl": 5.22,
     "reason": "Geschlossen",
-    "exitedBerlin": "18. Dez. 2026, 18:12"
+    "exitedBerlin": "18. Dez. 2026, 18:19"
   },
   "recentTrades": [
     {
-      "symbol": "PF_ETHUSD",
+      "symbol": "PF_XBTUSD",
       "side": "short",
-      "entry": 1494.0,
-      "exit": 1491.0,
-      "pnl": 6.78,
+      "entry": 45327.0,
+      "exit": 45251.0,
+      "pnl": 5.22,
       "reason": "Geschlossen",
-      "exitedBerlin": "18. Dez. 2026, 18:12"
+      "exitedBerlin": "18. Dez. 2026, 18:19"
     },
     {
       "symbol": "PF_XBTUSD",
