@@ -1,39 +1,39 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-18T23:47:51Z",
+  "updated_at": "2026-12-18T23:51:57Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 2.18,
+  "uptime_hours": 2.25,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 957.7823,
-    "open_value_usd": 43.5525,
-    "equity_usd": 1001.3348,
-    "realized_pnl_usd": -2.2177,
-    "unrealized_pnl_usd": 3.5525,
-    "total_pnl_usd": 1.3348,
-    "total_pnl_pct": 0.13
+    "cash_usd": 924.8917,
+    "open_value_usd": 64.9007,
+    "equity_usd": 989.7924,
+    "realized_pnl_usd": -10.1083,
+    "unrealized_pnl_usd": -0.0993,
+    "total_pnl_usd": -10.2076,
+    "total_pnl_pct": -1.02
   },
   "stats": {
-    "cycles": 228,
-    "trade_count": 17,
-    "open_count": 2,
-    "closed_count": 15,
+    "cycles": 238,
+    "trade_count": 19,
+    "open_count": 3,
+    "closed_count": 16,
     "green_count": 6,
-    "red_count": 9,
-    "win_rate_pct": 40.0,
-    "coins_scanned": 11954,
-    "coins_signaled": 59,
-    "coins_rejected": 45,
+    "red_count": 10,
+    "win_rate_pct": 37.5,
+    "coins_scanned": 12401,
+    "coins_signaled": 67,
+    "coins_rejected": 52,
     "rejects_by_gate": {
       "gate1_authority": 0,
-      "gate2_sell_sim": 5,
-      "gate3_liquidity": 16,
-      "gate4_holders": 4,
+      "gate2_sell_sim": 7,
+      "gate3_liquidity": 18,
+      "gate4_holders": 5,
       "gate5_creator": 1,
-      "gate6_chase_impact": 16,
-      "gate7_freshness": 3
+      "gate6_chase_impact": 17,
+      "gate7_freshness": 4
     }
   },
   "signal_panel": {
@@ -45,11 +45,11 @@
       "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 45,
-      "label": "Top-10: 25.1% (<30%)"
+      "meter_pct": 53,
+      "label": "Top-10: 21.6% (<30%)"
     },
     "insiders": {
-      "meter_pct": 65,
+      "meter_pct": 90,
       "label": "Kein Cluster erkannt"
     },
     "kols": {
@@ -63,18 +63,18 @@
     "symbol": "REVIVAL",
     "name": "Revival",
     "pair_url": "https://dexscreener.com/solana/7rv25r96gufr7rwa3ssficceb4prvxlc9rffw7dhfhab",
-    "market_cap_usd": 10953.41,
-    "volume_h1_usd": 45543.21,
-    "liquidity_usd": 4256.64,
-    "holders": 397,
-    "entry_price_usd": 1.0129938478374014e-05,
-    "last_price_usd": 1.0254962989469183e-05,
-    "pnl_usd": 0.3086,
-    "pnl_pct": 1.23,
+    "market_cap_usd": 9398.06,
+    "volume_h1_usd": 50372.46,
+    "liquidity_usd": 3830.13,
+    "holders": 428,
+    "entry_price_usd": 8.912316486404887e-06,
+    "last_price_usd": 8.627099543309726e-06,
+    "pnl_usd": -0.8001,
+    "pnl_pct": -3.2,
     "dev_flat": true,
     "signal_score": 53,
     "tp_stage": 0,
-    "stop_price_usd": 7.59745385878051e-06
+    "stop_price_usd": 6.684237364803666e-06
   },
   "open_positions": [
     {
@@ -84,45 +84,147 @@
       "name": "KING",
       "pair_url": "https://dexscreener.com/solana/dl7jtyrq8jmp3iqis8xwq1r1zos97mtjucoluqzdypeh",
       "entry_usd": 50.0,
-      "current_value_usd": 18.2439,
+      "current_value_usd": 16.6607,
       "entry_price_usd": 2.7298248653951848e-05,
-      "last_price_usd": 3.320168419317189e-05,
+      "last_price_usd": 3.0320519657127162e-05,
       "stop_price_usd": 2.7298248653951848e-05,
-      "pnl_usd": 9.8427,
-      "pnl_pct": 21.63,
+      "pnl_usd": 8.2595,
+      "pnl_pct": 11.07,
       "tp_stage": 2,
       "signal_score": 61,
       "dev_flat": true,
       "top10_pct": 18.75,
-      "market_cap_usd": 26576.0,
-      "volume_h1_usd": 136102.89,
-      "liquidity_usd": 9609.77,
+      "market_cap_usd": 30354.0,
+      "volume_h1_usd": 137314.69,
+      "liquidity_usd": 10316.15,
       "holders": 1053
     },
     {
-      "trade_id": "P-0017",
+      "trade_id": "P-0018",
+      "mint": "FoCY4bMHDdjyxDHyiU6XdybQ6Vyu9MxPVcTnCSmppump",
+      "symbol": "TETSUO",
+      "name": "Tetsuo Coin",
+      "pair_url": "https://dexscreener.com/solana/6qkl9fowrcnrpd7m7bnbbdthncudhjldaxhsyjp2yxqq",
+      "entry_usd": 25.0,
+      "current_value_usd": 24.0401,
+      "entry_price_usd": 3.1359389873185856e-06,
+      "last_price_usd": 3.015530972211263e-06,
+      "stop_price_usd": 2.3519542404889393e-06,
+      "pnl_usd": -0.9599,
+      "pnl_pct": -3.84,
+      "tp_stage": 0,
+      "signal_score": 62,
+      "dev_flat": true,
+      "top10_pct": 0.0,
+      "market_cap_usd": 3075.66,
+      "volume_h1_usd": 3995.11,
+      "liquidity_usd": 3630.57,
+      "holders": 15
+    },
+    {
+      "trade_id": "P-0019",
       "mint": "Bfz2D1PTyjX3JYvUWxfaXogwxCdoWENpB1Jr59vUpump",
       "symbol": "REVIVAL",
       "name": "Revival",
       "pair_url": "https://dexscreener.com/solana/7rv25r96gufr7rwa3ssficceb4prvxlc9rffw7dhfhab",
       "entry_usd": 25.0,
-      "current_value_usd": 25.3086,
-      "entry_price_usd": 1.0129938478374014e-05,
-      "last_price_usd": 1.0254962989469183e-05,
-      "stop_price_usd": 7.59745385878051e-06,
-      "pnl_usd": 0.3086,
-      "pnl_pct": 1.23,
+      "current_value_usd": 24.1999,
+      "entry_price_usd": 8.912316486404887e-06,
+      "last_price_usd": 8.627099543309726e-06,
+      "stop_price_usd": 6.684237364803666e-06,
+      "pnl_usd": -0.8001,
+      "pnl_pct": -3.2,
       "tp_stage": 0,
       "signal_score": 53,
       "dev_flat": true,
-      "top10_pct": 25.05,
-      "market_cap_usd": 10953.41,
-      "volume_h1_usd": 45543.21,
-      "liquidity_usd": 4256.64,
-      "holders": 397
+      "top10_pct": 21.59,
+      "market_cap_usd": 9398.06,
+      "volume_h1_usd": 50372.46,
+      "liquidity_usd": 3830.13,
+      "holders": 428
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-18T23:51:42Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "REVIVAL",
+      "mint": "Bfz2D1PTyjX3JYvUWxfaXogwxCdoWENpB1Jr59vUpump",
+      "note": "P-0019 $25.00 @ $0.00000891 | score=53 | no_history_halved_50pct | top10=21.59%"
+    },
+    {
+      "ts": "2026-12-18T23:51:35Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "SNEAKO",
+      "mint": "8FygDWJgVgHrz3wdXtX1otGyvVYnvNHAie8w9xApump",
+      "note": "score=81 | Chased +46.28% vs signal price (limit <=+15%)"
+    },
+    {
+      "ts": "2026-12-18T23:50:50Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "Conductors",
+      "mint": "GVkNBdnDu3FnmHi8YTzBEx8re5WifdyEjcTTc1o9VG3p",
+      "note": "score=79 | Jupiter buy sim failed: HTTP 400"
+    },
+    {
+      "ts": "2026-12-18T23:50:45Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "wApe",
+      "mint": "94iQGdH11PM7jvZ3jGaeReR63Tig2r1hvfFCt65Mpump",
+      "note": "score=52 | Jupiter 100% sell sim failed (possible honeypot): HTTP 400"
+    },
+    {
+      "ts": "2026-12-18T23:49:29Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "Chainrat",
+      "mint": "H8uATtW3btTTnMfK2haFA4khDr9M3Vukniq3mqV9pump",
+      "note": "score=84 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-18T23:49:23Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "REVIVAL",
+      "mint": "Bfz2D1PTyjX3JYvUWxfaXogwxCdoWENpB1Jr59vUpump",
+      "note": "P-0017 STOP_LOSS (-31.6%) | exit=$17.11 | total PnL=$-7.89 (-31.6%)"
+    },
+    {
+      "ts": "2026-12-18T23:48:42Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "TETSUO",
+      "mint": "FoCY4bMHDdjyxDHyiU6XdybQ6Vyu9MxPVcTnCSmppump",
+      "note": "P-0018 $25.00 @ $0.00000314 | score=62 | no_history_halved_50pct | top10=0.0%"
+    },
+    {
+      "ts": "2026-12-18T23:48:37Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "ESP",
+      "mint": "HVQeM1EvZsEMECWDAYDi8NQmiMxtBJvHyCF1nwXax1UM",
+      "note": "score=77 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-18T23:48:33Z",
+      "level": "INFO",
+      "action": "REJECT[gate7_freshness]",
+      "symbol": "Lingo",
+      "mint": "DBpBkHXTLj5bM3P6L6ubWG9ukjAwV1mVHnygeAgZpump",
+      "note": "score=0 | DexScreener refresh failed: None"
+    },
+    {
+      "ts": "2026-12-18T23:48:12Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "KONTORA",
+      "mint": "4BrdhDkPha3WqRnWhCbHPc51U33ZogcMmgrAYnYKpump",
+      "note": "score=57 | Real top-10 holders = 34.23% (limit <30%)"
+    },
     {
       "ts": "2026-12-18T23:47:48Z",
       "level": "INFO",
@@ -202,89 +304,37 @@
       "symbol": "KING",
       "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
       "note": "sold 40% for $22.39 (PnL +$2.39, +10.7%)"
-    },
-    {
-      "ts": "2026-12-18T23:33:15Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "KING",
-      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
-      "note": "P-0016 $50.00 @ $0.00002730 | score=61 | clean | top10=18.75%"
-    },
-    {
-      "ts": "2026-12-18T23:33:09Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "KONTORA",
-      "mint": "4BrdhDkPha3WqRnWhCbHPc51U33ZogcMmgrAYnYKpump",
-      "note": "score=81 | Real top-10 holders = 48.95% (limit <30%)"
-    },
-    {
-      "ts": "2026-12-18T23:33:04Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "KING",
-      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
-      "note": "P-0015 STOP_LOSS (-28.8%) | exit=$35.61 | total PnL=$-14.39 (-28.8%)"
-    },
-    {
-      "ts": "2026-12-18T23:31:40Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "KING",
-      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
-      "note": "P-0015 $50.00 @ $0.00003131 | score=64 | clean | top10=18.75%"
-    },
-    {
-      "ts": "2026-12-18T23:31:34Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "Polly",
-      "mint": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
-      "note": "score=54 | Chased +19.44% vs signal price (limit <=+15%)"
-    },
-    {
-      "ts": "2026-12-18T23:31:28Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "1B",
-      "mint": "4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump",
-      "note": "score=58 | Real top-10 holders = 31.45% (limit <30%)"
-    },
-    {
-      "ts": "2026-12-18T23:31:23Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "KING",
-      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
-      "note": "P-0014 STOP_LOSS (-25.3%) | exit=$37.37 | total PnL=$-12.63 (-25.3%)"
-    },
-    {
-      "ts": "2026-12-18T23:29:43Z",
-      "level": "TP",
-      "action": "PARTIAL_TP2",
-      "symbol": "NUKO",
-      "mint": "CmQYVotMH6JFtud7RzmPWvbew3h4BkhPoEiyCvgKpump",
-      "note": "sold 50% for $9.93 (PnL +$2.43, +32.0%)"
-    },
-    {
-      "ts": "2026-12-18T23:29:17Z",
-      "level": "TP",
-      "action": "PARTIAL_TP1",
-      "symbol": "NUKO",
-      "mint": "CmQYVotMH6JFtud7RzmPWvbew3h4BkhPoEiyCvgKpump",
-      "note": "sold 40% for $11.09 (PnL +$1.09, +10.5%)"
-    },
-    {
-      "ts": "2026-12-18T23:29:09Z",
-      "level": "WARN",
-      "action": "SELL_QUOTE_FAIL",
-      "symbol": "NUKO",
-      "mint": "CmQYVotMH6JFtud7RzmPWvbew3h4BkhPoEiyCvgKpump",
-      "note": "streak=1 err=Remote end closed connection without response"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0019",
+      "ts": "2026-12-18T23:51:42Z",
+      "mint": "Bfz2D1PTyjX3JYvUWxfaXogwxCdoWENpB1Jr59vUpump",
+      "symbol": "REVIVAL",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 8.912316486404887e-06,
+      "signal_score": 53,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
+    {
+      "trade_id": "P-0018",
+      "ts": "2026-12-18T23:48:42Z",
+      "mint": "FoCY4bMHDdjyxDHyiU6XdybQ6Vyu9MxPVcTnCSmppump",
+      "symbol": "TETSUO",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 3.1359389873185856e-06,
+      "signal_score": 62,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
     {
       "trade_id": "P-0017",
       "ts": "2026-12-18T23:45:54Z",
@@ -295,9 +345,11 @@
       "price_usd": 1.0129938478374014e-05,
       "signal_score": 53,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0
+      "status": "LOSS",
+      "pnl_usd": -7.8906,
+      "pnl_pct": -31.56,
+      "exit_reason": "STOP_LOSS (-31.6%)",
+      "closed_at": "2026-12-18T23:49:23Z"
     },
     {
       "trade_id": "P-0016",
@@ -611,6 +663,15 @@
         "max_price_usd": 1.356e-05
       },
       {
+        "mint": "4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump",
+        "symbol": "1B",
+        "max_mult": 3.64,
+        "gate_failed": "gate4_holders",
+        "reason": "Real top-10 holders = 31.45% (limit <30%)",
+        "signal_price_usd": 1.511e-05,
+        "max_price_usd": 5.505e-05
+      },
+      {
         "mint": "HV3ZoZCH3o4jKXUQApwX2toCMJ4X6mph7WVejoRpFztz",
         "symbol": "VECTORX",
         "max_mult": 3.59,
@@ -618,6 +679,15 @@
         "reason": "No verified burned/locked (>=30d) LP found",
         "signal_price_usd": 7.965e-06,
         "max_price_usd": 2.861e-05
+      },
+      {
+        "mint": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
+        "symbol": "Polly",
+        "max_mult": 3.59,
+        "gate_failed": "gate6_chase_impact",
+        "reason": "Chased +19.44% vs signal price (limit <=+15%)",
+        "signal_price_usd": 2.401e-05,
+        "max_price_usd": 8.622e-05
       },
       {
         "mint": "GbqAQpLam4n4ziNNJaUhamYWiyXjN5AavkLXf3Chgdfb",
@@ -638,6 +708,15 @@
         "max_price_usd": 2.841e-05
       },
       {
+        "mint": "5yrMvcExwQuv1FaXPjb7yAq8Fr1XyF1VKZC3vrfWsgVM",
+        "symbol": "FREEMOCAP",
+        "max_mult": 3.04,
+        "gate_failed": "gate3_liquidity",
+        "reason": "No verified burned/locked (>=30d) LP found",
+        "signal_price_usd": 9.043e-06,
+        "max_price_usd": 2.751e-05
+      },
+      {
         "mint": "CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS",
         "symbol": "AGNTS",
         "max_mult": 3.03,
@@ -654,24 +733,6 @@
         "reason": "No verified burned/locked (>=30d) LP found",
         "signal_price_usd": 7.619e-06,
         "max_price_usd": 2.09e-05
-      },
-      {
-        "mint": "ArY2XCWRQXMGrdbW8mUGxyJfKN156rgv6Enn2VPTpump",
-        "symbol": "Polly",
-        "max_mult": 2.44,
-        "gate_failed": "gate6_chase_impact",
-        "reason": "Chased +19.44% vs signal price (limit <=+15%)",
-        "signal_price_usd": 2.401e-05,
-        "max_price_usd": 5.846e-05
-      },
-      {
-        "mint": "4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump",
-        "symbol": "1B",
-        "max_mult": 2.21,
-        "gate_failed": "gate4_holders",
-        "reason": "Real top-10 holders = 31.45% (limit <30%)",
-        "signal_price_usd": 1.511e-05,
-        "max_price_usd": 3.335e-05
       }
     ],
     "passed_then_rugged": [
