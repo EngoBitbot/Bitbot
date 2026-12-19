@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.3-2026-12-19-fast",
   "strategy_updated_at": "2026-12-19T10:48:46Z",
-  "updated_at": "2026-12-19T22:03:11Z",
+  "updated_at": "2026-12-19T22:08:16Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 24.44,
+  "uptime_hours": 24.52,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,7 +18,7 @@
     "total_pnl_pct": -27.49
   },
   "stats": {
-    "cycles": 2319,
+    "cycles": 2380,
     "trade_count": 90,
     "open_count": 0,
     "closed_count": 90,
@@ -51,25 +51,6 @@
       "base": 0.0
     },
     "cycle_sec_recent": [
-      10.47,
-      1.43,
-      1.43,
-      1.26,
-      1.25,
-      1.17,
-      1.73,
-      6.02,
-      2.73,
-      2.47,
-      2.51,
-      2.8,
-      2.76,
-      2.39,
-      2.98,
-      2.71,
-      2.43,
-      2.55,
-      1.35,
       0.0,
       0.0,
       0.0,
@@ -77,10 +58,29 @@
       0.0,
       0.0,
       0.0,
-      0.01,
-      0.01,
-      0.06,
-      0.71
+      0.0,
+      0.0,
+      0.02,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.03,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.8
     ],
     "latency_ms": [
       4114,
@@ -920,6 +920,15 @@
         "max_price_usd": 0.4412
       },
       {
+        "mint": "2XH9k6bNutHAMHmjuwDVjMt9zeg4LQHzFsLCpERT9Nmd",
+        "symbol": "🐸青蛙乐队",
+        "max_mult": 751.92,
+        "gate_failed": "gate3_liquidity",
+        "reason": "No verified burned/locked (>=30d) LP found",
+        "signal_price_usd": 1.275e-05,
+        "max_price_usd": 0.009587
+      },
+      {
         "mint": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump",
         "symbol": "TRD",
         "max_mult": 13.93,
@@ -1017,15 +1026,6 @@
         "reason": "Chased +19.44% vs signal price (limit <=+15%)",
         "signal_price_usd": 2.401e-05,
         "max_price_usd": 8.622e-05
-      },
-      {
-        "mint": "GbqAQpLam4n4ziNNJaUhamYWiyXjN5AavkLXf3Chgdfb",
-        "symbol": "kingelon",
-        "max_mult": 3.56,
-        "gate_failed": "gate3_liquidity",
-        "reason": "No verified burned/locked (>=30d) LP found",
-        "signal_price_usd": 1.461e-05,
-        "max_price_usd": 5.198e-05
       }
     ],
     "passed_then_rugged": [
@@ -1057,6 +1057,12 @@
         "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
         "symbol": "RATTLE",
         "min_mult": 0.05,
+        "rugged_on_exit": false
+      },
+      {
+        "mint": "5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
+        "symbol": "Link",
+        "min_mult": 0.08,
         "rugged_on_exit": false
       }
     ]
