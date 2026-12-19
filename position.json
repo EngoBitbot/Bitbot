@@ -1,17 +1,9 @@
 {
-  "updatedBerlin": "19. Dez. 2026, 01:51",
+  "updatedBerlin": "19. Dez. 2026, 02:03",
   "startCollateral": 10000,
-  "collateral": 9450.27,
-  "marginUsed": 1540,
-  "position": {
-    "symbol": "PF_ETHUSD",
-    "side": "short",
-    "size": 3,
-    "entry": 1540,
-    "stop": 1585,
-    "target": 1502,
-    "leverage": 3
-  },
+  "collateral": 9448.63,
+  "marginUsed": 3183.12,
+  "position": null,
   "positions": [
     {
       "symbol": "PF_ETHUSD",
@@ -21,10 +13,19 @@
       "stop": 1585,
       "target": 1502,
       "leverage": 3
+    },
+    {
+      "symbol": "PF_FETUSD",
+      "side": "long",
+      "size": 38000,
+      "entry": 0.08648,
+      "stop": 0.0841,
+      "target": 0.089,
+      "leverage": 2
     }
   ],
-  "lastCheckBerlin": "19. Dez. 2026, 01:51",
-  "botStatus": "1 offene Position (ETH Short 3x) — BTC Short mit +7,68 USD netto geschlossen, ETH Short neu eroeffnet",
+  "lastCheckBerlin": "19. Dez. 2026, 02:03",
+  "botStatus": "2 offene Positionen (ETH Short 3x + FET Long 2x) — FET Long neu eroeffnet",
   "lastTrade": null,
   "recentTrades": [
     {
