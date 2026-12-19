@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2-2026-12-19",
   "strategy_updated_at": "2026-12-19T05:36:34Z",
-  "updated_at": "2026-12-19T06:55:22Z",
+  "updated_at": "2026-12-19T08:27:49Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 9.31,
+  "uptime_hours": 10.85,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,20 +18,20 @@
     "total_pnl_pct": -25.69
   },
   "stats": {
-    "cycles": 938,
+    "cycles": 953,
     "trade_count": 83,
     "open_count": 0,
     "closed_count": 83,
     "green_count": 21,
     "red_count": 62,
     "win_rate_pct": 25.3,
-    "coins_scanned": 50514,
-    "coins_signaled": 281,
-    "coins_rejected": 221,
+    "coins_scanned": 51317,
+    "coins_signaled": 283,
+    "coins_rejected": 223,
     "rejects_by_gate": {
       "gate1_authority": 0,
-      "gate2_sell_sim": 31,
-      "gate3_liquidity": 106,
+      "gate2_sell_sim": 32,
+      "gate3_liquidity": 107,
       "gate4_holders": 12,
       "gate5_creator": 9,
       "gate6_chase_impact": 39,
@@ -63,6 +63,22 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T08:26:36Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "WAVE",
+      "mint": "ogfEL2SVZJpsux98m17EVdEgzXLv8mhoDdHGB7cpump",
+      "note": "score=77 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-19T08:26:24Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "SCLAUDE",
+      "mint": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
+      "note": "score=65 | Jupiter 100% sell sim failed (possible honeypot): <urlopen error _ssl.c:1012: The handshake operation timed out>"
+    },
     {
       "ts": "2026-12-19T06:42:29Z",
       "level": "INFO",
@@ -206,22 +222,6 @@
       "symbol": "Demy",
       "mint": "2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump",
       "note": "sold 40% for $11.38 (PnL +$1.38, +13.5%)"
-    },
-    {
-      "ts": "2026-12-19T05:33:05Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "Demy",
-      "mint": "2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump",
-      "note": "P-0082 $25.00 @ $0.00001670 | score=73 | no_history_halved_50pct | top10=25.21%"
-    },
-    {
-      "ts": "2026-12-19T05:32:59Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "rstiltskin",
-      "mint": "Gkeq32XxBon8YQ9RQ5nafUfTLxmu3yr7u6xhfm7Wpump",
-      "note": "score=56 | Order $50 is 2.28% of pool ($2192, max 2.0%)"
     }
   ],
   "entries": [
