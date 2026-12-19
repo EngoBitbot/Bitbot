@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.2-2026-12-19-multichain",
   "strategy_updated_at": "2026-12-19T08:32:47Z",
-  "updated_at": "2026-12-19T10:07:06Z",
+  "updated_at": "2026-12-19T10:12:10Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 12.5,
+  "uptime_hours": 12.59,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,32 +18,32 @@
     "total_pnl_pct": -25.96
   },
   "stats": {
-    "cycles": 1069,
+    "cycles": 1089,
     "trade_count": 84,
     "open_count": 0,
     "closed_count": 84,
     "green_count": 21,
     "red_count": 63,
     "win_rate_pct": 25.0,
-    "coins_scanned": 58362,
-    "coins_signaled": 302,
-    "coins_rejected": 241,
+    "coins_scanned": 59569,
+    "coins_signaled": 303,
+    "coins_rejected": 242,
     "rejects_by_gate": {
       "gate1_authority": 4,
       "gate2_sell_sim": 38,
       "gate3_liquidity": 107,
-      "gate4_holders": 18,
+      "gate4_holders": 19,
       "gate5_creator": 9,
       "gate6_chase_impact": 41,
       "gate7_freshness": 24
     },
     "chain_scanned": {
-      "solana": 3037,
-      "base": 345,
-      "bsc": 460
+      "solana": 3996,
+      "base": 451,
+      "bsc": 602
     },
     "chain_prefilter_pass": {
-      "bsc": 7,
+      "bsc": 8,
       "base": 10
     }
   },
@@ -72,6 +72,14 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T10:11:41Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "SPACESHEEP",
+      "mint": "0x8b9217e733e371220a312581d2eadbc0633d7777",
+      "note": "score=61 | Total holders 0 below floor (50)"
+    },
     {
       "ts": "2026-12-19T10:06:35Z",
       "level": "EXIT",
@@ -223,14 +231,6 @@
       "symbol": "三羊开",
       "mint": "0x43eb6418b703f7a581e1be00d09f167cce917777",
       "note": "score=60 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T08:42:38Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 455134, strategy=v2.2-2026-12-19-multichain)"
     }
   ],
   "entries": [
