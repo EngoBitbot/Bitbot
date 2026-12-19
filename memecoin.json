@@ -1,29 +1,29 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-19T01:52:21Z",
+  "updated_at": "2026-12-19T01:56:34Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 4.26,
+  "uptime_hours": 4.33,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 822.1685,
-    "open_value_usd": 62.1619,
-    "equity_usd": 884.3304,
-    "realized_pnl_usd": -112.8315,
-    "unrealized_pnl_usd": -2.8381,
-    "total_pnl_usd": -115.6696,
-    "total_pnl_pct": -11.57
+    "cash_usd": 843.4717,
+    "open_value_usd": 50.042,
+    "equity_usd": 893.5137,
+    "realized_pnl_usd": -109.0283,
+    "unrealized_pnl_usd": 2.542,
+    "total_pnl_usd": -106.4863,
+    "total_pnl_pct": -10.65
   },
   "stats": {
-    "cycles": 445,
+    "cycles": 455,
     "trade_count": 46,
     "open_count": 3,
     "closed_count": 43,
     "green_count": 12,
     "red_count": 31,
     "win_rate_pct": 27.9,
-    "coins_scanned": 23564,
+    "coins_scanned": 24097,
     "coins_signaled": 120,
     "coins_rejected": 87,
     "rejects_by_gate": {
@@ -63,14 +63,14 @@
     "symbol": "RigTop",
     "name": "RigTop",
     "pair_url": "https://dexscreener.com/solana/3kbwgxyv8vmq9tmmmdi3ogb3opd6ry71xm73nyhdmmek",
-    "market_cap_usd": 6867.35,
-    "volume_h1_usd": 36782.11,
+    "market_cap_usd": 7249.9,
+    "volume_h1_usd": 37597.81,
     "liquidity_usd": 3545.77,
     "holders": 214,
     "entry_price_usd": 7.064018167538684e-06,
-    "last_price_usd": 6.772274217219337e-06,
-    "pnl_usd": -1.0325,
-    "pnl_pct": -4.13,
+    "last_price_usd": 7.055313884352643e-06,
+    "pnl_usd": -0.0308,
+    "pnl_pct": -0.12,
     "dev_flat": true,
     "signal_score": 58,
     "tp_stage": 0,
@@ -84,19 +84,19 @@
       "name": "Solana Angels",
       "pair_url": "https://dexscreener.com/solana/3um9stjgqghpq9rmxmytt2c4edthmsxnkped7yx6lcnj",
       "entry_usd": 25.0,
-      "current_value_usd": 14.679,
+      "current_value_usd": 15.7261,
       "entry_price_usd": 0.00021972581228483763,
-      "last_price_usd": 0.00021502394357039703,
+      "last_price_usd": 0.0002303615962806232,
       "stop_price_usd": 0.00021972581228483763,
-      "pnl_usd": 0.225,
-      "pnl_pct": -2.14,
+      "pnl_usd": 1.2721,
+      "pnl_pct": 4.84,
       "tp_stage": 1,
       "signal_score": 77,
       "dev_flat": true,
       "top10_pct": 6.17,
-      "market_cap_usd": 222924.0,
-      "volume_h1_usd": 286735.18,
-      "liquidity_usd": 31047.37,
+      "market_cap_usd": 252307.0,
+      "volume_h1_usd": 289575.23,
+      "liquidity_usd": 33154.68,
       "holders": 5132
     },
     {
@@ -106,18 +106,18 @@
       "name": "RigTop",
       "pair_url": "https://dexscreener.com/solana/3kbwgxyv8vmq9tmmmdi3ogb3opd6ry71xm73nyhdmmek",
       "entry_usd": 25.0,
-      "current_value_usd": 23.9675,
+      "current_value_usd": 24.9692,
       "entry_price_usd": 7.064018167538684e-06,
-      "last_price_usd": 6.772274217219337e-06,
+      "last_price_usd": 7.055313884352643e-06,
       "stop_price_usd": 5.298013625654013e-06,
-      "pnl_usd": -1.0325,
-      "pnl_pct": -4.13,
+      "pnl_usd": -0.0308,
+      "pnl_pct": -0.12,
       "tp_stage": 0,
       "signal_score": 58,
       "dev_flat": true,
       "top10_pct": 24.95,
-      "market_cap_usd": 6867.35,
-      "volume_h1_usd": 36782.11,
+      "market_cap_usd": 7249.9,
+      "volume_h1_usd": 37597.81,
       "liquidity_usd": 3545.77,
       "holders": 214
     },
@@ -128,23 +128,39 @@
       "name": "AnimeCoin",
       "pair_url": "https://dexscreener.com/solana/bgvddkuyunmwazph9q4k1pguxxvkzh9cs6bcjchbdpjh",
       "entry_usd": 25.0,
-      "current_value_usd": 23.5154,
+      "current_value_usd": 9.3467,
       "entry_price_usd": 2.7806725623838517e-06,
-      "last_price_usd": 2.6155457703006637e-06,
-      "stop_price_usd": 2.085504421787889e-06,
-      "pnl_usd": -1.4846,
-      "pnl_pct": -5.94,
-      "tp_stage": 0,
+      "last_price_usd": 3.465362387251041e-06,
+      "stop_price_usd": 2.7806725623838517e-06,
+      "pnl_usd": 5.6499,
+      "pnl_pct": 24.62,
+      "tp_stage": 2,
       "signal_score": 58,
       "dev_flat": true,
       "top10_pct": 20.88,
-      "market_cap_usd": 5508.37,
-      "volume_h1_usd": 19288.99,
+      "market_cap_usd": 3264.34,
+      "volume_h1_usd": 21712.79,
       "liquidity_usd": 3585.39,
       "holders": 127
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T01:56:08Z",
+      "level": "TP",
+      "action": "PARTIAL_TP2",
+      "symbol": "ANIME",
+      "mint": "D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump",
+      "note": "sold 50% for $9.66 (PnL +$2.16, +28.3%)"
+    },
+    {
+      "ts": "2026-12-19T01:53:12Z",
+      "level": "TP",
+      "action": "PARTIAL_TP1",
+      "symbol": "ANIME",
+      "mint": "D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump",
+      "note": "sold 40% for $11.64 (PnL +$1.64, +23.7%)"
+    },
     {
       "ts": "2026-12-19T01:52:08Z",
       "level": "BUY",
@@ -288,22 +304,6 @@
       "symbol": "RATTLE",
       "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
       "note": "P-0040 STOP_LOSS (-26.2%) | exit=$18.46 | total PnL=$-6.54 (-26.2%)"
-    },
-    {
-      "ts": "2026-12-19T01:41:20Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "ANGELS",
-      "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
-      "note": "P-0041 $25.00 @ $0.00021973 | score=77 | no_history_halved_50pct | top10=6.17%"
-    },
-    {
-      "ts": "2026-12-19T01:41:15Z",
-      "level": "INFO",
-      "action": "DIP_TRIGGER",
-      "symbol": "ANGELS",
-      "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
-      "note": "pullback -13.4% with dev flat -> running 7 gates"
     }
   ],
   "entries": [
@@ -902,6 +902,15 @@
         "max_price_usd": 5.198e-05
       },
       {
+        "mint": "DGPKL6ieaTEe1SbJhKtzgGwUT8RmDv6TWmoVbq61UAFG",
+        "symbol": "e/opt",
+        "max_mult": 3.37,
+        "gate_failed": "gate3_liquidity",
+        "reason": "No verified burned/locked (>=30d) LP found",
+        "signal_price_usd": 1.325e-05,
+        "max_price_usd": 4.469e-05
+      },
+      {
         "mint": "BX17G6YaHSdsmFNqohVYaT335euSMbVBXo3AAfDVG3Eq",
         "symbol": "SLOPOCRACY",
         "max_mult": 3.19,
@@ -909,15 +918,6 @@
         "reason": "No verified burned/locked (>=30d) LP found",
         "signal_price_usd": 8.903e-06,
         "max_price_usd": 2.841e-05
-      },
-      {
-        "mint": "CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS",
-        "symbol": "AGNTS",
-        "max_mult": 3.03,
-        "gate_failed": "gate6_chase_impact",
-        "reason": "Chased +29.83% vs signal price (limit <=+15%)",
-        "signal_price_usd": 6.396e-06,
-        "max_price_usd": 1.939e-05
       }
     ],
     "passed_then_rugged": [
@@ -936,7 +936,7 @@
       {
         "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
         "symbol": "RATTLE",
-        "min_mult": 0.09,
+        "min_mult": 0.08,
         "rugged_on_exit": false
       }
     ]
