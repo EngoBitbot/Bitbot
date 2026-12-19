@@ -1,52 +1,52 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-19T04:24:49Z",
+  "updated_at": "2026-12-19T04:35:24Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 6.8,
+  "uptime_hours": 6.97,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 725.0084,
-    "open_value_usd": 49.6438,
-    "equity_usd": 774.6522,
-    "realized_pnl_usd": -224.9916,
-    "unrealized_pnl_usd": -0.3562,
-    "total_pnl_usd": -225.3478,
-    "total_pnl_pct": -22.53
+    "cash_usd": 735.9132,
+    "open_value_usd": 39.9112,
+    "equity_usd": 775.8244,
+    "realized_pnl_usd": -224.0868,
+    "unrealized_pnl_usd": 0.816,
+    "total_pnl_usd": -224.1756,
+    "total_pnl_pct": -22.42
   },
   "stats": {
-    "cycles": 700,
+    "cycles": 708,
     "trade_count": 73,
     "open_count": 2,
     "closed_count": 71,
     "green_count": 18,
     "red_count": 53,
     "win_rate_pct": 25.4,
-    "coins_scanned": 37502,
-    "coins_signaled": 219,
-    "coins_rejected": 165,
+    "coins_scanned": 37906,
+    "coins_signaled": 223,
+    "coins_rejected": 170,
     "rejects_by_gate": {
       "gate1_authority": 0,
       "gate2_sell_sim": 28,
-      "gate3_liquidity": 69,
+      "gate3_liquidity": 72,
       "gate4_holders": 9,
       "gate5_creator": 7,
-      "gate6_chase_impact": 32,
-      "gate7_freshness": 20
+      "gate6_chase_impact": 33,
+      "gate7_freshness": 21
     }
   },
   "signal_panel": {
-    "symbol": "OP",
+    "symbol": "asta",
     "score": 56,
     "dev_wallet": {
-      "meter_pct": 100,
+      "meter_pct": 72,
       "flat": true,
-      "label": "Hält (Flat)"
+      "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 44,
-      "label": "Top-10: 25.4% (<30%)"
+      "meter_pct": 43,
+      "label": "Top-10: 26.1% (<30%)"
     },
     "insiders": {
       "meter_pct": 65,
@@ -59,22 +59,22 @@
     }
   },
   "lead_position": {
-    "mint": "EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR",
-    "symbol": "OP",
-    "name": "onionpad",
-    "pair_url": "https://dexscreener.com/solana/cwzost4mbbrwp5pgmyxfjdhbykkdbvbcxpqpvienge2n",
-    "market_cap_usd": 5312.72,
-    "volume_h1_usd": 51550.05,
-    "liquidity_usd": 3012.88,
-    "holders": 311,
-    "entry_price_usd": 5.0911078609395454e-06,
-    "last_price_usd": 5.420074071904758e-06,
-    "pnl_usd": 1.6154,
-    "pnl_pct": 6.46,
+    "mint": "38AvxLhUgCiWjtLkt5yoXuJiFwq8p5gXtadeaejwpump",
+    "symbol": "asta",
+    "name": "asta",
+    "pair_url": "https://dexscreener.com/solana/2cr3yzz6ryblyqp24zwrsxrnugtwvyp5fgkrdp6l1bxo",
+    "market_cap_usd": 1741.84,
+    "volume_h1_usd": 12999.25,
+    "liquidity_usd": 3456.64,
+    "holders": 70,
+    "entry_price_usd": 1.870711124719065e-06,
+    "last_price_usd": 1.6989779727587303e-06,
+    "pnl_usd": -2.295,
+    "pnl_pct": -9.18,
     "dev_flat": true,
     "signal_score": 56,
     "tp_stage": 0,
-    "stop_price_usd": 3.818330895704659e-06
+    "stop_price_usd": 1.4030333435392988e-06
   },
   "open_positions": [
     {
@@ -84,18 +84,18 @@
       "name": "asta",
       "pair_url": "https://dexscreener.com/solana/2cr3yzz6ryblyqp24zwrsxrnugtwvyp5fgkrdp6l1bxo",
       "entry_usd": 25.0,
-      "current_value_usd": 23.0284,
+      "current_value_usd": 22.705,
       "entry_price_usd": 1.870711124719065e-06,
-      "last_price_usd": 1.7231771925543159e-06,
+      "last_price_usd": 1.6989779727587303e-06,
       "stop_price_usd": 1.4030333435392988e-06,
-      "pnl_usd": -1.9716,
-      "pnl_pct": -7.89,
+      "pnl_usd": -2.295,
+      "pnl_pct": -9.18,
       "tp_stage": 0,
       "signal_score": 56,
       "dev_flat": true,
       "top10_pct": 26.05,
-      "market_cap_usd": 1785.58,
-      "volume_h1_usd": 12976.1,
+      "market_cap_usd": 1741.84,
+      "volume_h1_usd": 12999.25,
       "liquidity_usd": 3456.64,
       "holders": 70
     },
@@ -106,23 +106,71 @@
       "name": "onionpad",
       "pair_url": "https://dexscreener.com/solana/cwzost4mbbrwp5pgmyxfjdhbykkdbvbcxpqpvienge2n",
       "entry_usd": 25.0,
-      "current_value_usd": 26.6154,
+      "current_value_usd": 17.2062,
       "entry_price_usd": 5.0911078609395454e-06,
-      "last_price_usd": 5.420074071904758e-06,
-      "stop_price_usd": 3.818330895704659e-06,
-      "pnl_usd": 1.6154,
-      "pnl_pct": 6.46,
-      "tp_stage": 0,
+      "last_price_usd": 5.72465346892744e-06,
+      "stop_price_usd": 5.0911078609395454e-06,
+      "pnl_usd": 4.0158,
+      "pnl_pct": 12.44,
+      "tp_stage": 1,
       "signal_score": 56,
       "dev_flat": true,
       "top10_pct": 25.35,
-      "market_cap_usd": 5312.72,
-      "volume_h1_usd": 51550.05,
+      "market_cap_usd": 5231.98,
+      "volume_h1_usd": 53926.52,
       "liquidity_usd": 3012.88,
       "holders": 311
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T04:35:23Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "MERSE",
+      "mint": "4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump",
+      "note": "score=52 | Order $50 is 2.70% of pool ($1852, max 2.0%)"
+    },
+    {
+      "ts": "2026-12-19T04:35:14Z",
+      "level": "INFO",
+      "action": "REJECT[gate7_freshness]",
+      "symbol": "Memecoiners",
+      "mint": "FHbH7VT6Dmmh8MnuAnjSGRBGjXx17zxDYLshJAwECtyy",
+      "note": "score=0 | DexScreener refresh failed: The read operation timed out"
+    },
+    {
+      "ts": "2026-12-19T04:29:26Z",
+      "level": "TP",
+      "action": "PARTIAL_TP1",
+      "symbol": "OP",
+      "mint": "EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR",
+      "note": "sold 40% for $10.90 (PnL +$0.90, +12.4%)"
+    },
+    {
+      "ts": "2026-12-19T04:27:48Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "TeslaAI",
+      "mint": "3UbsZS34dgoGhBRcDpefJt85X3svBVRdRB3eEgAj1phF",
+      "note": "score=52 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-19T04:26:38Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "WIBWOB",
+      "mint": "zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump",
+      "note": "score=53 | Price impact 3.57% (limit <=3%)"
+    },
+    {
+      "ts": "2026-12-19T04:26:31Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "WAYSTONE",
+      "mint": "DUGmGbwJDw128zkDKs3YSXVjR7zvTQUCeLMfvdBrpump",
+      "note": "score=60 | Order $50 is 2.77% of pool ($1806, max 2.0%)"
+    },
     {
       "ts": "2026-12-19T04:24:00Z",
       "level": "INFO",
@@ -234,54 +282,6 @@
       "symbol": "NisemonoAI",
       "mint": "BTF2YzgXisAX4Vye3dzs1nD9JFA6JDbgxhYVkNY1pump",
       "note": "score=68 | Order $50 is 2.31% of pool ($2161, max 2.0%)"
-    },
-    {
-      "ts": "2026-12-19T04:20:33Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "CHRISTMAS",
-      "mint": "7k6pbdm1Pe9GmisQehxit8GsUPcbKHXZ1cp9UsWNpump",
-      "note": "P-0071 STOP_LOSS (-52.9%) | exit=$11.77 | total PnL=$-13.23 (-52.9%)"
-    },
-    {
-      "ts": "2026-12-19T04:19:52Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "CHRISTMAS",
-      "mint": "7k6pbdm1Pe9GmisQehxit8GsUPcbKHXZ1cp9UsWNpump",
-      "note": "P-0071 $25.00 @ $0.00000410 | score=55 | no_history_halved_50pct | top10=24.96%"
-    },
-    {
-      "ts": "2026-12-19T04:19:46Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "荣梓杉",
-      "mint": "3EvZ2JRLMTECVAnpYkhtfWqqdoFrifLnWzbr6vcBeNMD",
-      "note": "score=79 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T04:19:20Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "GRINCH",
-      "mint": "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
-      "note": "P-0070 $25.00 @ $0.00001906 | score=53 | no_history_halved_50pct | top10=22.83%"
-    },
-    {
-      "ts": "2026-12-19T04:19:16Z",
-      "level": "INFO",
-      "action": "DIP_TRIGGER",
-      "symbol": "GRINCH",
-      "mint": "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
-      "note": "pullback -17.1% with dev flat -> running 7 gates"
-    },
-    {
-      "ts": "2026-12-19T04:18:56Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "GRINCH",
-      "mint": "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
-      "note": "score=53 | Price impact 3.59% (limit <=3%)"
     }
   ],
   "entries": [
