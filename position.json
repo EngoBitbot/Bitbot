@@ -1,5 +1,5 @@
 {
-  "updatedBerlin": "19. Dez. 2026, 03:49",
+  "updatedBerlin": "19. Dez. 2026, 04:01",
   "startCollateral": 10000,
   "collateral": 9473.57,
   "marginUsed": 1540,
@@ -23,7 +23,7 @@
       "leverage": 3
     }
   ],
-  "lastCheckBerlin": "19. Dez. 2026, 03:49",
+  "lastCheckBerlin": "19. Dez. 2026, 04:01",
   "botStatus": "1 offene Position (ETH Short 3x) — ruhiger Check, kein neuer Einstieg",
   "lastTrade": {
     "symbol": "PF_FETUSD",
