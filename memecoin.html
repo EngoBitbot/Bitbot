@@ -1,54 +1,108 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Memecoin-Bot – Spielgeld</title>
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bitbot Trading Desk – Spielgeld</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;font-family:system-ui,sans-serif;background:#0f1115;color:#eee}
-main{max-width:520px;margin:auto;padding:16px}
-.tag{display:inline-block;background:#333;border-radius:20px;padding:4px 12px;font-size:14px;margin:2px}
-.big{font-size:44px;font-weight:700;margin:8px 0 0}
-.card{background:#1a1d24;border-radius:14px;padding:14px;margin:10px 0}
-.g{color:#3ddc84}.r{color:#ff5c5c}.mut{color:#999;font-size:14px}
-h2{font-size:18px;margin:22px 0 6px}
-.row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #2a2d35}
-details{margin-top:24px}summary{color:#aaa;cursor:pointer}
-pre{white-space:pre-wrap;font-size:12px;color:#aaa}
-</style></head><body><main>
-<span class="tag" id="st">…</span> <span class="tag">🎮 Nur Spielgeld – kein echtes Geld</span>
-<p class="mut" style="margin-top:14px">Dein Spielgeld jetzt</p>
-<div class="big" id="eq">…</div>
-<div id="pl" style="font-size:20px"></div>
-<p class="mut" id="start">Start: 1.000 $</p>
-<div class="card" id="today"></div>
-<h2>Gerade gekauft</h2><p class="mut">Coins, die der Bot im Moment hält.</p><div id="open"></div>
-<h2>Letzte Trades</h2><p class="mut">Grün = Gewinn, Rot = Verlust.</p><div class="card" id="trades"></div>
-<details><summary>Details (für Neugierige)</summary><pre id="det"></pre></details>
-<p class="mut" id="upd"></p>
-</main><script>
-const $=id=>document.getElementById(id);
-const usd=v=>(v<0?'−':'')+Math.abs(v).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' $';
-const sg=v=>(v>=0?'+':'')+usd(v);
-const cl=v=>v>=0?'g':'r';
-function t(s){return s?new Date(s).toLocaleString('de-DE',{timeZone:'Europe/Vienna',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):''}
-async function load(){
- try{
- const d=await (await fetch('memecoin.json?t='+Date.now())).json();
- const w=d.wallet||{},s=d.stats||{};
- $('st').textContent=d.bot_status==='running'?'🟢 Bot läuft':'🔴 Bot gestoppt';
- $('eq').textContent=usd(w.equity_usd||0);
- const p=w.total_pnl_usd||0;
- $('pl').innerHTML='<span class="'+cl(p)+'">'+sg(p)+' ('+(p>=0?'+':'')+(w.total_pnl_pct||0).toFixed(1).replace('.',',')+' %)</span>';
- $('start').textContent='Start: '+usd(w.start_usd||1000);
- const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Vienna'});
- const tr=(d.entries||[]).filter(e=>e.status==='WIN'||e.status==='LOSS'||e.closed_at);
- const td=tr.filter(e=>new Date(e.closed_at||e.ts).toLocaleDateString('sv-SE',{timeZone:'Europe/Vienna'})===today);
- const win=td.filter(e=>(e.pnl_usd||0)>=0).length;
- $('today').innerHTML='<b>Heute:</b> '+td.length+' Trades (letzte 30 gezählt) · <span class="g">'+win+' Gewinne</span> · <span class="r">'+(td.length-win)+' Verluste</span><br><span class="mut">Insgesamt: '+(s.trade_count||0)+' Trades, '+(s.green_count||0)+' Gewinne, '+(s.red_count||0)+' Verluste</span>';
- const op=d.open_positions||[];
- $('open').innerHTML=op.length?op.map(o=>'<div class="card"><b>'+(o.symbol||'?')+'</b> <span class="mut">'+(o.name||'')+'</span><div class="row"><span>Gekauft für</span><span>'+usd(o.entry_usd||0)+'</span></div><div class="row"><span>Jetzt wert</span><span>'+usd(o.current_value_usd||0)+'</span></div><div class="row" style="border:0"><span>Plus/Minus</span><span class="'+cl(o.pnl_usd||0)+'">'+sg(o.pnl_usd||0)+'</span></div></div>').join(''):'<div class="card mut">Gerade nichts gekauft. Der Bot wartet auf eine gute Gelegenheit.</div>';
- const last=tr.slice().sort((a,b)=>(b.closed_at||b.ts).localeCompare(a.closed_at||a.ts)).slice(0,10);
- $('trades').innerHTML=last.length?last.map(e=>'<div class="row"><span><b>'+(e.symbol||'?')+'</b> <span class="mut">'+t(e.closed_at||e.ts)+'</span></span><span class="'+cl(e.pnl_usd||0)+'">'+sg(e.pnl_usd||0)+'</span></div>').join(''):'<span class="mut">Noch keine Trades.</span>';
- $('det').textContent=JSON.stringify({strategy_version:d.strategy_version,stats:s,signal_panel:d.signal_panel,open_positions:op,recent_logs:d.recent_logs},null,1);
- $('upd').textContent='Zuletzt aktualisiert: '+t(d.updated_at)+' Uhr · lädt alle 60 Sekunden neu';
- }catch(e){$('st').textContent='⚠️ Daten gerade nicht erreichbar'}
-}
+:root{--bg:#eef0ee;--card:#fbfcfb;--ln:#dfe3df;--tx:#1c201d;--mut:#8a918b;--g:#1f9d55;--g2:#7cb518;--r:#d1344b;--o:#e07b24}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:'JetBrains Mono',monospace;font-size:13px}
+.wrap{max-width:1100px;margin:0 auto;padding:12px}
+.head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.logo{width:48px;height:48px;border-radius:12px;background:linear-gradient(#fff,#ddd);border:1px solid var(--ln);display:flex;align-items:center;justify-content:center;font-size:24px}
+h1{font-family:Inter,sans-serif;font-weight:800;font-size:22px;margin:0;letter-spacing:-.5px}h1 span{color:var(--g)}
+.sub{color:var(--mut);font-size:11px;margin-top:2px}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--g);margin-right:4px;animation:p 1.5s infinite}
+@keyframes p{50%{opacity:.25}}
+.badge{display:inline-block;background:#fff3cd;color:#7a5a00;border:1.5px solid #e0b100;border-radius:999px;padding:5px 12px;font-weight:700;font-size:12px;margin:10px 0 4px}
+.bal{width:100%;text-align:left;margin-top:6px}.bal .l{color:var(--mut);font-size:10px;letter-spacing:2px}
+.big{font-family:'JetBrains Mono';font-weight:700;font-size:42px;letter-spacing:-1px;line-height:1.1}
+.pos{color:var(--g)}.neg{color:var(--r)}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:12px;margin-top:12px;box-shadow:0 1px 3px #0000000a}
+.ct{color:var(--mut);font-size:10px;letter-spacing:2px;text-transform:uppercase;display:flex;justify-content:space-between;margin-bottom:8px}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px}.k{border:1px solid var(--ln);border-radius:10px;padding:8px;background:#fff}.k b{display:block;font-size:20px}.k small{color:var(--mut);font-size:10px}
+.bar{margin:7px 0}.bar .t{display:flex;justify-content:space-between;font-size:11px;font-weight:600}.bar .t i{font-style:normal;color:var(--mut);font-weight:400}
+.track{height:3px;background:#e6e9e6;margin-top:4px;border-radius:2px}.fill{height:3px;border-radius:2px;transition:width 1s}
+canvas{width:100%;display:block}
+.log{height:240px;overflow:hidden;position:relative}.log .in{animation:sc 40s linear infinite}
+@keyframes sc{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+.row{display:grid;grid-template-columns:44px 46px 1fr;gap:6px;padding:6px 0;border-bottom:1px dashed var(--ln);font-size:11px}
+.tag{font-weight:700;font-size:10px}.t-buy{color:var(--g)}.t-sell{color:#2e6fd8}.t-stop{color:var(--r)}
+table{width:100%;border-collapse:collapse;font-size:11px}th{color:var(--mut);font-weight:400;text-align:left;font-size:10px;padding:4px 2px}td{padding:6px 2px;border-top:1px solid var(--ln)}td.n{text-align:right}
+.lp .sym{font-family:Inter;font-weight:800;font-size:26px;color:#6b726c}.kv{display:flex;justify-content:space-between;color:var(--mut);font-size:12px;padding:3px 0}.kv b{color:var(--tx);font-weight:400}
+.na{color:var(--mut);font-size:10px;font-style:italic}
+@media(min-width:900px){.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}}
+</style></head><body><div class="wrap">
+<div class="head"><div class="logo">🤖</div><div><h1>Bitbot <span>Trading Desk</span></h1>
+<div class="sub"><span class="dot"></span><span id="st">lädt …</span></div></div></div>
+<div class="badge" id="badge">🧪 Nur Spielgeld · kein echtes Geld</div>
+<div class="bal"><div class="l">SPIELGELD JETZT</div><div class="big" id="eq">–</div>
+<div class="sub"><b id="pnl">–</b> seit Start (<span id="start">–</span>) · <span id="tc">–</span> Trades · <b class="pos" id="gw">–</b>/<b class="neg" id="rl">–</b></div></div>
+
+<div class="card"><div class="ct"><span>Signal-Ring · Münzen geprüft</span><span id="upd"></span></div>
+<canvas id="ring" height="300"></canvas>
+<div class="kpis" style="margin-top:8px">
+<div class="k"><small>Neue Memecoins geprüft</small><b id="scan">–</b></div>
+<div class="k"><small>Rausgeworfen (Filter)</small><b id="rej">–</b></div>
+<div class="k"><small>Grüne Trades</small><b class="pos" id="green">–</b></div>
+<div class="k"><small>Trefferquote</small><b id="wr">–</b></div></div></div>
+
+<div class="grid">
+<div class="card"><div class="ct"><span>Signal-Gruppen</span><span id="sigsym"></span></div><div id="groups"></div>
+<div class="ct" style="margin-top:12px"><span>Warum rausgeworfen</span></div><div id="gates"></div></div>
+<div class="card lp"><div class="ct"><span>Aktuelle Position</span></div><div id="lp"></div></div>
+</div>
+<div class="grid">
+<div class="card"><div class="ct"><span>Bot · Live-Log</span><span class="pos">● live</span></div><div class="log"><div class="in" id="log"></div></div></div>
+<div class="card"><div class="ct"><span>Letzte Trades</span><span id="sum"></span></div>
+<table><thead><tr><th>Zeit</th><th>Coin</th><th class="n">Einsatz</th><th class="n">Ergebnis</th></tr></thead><tbody id="ent"></tbody></table></div>
+</div>
+<p class="sub" style="text-align:center;margin:16px 0">Alle Zahlen kommen live aus dem Bot (memecoin.json) · aktualisiert jede Minute · nur Spielgeld</p>
+</div>
+<script>
+var D=null,shown=0,ringCoins=[];
+function $(i){return document.getElementById(i)}
+function usd(v,s){var n=Number(v)||0;var t=Math.abs(n).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' $';return (s?(n>=0?'+':'−'):(n<0?'−':''))+t}
+function tm(s){if(!s)return'–';var d=new Date(s);return d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Vienna'})}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function countTo(target){var from=shown,t0=performance.now();function f(t){var k=Math.min(1,(t-t0)/1200);k=1-Math.pow(1-k,3);var v=from+(target-from)*k;$('eq').textContent=usd(v);if(k<1)requestAnimationFrame(f);else shown=target}requestAnimationFrame(f)}
+function bar(name,val,pct,col,note){return '<div class="bar"><div class="t"><span>▬ '+esc(name)+'</span><i>'+esc(val)+'</i></div><div class="track"><div class="fill" style="width:'+Math.max(0,Math.min(100,pct))+'%;background:'+col+'"></div></div>'+(note?'<div class="na">'+esc(note)+'</div>':'')+'</div>'}
+function render(d){D=d;var w=d.wallet||{},s=d.stats||{};
+$('badge').textContent='🧪 Nur Spielgeld · kein echtes Geld'+(d.paper_only===false?' (?)':'');
+countTo(Number(w.equity_usd)||0);
+var p=Number(w.total_pnl_usd)||0;$('pnl').textContent=usd(p,1)+' ('+(p>=0?'+':'')+String(w.total_pnl_pct).replace('.',',')+' %)';$('pnl').className=p>=0?'pos':'neg';
+$('eq').className='big '+(p>=0?'pos':'neg');$('start').textContent=usd(w.start_usd);
+$('tc').textContent=s.trade_count;$('gw').textContent=s.green_count+'G';$('rl').textContent=s.red_count+'V';
+$('st').textContent=(d.bot_status==='running'?'Bot läuft':'Bot: '+d.bot_status)+' · seit '+String(d.uptime_hours).replace('.',',')+' Std · Stand '+tm(d.updated_at)+' Uhr';
+$('upd').textContent=s.cycles+' Runden';
+$('scan').textContent=Number(s.coins_scanned).toLocaleString('de-DE');$('rej').textContent=Number(s.coins_rejected).toLocaleString('de-DE');
+$('green').textContent=s.green_count+' von '+s.closed_count;$('wr').textContent=String(s.win_rate_pct).replace('.',',')+' %';
+var sp=d.signal_panel||{};$('sigsym').textContent=sp.symbol||'';
+var g='';function grp(n,o,c){o=o||{};g+=bar(n,o.label||'–',o.meter_pct||0,c)}
+grp('Entwickler-Wallet',sp.dev_wallet,'#1f9d55');grp('Wale (große Käufer)',sp.whales,'#7cb518');grp('Insider',sp.insiders,'#e07b24');
+g+=bar('KOLs (Influencer-Wallets)','nicht verfügbar',0,'#ccc','braucht einen kostenpflichtigen Dienst');
+g+='<div class="k" style="margin-top:8px;display:flex;justify-content:space-between;align-items:center"><small>SIGNAL-WERT</small><b>'+(sp.score||0)+'</b></div><div class="na">kauft nur bei hohem Wert</div>';$('groups').innerHTML=g;
+var names={gate1_authority:'Gefährliche Coin-Rechte',gate2_sell_sim:'Verkauf nicht möglich',gate3_liquidity:'Zu wenig Geld im Handel',gate4_holders:'Wenige Besitzer halten zu viel',gate5_creator:'Ersteller unseriös',gate6_chase_impact:'Preis rennt schon / fällt',gate7_freshness:'Zu frisch (unter 5 Min.)'};
+var rb=s.rejects_by_gate||{},mx=1,k;for(k in rb)mx=Math.max(mx,rb[k]);var gt='';for(k in rb)gt+=bar(names[k]||k,rb[k],rb[k]/mx*100,'#d1344b');$('gates').innerHTML=gt;
+var lp=d.lead_position||(d.open_positions&&d.open_positions[0]);
+if(lp){var pn=Number(lp.pnl_usd)||0;$('lp').innerHTML='<div class="sym">'+esc(lp.symbol)+'</div><div class="kv">Einsatz<b>'+usd(lp.entry_usd)+'</b></div><div class="kv">Wert jetzt<b>'+usd(lp.current_value_usd)+'</b></div>'+(lp.opened_at||lp.ts?'<div class="kv">Gekauft<b>'+tm(lp.opened_at||lp.ts)+'</b></div>':'')+'<div class="big '+(pn>=0?'pos':'neg')+'" style="font-size:30px;margin-top:8px">'+usd(pn,1)+'</div><div class="na">Verkauf in Stufen: +10 % · +25 % · +40 % · Stop −15 %</div>'+((d.open_positions||[]).length>1?'<div class="na">+'+(d.open_positions.length-1)+' weitere offen</div>':'')}
+else $('lp').innerHTML='<div class="sym">—</div><div class="kv">Gerade nichts gekauft<b>wartet auf Signal</b></div><div class="na" style="margin-top:8px">Verkauf in Stufen: +10 % · +25 % · +40 % · Stop −15 %</div>';
+var L=(d.recent_logs||[]).map(function(l){var a=String(l.action||l.level||'');var c=/BUY/.test(a)?'t-buy':/STOP|LOSS/.test(a+l.note)?'t-stop':'t-sell';var lab=/BUY/.test(a)?'KAUF':/SELL/.test(a)?'VERK':a.slice(0,5);
+return '<div class="row"><span>'+tm(l.ts)+'</span><span class="tag '+c+'">'+esc(lab)+'</span><span><b>'+esc(l.symbol)+'</b> '+esc(String(l.note||'').slice(0,70))+'</span></div>'}).join('');
+$('log').innerHTML=L+L;
+var E=(d.entries||[]).slice(0,12),sum=0;$('ent').innerHTML=E.map(function(e){var pn=Number(e.pnl_usd);var open=!e.closed_at&&e.status!=='WIN'&&e.status!=='LOSS';if(!open)sum+=pn||0;
+return '<tr><td>'+tm(e.ts)+'</td><td><b>'+esc(e.symbol)+'</b></td><td class="n">'+usd(e.usd)+'</td><td class="n '+(open?'':(pn>=0?'pos':'neg'))+'">'+(open?'offen':usd(pn,1))+'</td></tr>'}).join('');
+$('sum').textContent='Summe '+usd(sum,1);
+ringCoins=(d.entries||[]).slice(0,8).map(function(e){return{s:e.symbol,p:Number(e.pnl_usd)||0}});}
+function load(){fetch('memecoin.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(render).catch(function(){$('st').textContent='Daten konnten nicht geladen werden – neuer Versuch in 60 s'})}
 load();setInterval(load,60000);
-</script></body></html>
+var cv=$('ring'),cx=cv.getContext('2d'),seeds=[];for(var i=0;i<90;i++)seeds.push([Math.random()*6.28,Math.random()*6.28,Math.random()]);
+function draw(t){var W=cv.clientWidth,H=300,dp=window.devicePixelRatio||1;if(cv.width!==W*dp){cv.width=W*dp;cv.height=H*dp}cx.setTransform(dp,0,0,dp,0,0);cx.clearRect(0,0,W,H);
+var X=W/2,Y=H/2,R=Math.min(W*0.27,95),a=t/6000;cx.lineWidth=.6;
+for(var i=0;i<seeds.length;i++){var s=seeds[i],a1=s[0]+a,a2=s[1]-a*.7,r=R*(.85+s[2]*.35);cx.strokeStyle=i%4?'rgba(31,157,85,.35)':'rgba(124,181,24,.45)';cx.beginPath();cx.moveTo(X+Math.cos(a1)*r,Y+Math.sin(a1)*r);cx.quadraticCurveTo(X+Math.cos((a1+a2)/2)*R*1.6,Y+Math.sin((a1+a2)/2)*R*1.6,X+Math.cos(a2)*r,Y+Math.sin(a2)*r);cx.stroke()}
+cx.fillStyle='#fff';cx.strokeStyle='#cfd5cf';cx.lineWidth=1.5;cx.beginPath();cx.arc(X,Y,R*.42,0,6.28);cx.fill();cx.stroke();
+cx.fillStyle='#1c201d';cx.font='700 10px JetBrains Mono';cx.textAlign='center';cx.fillText(D&&D.lead_position?'HÄLT':'PRÜFT',X,Y+4);
+var n=ringCoins.length;for(var j=0;j<n;j++){var an=j/n*6.28-1.57,px=X+Math.cos(an)*(R*1.55),py=Y+Math.sin(an)*(R*1.45);var c=ringCoins[j];
+cx.strokeStyle='#999';cx.lineWidth=1;cx.fillStyle=c.p>=0?'#1f9d55':'#fff';cx.beginPath();cx.arc(px,py,5,0,6.28);cx.fill();cx.stroke();
+cx.fillStyle='#1c201d';cx.font='600 10px JetBrains Mono';cx.textAlign=Math.cos(an)>0.2?'left':Math.cos(an)<-0.2?'right':'center';var ox=Math.cos(an)>0.2?9:Math.cos(an)<-0.2?-9:0;
+cx.fillText(String(c.s).slice(0,8).toUpperCase(),px+ox,py-6);cx.fillStyle=c.p>=0?'#1f9d55':'#d1344b';cx.fillText(usd(c.p,1),px+ox,py+14)}
+requestAnimationFrame(draw)}requestAnimationFrame(draw);
+</script>
+</body></html>

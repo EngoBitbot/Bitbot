@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2-2026-12-19",
   "strategy_updated_at": "2026-12-19T05:36:34Z",
-  "updated_at": "2026-12-19T06:03:22Z",
+  "updated_at": "2026-12-19T06:37:06Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 8.44,
+  "uptime_hours": 9.0,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,22 +18,22 @@
     "total_pnl_pct": -25.69
   },
   "stats": {
-    "cycles": 862,
+    "cycles": 903,
     "trade_count": 83,
     "open_count": 0,
     "closed_count": 83,
     "green_count": 21,
     "red_count": 62,
     "win_rate_pct": 25.3,
-    "coins_scanned": 46518,
-    "coins_signaled": 279,
-    "coins_rejected": 219,
+    "coins_scanned": 48671,
+    "coins_signaled": 280,
+    "coins_rejected": 220,
     "rejects_by_gate": {
       "gate1_authority": 0,
       "gate2_sell_sim": 31,
       "gate3_liquidity": 106,
       "gate4_holders": 12,
-      "gate5_creator": 7,
+      "gate5_creator": 8,
       "gate6_chase_impact": 39,
       "gate7_freshness": 24
     }
@@ -63,6 +63,14 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T06:27:19Z",
+      "level": "INFO",
+      "action": "REJECT[gate5_creator]",
+      "symbol": "SCLAUDE",
+      "mint": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
+      "note": "score=85 | Creator rugged 2 of last 10 launches (limit <2)"
+    },
     {
       "ts": "2026-12-19T05:44:26Z",
       "level": "EXIT",
@@ -214,14 +222,6 @@
       "symbol": "Blanda",
       "mint": "Du1mo6o1J9JzAZSP8xfxyhJ9ZTW9ynRLp6dSVxQF1PTZ",
       "note": "score=87 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T05:32:07Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "EYEKLO",
-      "mint": "BU6BZwCUVPk1FFETTrMBtDRt17cskRqexh94ywvD2D3o",
-      "note": "score=72 | No verified burned/locked (>=30d) LP found"
     }
   ],
   "entries": [
