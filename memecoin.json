@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.2-2026-12-19-multichain",
   "strategy_updated_at": "2026-12-19T08:32:47Z",
-  "updated_at": "2026-12-19T08:37:52Z",
+  "updated_at": "2026-12-19T08:43:10Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 11.02,
+  "uptime_hours": 11.1,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,24 +18,32 @@
     "total_pnl_pct": -25.69
   },
   "stats": {
-    "cycles": 994,
+    "cycles": 1015,
     "trade_count": 83,
     "open_count": 0,
     "closed_count": 83,
     "green_count": 21,
     "red_count": 62,
     "win_rate_pct": 25.3,
-    "coins_scanned": 53573,
-    "coins_signaled": 284,
-    "coins_rejected": 224,
+    "coins_scanned": 54711,
+    "coins_signaled": 285,
+    "coins_rejected": 225,
     "rejects_by_gate": {
       "gate1_authority": 0,
       "gate2_sell_sim": 32,
       "gate3_liquidity": 107,
-      "gate4_holders": 12,
+      "gate4_holders": 13,
       "gate5_creator": 9,
       "gate6_chase_impact": 40,
       "gate7_freshness": 24
+    },
+    "chain_scanned": {
+      "solana": 148,
+      "base": 21,
+      "bsc": 22
+    },
+    "chain_prefilter_pass": {
+      "bsc": 1
     }
   },
   "signal_panel": {
@@ -64,79 +72,31 @@
   "open_positions": [],
   "recent_logs": [
     {
-      "ts": "2026-12-19T08:37:52Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:37:37Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:37:22Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:37:06Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:36:51Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:36:36Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:36:21Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:36:12Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:36:11Z",
+      "ts": "2026-12-19T08:42:40Z",
       "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "coal",
-      "mint": "CRfusAGWhYPRExJNoKMJW2abCGPFZ2kYLU9AqGYXpump",
-      "note": "score=76 | Falling knife -13.38% vs signal price (limit >=-8.0%)"
+      "action": "REJECT[gate4_holders]",
+      "symbol": "三羊开",
+      "mint": "0x43eb6418b703f7a581e1be00d09f167cce917777",
+      "note": "score=60 | Total holders 0 below floor (50)"
     },
     {
-      "ts": "2026-12-19T08:35:51Z",
+      "ts": "2026-12-19T08:42:38Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 455134, strategy=v2.2-2026-12-19-multichain)"
+    },
+    {
+      "ts": "2026-12-19T08:42:36Z",
+      "level": "INFO",
+      "action": "BOT_STOP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Bot stopped cleanly"
+    },
+    {
+      "ts": "2026-12-19T08:42:26Z",
       "level": "ERROR",
       "action": "CYCLE_ERR",
       "symbol": "SYS",
@@ -144,7 +104,7 @@
       "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:35:35Z",
+      "ts": "2026-12-19T08:42:10Z",
       "level": "ERROR",
       "action": "CYCLE_ERR",
       "symbol": "SYS",
@@ -152,7 +112,7 @@
       "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:35:20Z",
+      "ts": "2026-12-19T08:41:55Z",
       "level": "ERROR",
       "action": "CYCLE_ERR",
       "symbol": "SYS",
@@ -160,7 +120,7 @@
       "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:35:04Z",
+      "ts": "2026-12-19T08:41:40Z",
       "level": "ERROR",
       "action": "CYCLE_ERR",
       "symbol": "SYS",
@@ -168,7 +128,7 @@
       "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:34:49Z",
+      "ts": "2026-12-19T08:41:25Z",
       "level": "ERROR",
       "action": "CYCLE_ERR",
       "symbol": "SYS",
@@ -176,7 +136,7 @@
       "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:34:34Z",
+      "ts": "2026-12-19T08:41:09Z",
       "level": "ERROR",
       "action": "CYCLE_ERR",
       "symbol": "SYS",
@@ -184,7 +144,7 @@
       "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:34:19Z",
+      "ts": "2026-12-19T08:40:54Z",
       "level": "ERROR",
       "action": "CYCLE_ERR",
       "symbol": "SYS",
@@ -192,7 +152,7 @@
       "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:34:04Z",
+      "ts": "2026-12-19T08:40:39Z",
       "level": "ERROR",
       "action": "CYCLE_ERR",
       "symbol": "SYS",
@@ -200,7 +160,7 @@
       "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:33:49Z",
+      "ts": "2026-12-19T08:40:24Z",
       "level": "ERROR",
       "action": "CYCLE_ERR",
       "symbol": "SYS",
@@ -208,7 +168,7 @@
       "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:33:33Z",
+      "ts": "2026-12-19T08:40:09Z",
       "level": "ERROR",
       "action": "CYCLE_ERR",
       "symbol": "SYS",
@@ -216,7 +176,55 @@
       "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:33:18Z",
+      "ts": "2026-12-19T08:39:54Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
+    },
+    {
+      "ts": "2026-12-19T08:39:38Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
+    },
+    {
+      "ts": "2026-12-19T08:39:23Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
+    },
+    {
+      "ts": "2026-12-19T08:39:08Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
+    },
+    {
+      "ts": "2026-12-19T08:38:53Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
+    },
+    {
+      "ts": "2026-12-19T08:38:38Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
+    },
+    {
+      "ts": "2026-12-19T08:38:22Z",
       "level": "ERROR",
       "action": "CYCLE_ERR",
       "symbol": "SYS",
