@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.3-2026-12-19-fast",
   "strategy_updated_at": "2026-12-19T10:48:46Z",
-  "updated_at": "2026-12-19T11:18:36Z",
+  "updated_at": "2026-12-19T11:27:57Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 13.69,
+  "uptime_hours": 13.85,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -26.42
   },
   "stats": {
-    "cycles": 1423,
+    "cycles": 1481,
     "trade_count": 85,
     "open_count": 0,
     "closed_count": 85,
     "green_count": 21,
     "red_count": 64,
     "win_rate_pct": 24.7,
-    "coins_scanned": 82409,
-    "coins_signaled": 338,
-    "coins_rejected": 276,
+    "coins_scanned": 86349,
+    "coins_signaled": 341,
+    "coins_rejected": 279,
     "rejects_by_gate": {
       "gate1_authority": 5,
-      "gate2_sell_sim": 53,
+      "gate2_sell_sim": 55,
       "gate3_liquidity": 110,
-      "gate4_holders": 30,
+      "gate4_holders": 31,
       "gate5_creator": 9,
       "gate6_chase_impact": 44,
       "gate7_freshness": 25
     },
     "chain_scanned": {
-      "solana": 22266,
-      "base": 2308,
-      "bsc": 3315
+      "solana": 25429,
+      "base": 2609,
+      "bsc": 3791
     },
     "chain_prefilter_pass": {
-      "bsc": 20,
-      "base": 26
+      "bsc": 21,
+      "base": 28
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.42,
-      "base": 0.32
+      "bsc": 0.45,
+      "base": 0.4
     },
     "cycle_sec_recent": [
-      1.15,
       1.07,
-      1.05,
-      1.19,
       1.27,
-      91.4,
-      1.26,
-      1.77,
-      1.2,
-      5.95,
-      0.99,
+      1.09,
       1.18,
-      0.99,
-      0.97,
-      1.21,
-      1.52,
-      1.05,
+      0.95,
+      1.24,
+      0.94,
+      1.08,
+      0.95,
+      1.06,
+      0.96,
       1.33,
-      1.04,
-      1.03,
-      1.33,
-      1.18,
-      1.11,
-      1.05,
+      1.1,
+      1.08,
+      1.09,
       1.19,
+      1.62,
       1.08,
-      1.42,
-      1.08,
-      1.21,
-      1.03
+      0.95,
+      1.2,
+      0.99,
+      0.96,
+      1.02,
+      1.11,
+      1.0,
+      1.03,
+      0.97,
+      1.05,
+      1.13,
+      1.04
     ]
   },
   "signal_panel": {
@@ -108,6 +108,30 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T11:27:17Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "TRUMP2028",
+      "mint": "0x7f618e584d0bbce1ccbbf48b3632ba05c85d7da2",
+      "note": "score=65 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T11:25:45Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "TRUMP",
+      "mint": "0xc1baf16b5e4afd653526c754c65674b6a6a9535f",
+      "note": "score=68 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T11:20:07Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "蚂蚁帝国🔥",
+      "mint": "0x03c005aab262c73e017ba3f8fcb52efc1dca0deb",
+      "note": "score=65 | Total holders 0 below floor (50)"
+    },
     {
       "ts": "2026-12-19T11:16:49Z",
       "level": "INFO",
@@ -243,30 +267,6 @@
       "symbol": "WAVE",
       "mint": "6BgFiUdaG25qtaWopx64w8HnmS5ESMgNyQ4UNeaKpump",
       "note": "score=72 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T10:48:46Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 480226, strategy=v2.3-2026-12-19-fast)"
-    },
-    {
-      "ts": "2026-12-19T10:48:44Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
-    },
-    {
-      "ts": "2026-12-19T10:46:33Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "WHOSRIGHT",
-      "mint": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
-      "note": "score=71 | Chased +28.62% vs signal price (limit <=+8.0%)"
     }
   ],
   "entries": [

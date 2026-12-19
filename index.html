@@ -21,7 +21,7 @@ h1{font-family:Inter,sans-serif;font-weight:800;font-size:22px;margin:0;letter-s
 .bar{margin:7px 0}.bar .t{display:flex;justify-content:space-between;font-size:11px;font-weight:600}.bar .t i{font-style:normal;color:var(--mut);font-weight:400}
 .track{height:3px;background:#e6e9e6;margin-top:4px;border-radius:2px}.fill{height:3px;border-radius:2px;transition:width 1s}
 canvas{width:100%;display:block}
-.log{height:240px;overflow:hidden;position:relative}.log .in{animation:sc 40s linear infinite}
+.log{max-height:300px;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;position:relative}
 @keyframes sc{from{transform:translateY(0)}to{transform:translateY(-50%)}}
 .row{display:grid;grid-template-columns:44px 46px 1fr;gap:6px;padding:6px 0;border-bottom:1px dashed var(--ln);font-size:11px}
 .tag{font-weight:700;font-size:10px}.t-buy{color:var(--g)}.t-sell{color:#2e6fd8}.t-stop{color:var(--r)}
@@ -88,7 +88,7 @@ if(lp){var pn=Number(lp.pnl_usd)||0;$('lp').innerHTML='<div class="sym">'+cb(lp)
 else $('lp').innerHTML='<div class="sym">—</div><div class="kv">Gerade nichts gekauft<b>wartet auf Signal</b></div><div class="na" style="margin-top:8px">Verkauf in Stufen: +10 % · +25 % · +40 % · Stop −15 %</div>';
 var L=(d.recent_logs||[]).map(function(l){var a=String(l.action||l.level||'');var c=/BUY/.test(a)?'t-buy':/STOP|LOSS/.test(a+l.note)?'t-stop':'t-sell';var lab=/BUY/.test(a)?'KAUF':/SELL/.test(a)?'VERK':a.slice(0,5);
 return '<div class="row"><span>'+tm(l.ts)+'</span><span class="tag '+c+'">'+esc(lab)+'</span><span><b>'+esc(l.symbol)+'</b> '+esc(String(l.note||'').slice(0,70))+'</span></div>'}).join('');
-$('log').innerHTML=L+L;
+var lg=document.querySelector('.log'),st=lg.scrollTop;if($('log').innerHTML!==L){$('log').innerHTML=L;lg.scrollTop=st}
 var E=(d.entries||[]).slice(0,12),sum=0;$('ent').innerHTML=E.map(function(e){var pn=Number(e.pnl_usd);var open=!e.closed_at&&e.status!=='WIN'&&e.status!=='LOSS';if(!open)sum+=pn||0;
 return '<tr><td>'+tm(e.ts)+'</td><td>'+cb(e)+'<b>'+lk(e,esc(e.symbol))+'</b></td><td class="n">'+usd(e.usd)+'</td><td class="n '+(open?'':(pn>=0?'pos':'neg'))+'">'+(open?'offen':usd(pn,1))+'</td></tr>'}).join('');
 $('sum').textContent='Summe '+usd(sum,1);
