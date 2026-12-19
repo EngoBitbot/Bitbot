@@ -1,35 +1,35 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-19T01:51:39Z",
+  "updated_at": "2026-12-19T01:52:21Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 4.25,
+  "uptime_hours": 4.26,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 831.5157,
-    "open_value_usd": 64.6812,
-    "equity_usd": 896.1969,
-    "realized_pnl_usd": -103.4843,
-    "unrealized_pnl_usd": -0.3188,
-    "total_pnl_usd": -103.8031,
-    "total_pnl_pct": -10.38
+    "cash_usd": 822.1685,
+    "open_value_usd": 62.1619,
+    "equity_usd": 884.3304,
+    "realized_pnl_usd": -112.8315,
+    "unrealized_pnl_usd": -2.8381,
+    "total_pnl_usd": -115.6696,
+    "total_pnl_pct": -11.57
   },
   "stats": {
-    "cycles": 443,
-    "trade_count": 45,
+    "cycles": 445,
+    "trade_count": 46,
     "open_count": 3,
-    "closed_count": 42,
+    "closed_count": 43,
     "green_count": 12,
-    "red_count": 30,
-    "win_rate_pct": 28.6,
-    "coins_scanned": 23446,
-    "coins_signaled": 118,
-    "coins_rejected": 86,
+    "red_count": 31,
+    "win_rate_pct": 27.9,
+    "coins_scanned": 23564,
+    "coins_signaled": 120,
+    "coins_rejected": 87,
     "rejects_by_gate": {
       "gate1_authority": 0,
       "gate2_sell_sim": 14,
-      "gate3_liquidity": 31,
+      "gate3_liquidity": 32,
       "gate4_holders": 7,
       "gate5_creator": 1,
       "gate6_chase_impact": 20,
@@ -37,7 +37,7 @@
     }
   },
   "signal_panel": {
-    "symbol": "ANIME",
+    "symbol": "RigTop",
     "score": 58,
     "dev_wallet": {
       "meter_pct": 72,
@@ -45,11 +45,11 @@
       "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 40,
-      "label": "Top-10: 27.2% (<30%)"
+      "meter_pct": 45,
+      "label": "Top-10: 24.9% (<30%)"
     },
     "insiders": {
-      "meter_pct": 65,
+      "meter_pct": 90,
       "label": "Kein Cluster erkannt"
     },
     "kols": {
@@ -59,22 +59,22 @@
     }
   },
   "lead_position": {
-    "mint": "D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump",
-    "symbol": "ANIME",
-    "name": "AnimeCoin",
-    "pair_url": "https://dexscreener.com/solana/bgvddkuyunmwazph9q4k1pguxxvkzh9cs6bcjchbdpjh",
-    "market_cap_usd": 6608.65,
-    "volume_h1_usd": 0.0,
-    "liquidity_usd": 3351.05,
-    "holders": 124,
-    "entry_price_usd": 5.633100930927201e-06,
-    "last_price_usd": 5.633100930927201e-06,
-    "pnl_usd": 0.0,
-    "pnl_pct": 0.0,
+    "mint": "Fm9oWmpi71d8bwVyFoYcNB2cpVb2WBdq5pfUpbuppump",
+    "symbol": "RigTop",
+    "name": "RigTop",
+    "pair_url": "https://dexscreener.com/solana/3kbwgxyv8vmq9tmmmdi3ogb3opd6ry71xm73nyhdmmek",
+    "market_cap_usd": 6867.35,
+    "volume_h1_usd": 36782.11,
+    "liquidity_usd": 3545.77,
+    "holders": 214,
+    "entry_price_usd": 7.064018167538684e-06,
+    "last_price_usd": 6.772274217219337e-06,
+    "pnl_usd": -1.0325,
+    "pnl_pct": -4.13,
     "dev_flat": true,
     "signal_score": 58,
     "tp_stage": 0,
-    "stop_price_usd": 4.224825698195401e-06
+    "stop_price_usd": 5.298013625654013e-06
   },
   "open_positions": [
     {
@@ -84,19 +84,19 @@
       "name": "Solana Angels",
       "pair_url": "https://dexscreener.com/solana/3um9stjgqghpq9rmxmytt2c4edthmsxnkped7yx6lcnj",
       "entry_usd": 25.0,
-      "current_value_usd": 15.8227,
+      "current_value_usd": 14.679,
       "entry_price_usd": 0.00021972581228483763,
-      "last_price_usd": 0.00023177704066657058,
+      "last_price_usd": 0.00021502394357039703,
       "stop_price_usd": 0.00021972581228483763,
-      "pnl_usd": 1.3687,
-      "pnl_pct": 5.48,
+      "pnl_usd": 0.225,
+      "pnl_pct": -2.14,
       "tp_stage": 1,
       "signal_score": 77,
       "dev_flat": true,
       "top10_pct": 6.17,
-      "market_cap_usd": 245545.0,
-      "volume_h1_usd": 296629.37,
-      "liquidity_usd": 32630.42,
+      "market_cap_usd": 222924.0,
+      "volume_h1_usd": 286735.18,
+      "liquidity_usd": 31047.37,
       "holders": 5132
     },
     {
@@ -106,45 +106,69 @@
       "name": "RigTop",
       "pair_url": "https://dexscreener.com/solana/3kbwgxyv8vmq9tmmmdi3ogb3opd6ry71xm73nyhdmmek",
       "entry_usd": 25.0,
-      "current_value_usd": 23.8585,
+      "current_value_usd": 23.9675,
       "entry_price_usd": 7.064018167538684e-06,
-      "last_price_usd": 6.741475098008867e-06,
+      "last_price_usd": 6.772274217219337e-06,
       "stop_price_usd": 5.298013625654013e-06,
-      "pnl_usd": -1.1415,
-      "pnl_pct": -4.57,
+      "pnl_usd": -1.0325,
+      "pnl_pct": -4.13,
       "tp_stage": 0,
       "signal_score": 58,
       "dev_flat": true,
       "top10_pct": 24.95,
-      "market_cap_usd": 6872.26,
-      "volume_h1_usd": 36230.47,
+      "market_cap_usd": 6867.35,
+      "volume_h1_usd": 36782.11,
       "liquidity_usd": 3545.77,
       "holders": 214
     },
     {
-      "trade_id": "P-0045",
+      "trade_id": "P-0046",
       "mint": "D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump",
       "symbol": "ANIME",
       "name": "AnimeCoin",
       "pair_url": "https://dexscreener.com/solana/bgvddkuyunmwazph9q4k1pguxxvkzh9cs6bcjchbdpjh",
       "entry_usd": 25.0,
-      "current_value_usd": 25.0,
-      "entry_price_usd": 5.633100930927201e-06,
-      "last_price_usd": 5.633100930927201e-06,
-      "stop_price_usd": 4.224825698195401e-06,
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0,
+      "current_value_usd": 23.5154,
+      "entry_price_usd": 2.7806725623838517e-06,
+      "last_price_usd": 2.6155457703006637e-06,
+      "stop_price_usd": 2.085504421787889e-06,
+      "pnl_usd": -1.4846,
+      "pnl_pct": -5.94,
       "tp_stage": 0,
       "signal_score": 58,
       "dev_flat": true,
-      "top10_pct": 27.17,
-      "market_cap_usd": 6608.65,
-      "volume_h1_usd": 0.0,
-      "liquidity_usd": 3351.05,
-      "holders": 124
+      "top10_pct": 20.88,
+      "market_cap_usd": 5508.37,
+      "volume_h1_usd": 19288.99,
+      "liquidity_usd": 3585.39,
+      "holders": 127
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T01:52:08Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "ANIME",
+      "mint": "D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump",
+      "note": "P-0046 $25.00 @ $0.00000278 | score=58 | no_history_halved_50pct | top10=20.88%"
+    },
+    {
+      "ts": "2026-12-19T01:52:00Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "$100",
+      "mint": "CLRaKfNSyKHqG81Sa9jGSMNYVK6s8nUy42hTQvA7pump",
+      "note": "score=61 | Order $50 is 16.24% of pool ($308, max 2.0%)"
+    },
+    {
+      "ts": "2026-12-19T01:51:55Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "ANIME",
+      "mint": "D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump",
+      "note": "P-0045 STOP_LOSS (-37.4%) | exit=$15.65 | total PnL=$-9.35 (-37.4%)"
+    },
     {
       "ts": "2026-12-19T01:51:38Z",
       "level": "BUY",
@@ -280,33 +304,23 @@
       "symbol": "ANGELS",
       "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
       "note": "pullback -13.4% with dev flat -> running 7 gates"
-    },
-    {
-      "ts": "2026-12-19T01:41:12Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "ASTRABLOX",
-      "mint": "DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump",
-      "note": "P-0038 TP3 (+64.6%) | exit=$12.34 | total PnL=$+9.93 (+39.7%)"
-    },
-    {
-      "ts": "2026-12-19T01:40:13Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "RATTLE",
-      "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-      "note": "P-0040 $25.00 @ $0.00002994 | score=84 | no_history_halved_50pct | top10=24.7%"
-    },
-    {
-      "ts": "2026-12-19T01:33:18Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "ANGELS",
-      "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
-      "note": "P-0029 TP3 (+55.9%) | exit=$11.69 | total PnL=$+7.38 (+29.5%)"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0046",
+      "ts": "2026-12-19T01:52:08Z",
+      "mint": "D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump",
+      "symbol": "ANIME",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 2.7806725623838517e-06,
+      "signal_score": 58,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
     {
       "trade_id": "P-0045",
       "ts": "2026-12-19T01:51:38Z",
@@ -317,9 +331,11 @@
       "price_usd": 5.633100930927201e-06,
       "signal_score": 58,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0
+      "status": "LOSS",
+      "pnl_usd": -9.3472,
+      "pnl_pct": -37.39,
+      "exit_reason": "STOP_LOSS (-37.4%)",
+      "closed_at": "2026-12-19T01:51:55Z"
     },
     {
       "trade_id": "P-0044",
@@ -764,22 +780,6 @@
       "pnl_pct": -31.56,
       "exit_reason": "STOP_LOSS (-31.6%)",
       "closed_at": "2026-12-18T23:49:23Z"
-    },
-    {
-      "trade_id": "P-0016",
-      "ts": "2026-12-18T23:33:15Z",
-      "mint": "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking",
-      "symbol": "KING",
-      "action": "BUY",
-      "usd": 50.0,
-      "price_usd": 2.7298248653951848e-05,
-      "signal_score": 61,
-      "gate5_note": "clean",
-      "status": "WIN",
-      "pnl_usd": 12.6436,
-      "pnl_pct": 25.29,
-      "exit_reason": "TP3 (+40.3%)",
-      "closed_at": "2026-12-19T00:15:01Z"
     }
   ],
   "audit": {
