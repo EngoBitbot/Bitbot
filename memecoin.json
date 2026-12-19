@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.2-2026-12-19-multichain",
   "strategy_updated_at": "2026-12-19T08:32:47Z",
-  "updated_at": "2026-12-19T10:17:16Z",
+  "updated_at": "2026-12-19T10:22:21Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 12.67,
+  "uptime_hours": 12.76,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,33 +18,33 @@
     "total_pnl_pct": -25.96
   },
   "stats": {
-    "cycles": 1109,
+    "cycles": 1129,
     "trade_count": 84,
     "open_count": 0,
     "closed_count": 84,
     "green_count": 21,
     "red_count": 63,
     "win_rate_pct": 25.0,
-    "coins_scanned": 60934,
-    "coins_signaled": 309,
-    "coins_rejected": 248,
+    "coins_scanned": 62309,
+    "coins_signaled": 313,
+    "coins_rejected": 252,
     "rejects_by_gate": {
       "gate1_authority": 4,
-      "gate2_sell_sim": 40,
+      "gate2_sell_sim": 43,
       "gate3_liquidity": 108,
-      "gate4_holders": 22,
+      "gate4_holders": 23,
       "gate5_creator": 9,
       "gate6_chase_impact": 41,
       "gate7_freshness": 24
     },
     "chain_scanned": {
-      "solana": 5082,
-      "base": 562,
-      "bsc": 770
+      "solana": 6200,
+      "base": 668,
+      "bsc": 921
     },
     "chain_prefilter_pass": {
-      "bsc": 9,
-      "base": 13
+      "bsc": 10,
+      "base": 16
     }
   },
   "signal_panel": {
@@ -72,6 +72,38 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T10:21:36Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "FINNBAGS",
+      "mint": "0x940353b220d7578a37dc1971951fcd6067820f5f",
+      "note": "score=56 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T10:21:35Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "FLOOR",
+      "mint": "0xffa1d5f8865fb5e001f0bd0f8cd83b528c06dff2",
+      "note": "score=69 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T10:20:03Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "CLANK",
+      "mint": "0xb2000000000000000000000fea98ae1a1f7f4895",
+      "note": "score=65 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T10:18:33Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "树懒",
+      "mint": "0x1529ddea59c2c093bd9de5899f488636b6ba7777",
+      "note": "score=66 | Total holders 0 below floor (50)"
+    },
     {
       "ts": "2026-12-19T10:16:52Z",
       "level": "INFO",
@@ -199,38 +231,6 @@
       "symbol": "coal",
       "mint": "0x89b5491170f80ba121c2f00c963873b4e2e0919e",
       "note": "score=59 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-19T08:49:01Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "摩羯座",
-      "mint": "0xfaa54d8cf73f089fff505180abcc1945eea28144",
-      "note": "score=59 | Owner can modify tax/blacklist"
-    },
-    {
-      "ts": "2026-12-19T08:48:02Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "GMGN 100X",
-      "mint": "0x5ef5d13128cfb28563ba394085489496b65c83c5",
-      "note": "score=65 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T08:48:00Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "coal",
-      "mint": "0xf50a1aa7298c0446957bc26cb74ae814e3b293be",
-      "note": "score=68 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-19T08:45:43Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "Bridge",
-      "mint": "0xadc782795af4fbd22c99ffe3cfa1ecd7d2407777",
-      "note": "score=68 | Total holders 0 below floor (50)"
     }
   ],
   "entries": [
