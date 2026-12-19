@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.3-2026-12-19-fast",
   "strategy_updated_at": "2026-12-19T10:48:46Z",
-  "updated_at": "2026-12-19T19:21:14Z",
+  "updated_at": "2026-12-19T19:26:18Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 21.74,
+  "uptime_hours": 21.82,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -26.6
   },
   "stats": {
-    "cycles": 1848,
+    "cycles": 1906,
     "trade_count": 87,
     "open_count": 0,
     "closed_count": 87,
     "green_count": 22,
     "red_count": 65,
     "win_rate_pct": 25.3,
-    "coins_scanned": 109730,
-    "coins_signaled": 375,
-    "coins_rejected": 311,
+    "coins_scanned": 113615,
+    "coins_signaled": 381,
+    "coins_rejected": 317,
     "rejects_by_gate": {
-      "gate1_authority": 5,
-      "gate2_sell_sim": 69,
+      "gate1_authority": 9,
+      "gate2_sell_sim": 70,
       "gate3_liquidity": 111,
-      "gate4_holders": 47,
+      "gate4_holders": 48,
       "gate5_creator": 9,
       "gate6_chase_impact": 45,
       "gate7_freshness": 25
     },
     "chain_scanned": {
-      "solana": 43622,
-      "base": 4610,
-      "bsc": 6978
+      "solana": 46584,
+      "base": 5015,
+      "bsc": 7496
     },
     "chain_prefilter_pass": {
-      "bsc": 39,
-      "base": 40
+      "bsc": 40,
+      "base": 45
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.35,
-      "base": 0.47
+      "bsc": 0.43,
+      "base": 0.46
     },
     "cycle_sec_recent": [
-      1.02,
-      1.22,
-      1.28,
-      1.42,
-      1.27,
-      1.08,
-      1.19,
-      1.04,
-      1.05,
-      1.2,
       1.31,
-      1.3,
-      1.15,
-      1.07,
+      1.09,
       1.11,
-      1.35,
-      1.04,
-      1.2,
-      1.11,
-      1.03,
-      1.03,
-      1.28,
-      1.05,
-      1.44,
+      1.26,
+      1.23,
+      1.12,
       1.01,
+      1.2,
+      1.05,
       1.28,
-      1.24,
-      1.38,
-      1.22,
-      1.08
+      1.2,
+      1.26,
+      1.09,
+      1.18,
+      1.25,
+      1.45,
+      1.16,
+      1.17,
+      1.09,
+      1.19,
+      1.27,
+      1.25,
+      1.11,
+      1.47,
+      1.21,
+      1.27,
+      1.14,
+      1.06,
+      1.11,
+      1.27
     ],
     "latency_ms": [
       4114,
@@ -112,6 +112,54 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T19:24:35Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "CHIPS",
+      "mint": "0x2b73c66f87ea085529ba7464aa55efc6a27809f3",
+      "note": "score=70 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T19:22:41Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "SANTARALLY",
+      "mint": "HJBYhpWYxmSQHQjySRvZFDwpN98F9RQPn9tdBQmmpump",
+      "note": "score=85 | Real top-10 holders = 86.12% (limit <28%)"
+    },
+    {
+      "ts": "2026-12-19T19:22:17Z",
+      "level": "INFO",
+      "action": "REJECT[gate1_authority]",
+      "symbol": "NOAF ",
+      "mint": "0x185824815b7e34e3c6d42c5e58c74edac0e73f56",
+      "note": "score=71 | EVM transfer pausable"
+    },
+    {
+      "ts": "2026-12-19T19:22:17Z",
+      "level": "INFO",
+      "action": "REJECT[gate1_authority]",
+      "symbol": "TRC20 ",
+      "mint": "0x3902884505972ca3e499fba15dbf9ebf160fc034",
+      "note": "score=71 | EVM transfer pausable"
+    },
+    {
+      "ts": "2026-12-19T19:22:02Z",
+      "level": "INFO",
+      "action": "REJECT[gate1_authority]",
+      "symbol": "United Oil Dividend ",
+      "mint": "0x39bb0bde069cac179c0f052bd3b4cc953ca7ecf0",
+      "note": "score=72 | Contract not verified/open source"
+    },
+    {
+      "ts": "2026-12-19T19:22:02Z",
+      "level": "INFO",
+      "action": "REJECT[gate1_authority]",
+      "symbol": "American Crypto Rese",
+      "mint": "0x1a878dc589a700bf4cad2667ce89102bc2730ad9",
+      "note": "score=71 | EVM transfer pausable"
+    },
     {
       "ts": "2026-12-19T19:17:58Z",
       "level": "EXIT",
@@ -223,54 +271,6 @@
       "symbol": "SixM",
       "mint": "0xa90270a36dc2b86f507ceee6fd67baa6302e7b84",
       "note": "score=56 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-19T19:06:31Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "善绵绵",
-      "mint": "0x6f984066609066e1618bd5f65d33f036f6817777",
-      "note": "score=80 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T19:06:17Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "Djungelsko",
-      "mint": "0x71cbc1c0d9f84938e4a17a855649cb49fc2a7777",
-      "note": "score=61 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T19:06:16Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "NR",
-      "mint": "J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump",
-      "note": "score=77 | Falling knife -32.90% vs signal price (limit >=-3.0%)"
-    },
-    {
-      "ts": "2026-12-19T19:06:16Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "BARRON",
-      "mint": "0x70e220a698c715799a5b5426d5711e2f23fbef42",
-      "note": "score=76 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-19T19:06:16Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "YUMMY",
-      "mint": "0xfd6a6ed47c54c9cc08f33da8e8c48bdf91da53cb",
-      "note": "score=67 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T16:22:47Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "OKX",
-      "mint": "0xe8f44cbbbfbfe5890175e410bc522acf930652a0",
-      "note": "score=65 | Total holders 0 below floor (50)"
     }
   ],
   "entries": [
