@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.3-2026-12-19-fast",
   "strategy_updated_at": "2026-12-19T10:48:46Z",
-  "updated_at": "2026-12-19T21:07:39Z",
+  "updated_at": "2026-12-19T21:25:28Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 23.51,
+  "uptime_hours": 23.81,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,52 +18,39 @@
     "total_pnl_pct": -26.83
   },
   "stats": {
-    "cycles": 2195,
+    "cycles": 2208,
     "trade_count": 88,
     "open_count": 0,
     "closed_count": 88,
     "green_count": 22,
     "red_count": 66,
     "win_rate_pct": 25.0,
-    "coins_scanned": 133229,
-    "coins_signaled": 421,
-    "coins_rejected": 356,
+    "coins_scanned": 134129,
+    "coins_signaled": 424,
+    "coins_rejected": 359,
     "rejects_by_gate": {
       "gate1_authority": 10,
-      "gate2_sell_sim": 86,
+      "gate2_sell_sim": 88,
       "gate3_liquidity": 111,
       "gate4_holders": 65,
       "gate5_creator": 9,
-      "gate6_chase_impact": 49,
+      "gate6_chase_impact": 50,
       "gate7_freshness": 26
     },
     "chain_scanned": {
-      "solana": 61843,
-      "base": 6745,
-      "bsc": 10121
+      "solana": 62529,
+      "base": 6834,
+      "bsc": 10246
     },
     "chain_prefilter_pass": {
-      "bsc": 60,
-      "base": 62
+      "bsc": 61,
+      "base": 64
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.34,
-      "base": 0.42
+      "bsc": 0.44,
+      "base": 0.94
     },
     "cycle_sec_recent": [
-      1.18,
-      1.28,
-      1.17,
-      1.41,
-      1.05,
-      1.19,
-      1.41,
-      1.11,
-      1.22,
-      1.23,
-      1.19,
-      1.06,
-      1.41,
       1.34,
       1.3,
       1.1,
@@ -80,7 +67,20 @@
       1.06,
       1.15,
       1.15,
-      1.48
+      1.48,
+      1.25,
+      1.09,
+      1.53,
+      1.14,
+      1.28,
+      1.13,
+      1.25,
+      1.1,
+      1.25,
+      1.07,
+      1.39,
+      1.34,
+      7.23
     ],
     "latency_ms": [
       4114,
@@ -113,6 +113,62 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T21:25:28Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "BARRON",
+      "mint": "0xd7a0c42f87889806a2ef1069c1de29b04df6fe1c",
+      "note": "score=72 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T21:25:27Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 544078, strategy=v2.3-2026-12-19-fast)"
+    },
+    {
+      "ts": "2026-12-19T21:25:23Z",
+      "level": "INFO",
+      "action": "BOT_STOP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Bot stopped cleanly"
+    },
+    {
+      "ts": "2026-12-19T21:25:23Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 918s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-19T21:25:23Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "Hammy",
+      "mint": "rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump",
+      "note": "score=66 | Falling knife -6.85% vs signal price (limit >=-3.0%)"
+    },
+    {
+      "ts": "2026-12-19T21:10:05Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 95s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-19T21:08:08Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "TRUMP2028",
+      "mint": "0x7c1f8006ee1b33ee039eacb13b0e4cfdf63f91a9",
+      "note": "score=68 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
     {
       "ts": "2026-12-19T21:07:06Z",
       "level": "INFO",
@@ -216,62 +272,6 @@
       "symbol": "Ape",
       "mint": "D9ZkSxnh9jKVFeXjSGoiZxPtQFmQAWVFxyofvqDwpump",
       "note": "score=71 | Falling knife -4.02% vs signal price (limit >=-3.0%)"
-    },
-    {
-      "ts": "2026-12-19T20:46:46Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "善绵绵",
-      "mint": "0x6f984066609066e1618bd5f65d33f036f6817777",
-      "note": "score=85 | Chase +8.49% outside -3.0..+8.0%"
-    },
-    {
-      "ts": "2026-12-19T20:46:31Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "INSTAR",
-      "mint": "0x36fcdd20419e63da009f09ac41142c42225d72b7",
-      "note": "score=81 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-19T20:46:30Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "RUNE",
-      "mint": "0x9e17992242d91512f13b57820172f377fd5cb5ed",
-      "note": "score=67 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T20:46:29Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 416s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-19T20:46:29Z",
-      "level": "INFO",
-      "action": "REJECT[gate7_freshness]",
-      "symbol": "WEWO",
-      "mint": "2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump",
-      "note": "score=63 | Gate data stale (>10s): creator_history=476.9s"
-    },
-    {
-      "ts": "2026-12-19T20:39:33Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 92s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-19T20:39:33Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "ZGOAT",
-      "mint": "0x4ba9df545106b228cd04b04fa3a360337a2a7777",
-      "note": "score=72 | Total holders 3 below floor (50)"
     }
   ],
   "entries": [
