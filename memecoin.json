@@ -1,31 +1,31 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-19T04:51:59Z",
+  "updated_at": "2026-12-19T04:56:12Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 7.25,
+  "uptime_hours": 7.32,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 679.55,
-    "open_value_usd": 65.6011,
-    "equity_usd": 745.1511,
-    "realized_pnl_usd": -245.45,
-    "unrealized_pnl_usd": -9.3989,
-    "total_pnl_usd": -254.8489,
-    "total_pnl_pct": -25.48
+    "cash_usd": 670.3307,
+    "open_value_usd": 61.7184,
+    "equity_usd": 732.0491,
+    "realized_pnl_usd": -254.6693,
+    "unrealized_pnl_usd": -13.2816,
+    "total_pnl_usd": -267.9509,
+    "total_pnl_pct": -26.8
   },
   "stats": {
-    "cycles": 732,
-    "trade_count": 77,
+    "cycles": 742,
+    "trade_count": 78,
     "open_count": 3,
-    "closed_count": 74,
+    "closed_count": 75,
     "green_count": 18,
-    "red_count": 56,
-    "win_rate_pct": 24.3,
-    "coins_scanned": 39318,
-    "coins_signaled": 244,
-    "coins_rejected": 187,
+    "red_count": 57,
+    "win_rate_pct": 24.0,
+    "coins_scanned": 39872,
+    "coins_signaled": 245,
+    "coins_rejected": 189,
     "rejects_by_gate": {
       "gate1_authority": 0,
       "gate2_sell_sim": 29,
@@ -33,20 +33,20 @@
       "gate4_holders": 9,
       "gate5_creator": 7,
       "gate6_chase_impact": 35,
-      "gate7_freshness": 21
+      "gate7_freshness": 23
     }
   },
   "signal_panel": {
-    "symbol": "GRINCH",
-    "score": 58,
+    "symbol": "asta",
+    "score": 56,
     "dev_wallet": {
       "meter_pct": 72,
       "flat": true,
       "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 40,
-      "label": "Top-10: 27.1% (<30%)"
+      "meter_pct": 43,
+      "label": "Top-10: 26.1% (<30%)"
     },
     "insiders": {
       "meter_pct": 65,
@@ -59,22 +59,22 @@
     }
   },
   "lead_position": {
-    "mint": "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
-    "symbol": "GRINCH",
-    "name": "The Grinch",
-    "pair_url": "https://dexscreener.com/solana/95s5kvt32f9j3cu8czdtwtcvqnjvoke4hirutybkzxth",
-    "market_cap_usd": 23604.0,
-    "volume_h1_usd": 54781.1,
-    "liquidity_usd": 8947.8,
-    "holders": 1077,
-    "entry_price_usd": 2.4019402673407562e-05,
-    "last_price_usd": 2.3090037219735328e-05,
-    "pnl_usd": -0.9673,
-    "pnl_pct": -3.87,
+    "mint": "38AvxLhUgCiWjtLkt5yoXuJiFwq8p5gXtadeaejwpump",
+    "symbol": "asta",
+    "name": "asta",
+    "pair_url": "https://dexscreener.com/solana/2cr3yzz6ryblyqp24zwrsxrnugtwvyp5fgkrdp6l1bxo",
+    "market_cap_usd": 1704.76,
+    "volume_h1_usd": 13035.42,
+    "liquidity_usd": 3456.64,
+    "holders": 70,
+    "entry_price_usd": 1.870711124719065e-06,
+    "last_price_usd": 1.6633847753015954e-06,
+    "pnl_usd": -2.7707,
+    "pnl_pct": -11.08,
     "dev_flat": true,
-    "signal_score": 58,
+    "signal_score": 56,
     "tp_stage": 0,
-    "stop_price_usd": 1.8014552005055673e-05
+    "stop_price_usd": 1.4030333435392988e-06
   },
   "open_positions": [
     {
@@ -84,18 +84,18 @@
       "name": "asta",
       "pair_url": "https://dexscreener.com/solana/2cr3yzz6ryblyqp24zwrsxrnugtwvyp5fgkrdp6l1bxo",
       "entry_usd": 25.0,
-      "current_value_usd": 22.4286,
+      "current_value_usd": 22.2293,
       "entry_price_usd": 1.870711124719065e-06,
-      "last_price_usd": 1.6782974109318508e-06,
+      "last_price_usd": 1.6633847753015954e-06,
       "stop_price_usd": 1.4030333435392988e-06,
-      "pnl_usd": -2.5714,
-      "pnl_pct": -10.29,
+      "pnl_usd": -2.7707,
+      "pnl_pct": -11.08,
       "tp_stage": 0,
       "signal_score": 56,
       "dev_flat": true,
       "top10_pct": 26.05,
-      "market_cap_usd": 1722.37,
-      "volume_h1_usd": 13008.58,
+      "market_cap_usd": 1704.76,
+      "volume_h1_usd": 13035.42,
       "liquidity_usd": 3456.64,
       "holders": 70
     },
@@ -106,45 +106,77 @@
       "name": "The Pink Tree",
       "pair_url": "https://dexscreener.com/solana/72so9qxjb7ppuwbyxuvjbaa7nknxzrmx8agntafnaba9",
       "entry_usd": 25.0,
-      "current_value_usd": 19.1398,
+      "current_value_usd": 19.1338,
       "entry_price_usd": 2.190584682031221e-06,
-      "last_price_usd": 1.6770941955090336e-06,
+      "last_price_usd": 1.6765668779643754e-06,
       "stop_price_usd": 1.642938511523416e-06,
-      "pnl_usd": -5.8602,
-      "pnl_pct": -23.44,
+      "pnl_usd": -5.8662,
+      "pnl_pct": -23.46,
       "tp_stage": 0,
       "signal_score": 68,
       "dev_flat": true,
       "top10_pct": 17.83,
-      "market_cap_usd": 1719.77,
-      "volume_h1_usd": 15566.41,
+      "market_cap_usd": 1716.41,
+      "volume_h1_usd": 15568.03,
       "liquidity_usd": 2740.77,
       "holders": 186
     },
     {
-      "trade_id": "P-0077",
+      "trade_id": "P-0078",
       "mint": "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
       "symbol": "GRINCH",
       "name": "The Grinch",
       "pair_url": "https://dexscreener.com/solana/95s5kvt32f9j3cu8czdtwtcvqnjvoke4hirutybkzxth",
       "entry_usd": 25.0,
-      "current_value_usd": 24.0327,
-      "entry_price_usd": 2.4019402673407562e-05,
-      "last_price_usd": 2.3090037219735328e-05,
-      "stop_price_usd": 1.8014552005055673e-05,
-      "pnl_usd": -0.9673,
-      "pnl_pct": -3.87,
+      "current_value_usd": 20.3553,
+      "entry_price_usd": 1.5619574854832638e-05,
+      "last_price_usd": 1.2717650279966944e-05,
+      "stop_price_usd": 1.1714681141124477e-05,
+      "pnl_usd": -4.6447,
+      "pnl_pct": -18.58,
       "tp_stage": 0,
-      "signal_score": 58,
+      "signal_score": 68,
       "dev_flat": true,
-      "top10_pct": 27.15,
-      "market_cap_usd": 23604.0,
-      "volume_h1_usd": 54781.1,
-      "liquidity_usd": 8947.8,
-      "holders": 1077
+      "top10_pct": 25.2,
+      "market_cap_usd": 13200.0,
+      "volume_h1_usd": 58591.83,
+      "liquidity_usd": 6457.36,
+      "holders": 1084
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T04:52:57Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "GRINCH",
+      "mint": "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
+      "note": "P-0078 $25.00 @ $0.00001562 | score=68 | no_history_halved_50pct | top10=25.2%"
+    },
+    {
+      "ts": "2026-12-19T04:52:51Z",
+      "level": "INFO",
+      "action": "REJECT[gate7_freshness]",
+      "symbol": "ELF",
+      "mint": "Bbt7V41m7fFcJx9d21ZVKNYtqyZDXfzSDK74PkZZpump",
+      "note": "score=0 | DexScreener refresh failed: None"
+    },
+    {
+      "ts": "2026-12-19T04:52:50Z",
+      "level": "INFO",
+      "action": "REJECT[gate7_freshness]",
+      "symbol": "CABAL",
+      "mint": "Cnyr8kPqMwQLzVdQKyQx9Cn7icm5aU3VvBAUr9rXpump",
+      "note": "score=0 | DexScreener refresh failed: None"
+    },
+    {
+      "ts": "2026-12-19T04:52:49Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "GRINCH",
+      "mint": "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
+      "note": "P-0077 STOP_LOSS (-36.9%) | exit=$15.78 | total PnL=$-9.22 (-36.9%)"
+    },
     {
       "ts": "2026-12-19T04:51:16Z",
       "level": "BUY",
@@ -272,41 +304,23 @@
       "symbol": "GRINCH",
       "mint": "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
       "note": "score=58 | Chased +15.62% vs signal price (limit <=+15%)"
-    },
-    {
-      "ts": "2026-12-19T04:38:34Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "RPRTZC",
-      "mint": "44udui8FTxqHfbsSkM8ATMRFGizRSKCc66RnNgbwJYmw",
-      "note": "score=52 | Jupiter 100% sell sim failed (possible honeypot): HTTP 400"
-    },
-    {
-      "ts": "2026-12-19T04:38:08Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "WAJ",
-      "mint": "7grRpSmyKyB1tVy5xcQw2ERTPqkoMfjW3jB8Gx2PxnX8",
-      "note": "score=65 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T04:37:23Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "WIBWOB",
-      "mint": "zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump",
-      "note": "P-0074 $25.00 @ $0.00000605 | score=53 | no_history_halved_50pct | top10=25.48%"
-    },
-    {
-      "ts": "2026-12-19T04:36:57Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "Charlotte",
-      "mint": "C1H5QdTUYe9GYdvZuCPYTQMAe4pDg81wM8vtkTdgpump",
-      "note": "score=58 | Order $50 is 2.10% of pool ($2381, max 2.0%)"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0078",
+      "ts": "2026-12-19T04:52:57Z",
+      "mint": "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
+      "symbol": "GRINCH",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 1.5619574854832638e-05,
+      "signal_score": 68,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
     {
       "trade_id": "P-0077",
       "ts": "2026-12-19T04:51:16Z",
@@ -317,9 +331,11 @@
       "price_usd": 2.4019402673407562e-05,
       "signal_score": 58,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0
+      "status": "LOSS",
+      "pnl_usd": -9.2193,
+      "pnl_pct": -36.88,
+      "exit_reason": "STOP_LOSS (-36.9%)",
+      "closed_at": "2026-12-19T04:52:49Z"
     },
     {
       "trade_id": "P-0076",
@@ -764,22 +780,6 @@
       "pnl_pct": -31.46,
       "exit_reason": "STOP_LOSS (-31.5%)",
       "closed_at": "2026-12-19T02:06:53Z"
-    },
-    {
-      "trade_id": "P-0048",
-      "ts": "2026-12-19T02:04:08Z",
-      "mint": "HTPS55SNi8E2wbEto4QWB9Lh5t6B57a2F2k7Wn6qpump",
-      "symbol": "TRUCADO",
-      "action": "BUY",
-      "usd": 25.0,
-      "price_usd": 4.5946878602238656e-06,
-      "signal_score": 53,
-      "gate5_note": "no_history_halved_50pct",
-      "status": "LOSS",
-      "pnl_usd": -8.1952,
-      "pnl_pct": -32.78,
-      "exit_reason": "STOP_LOSS (-32.8%)",
-      "closed_at": "2026-12-19T02:04:22Z"
     }
   ],
   "audit": {
