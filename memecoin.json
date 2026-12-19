@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.2-2026-12-19-multichain",
   "strategy_updated_at": "2026-12-19T08:32:47Z",
-  "updated_at": "2026-12-19T08:48:14Z",
+  "updated_at": "2026-12-19T08:53:17Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 11.19,
+  "uptime_hours": 11.27,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,19 +18,19 @@
     "total_pnl_pct": -25.69
   },
   "stats": {
-    "cycles": 1035,
+    "cycles": 1055,
     "trade_count": 83,
     "open_count": 0,
     "closed_count": 83,
     "green_count": 21,
     "red_count": 62,
     "win_rate_pct": 25.3,
-    "coins_scanned": 56087,
-    "coins_signaled": 293,
-    "coins_rejected": 233,
+    "coins_scanned": 57358,
+    "coins_signaled": 295,
+    "coins_rejected": 235,
     "rejects_by_gate": {
       "gate1_authority": 4,
-      "gate2_sell_sim": 33,
+      "gate2_sell_sim": 35,
       "gate3_liquidity": 107,
       "gate4_holders": 16,
       "gate5_creator": 9,
@@ -38,13 +38,13 @@
       "gate7_freshness": 24
     },
     "chain_scanned": {
-      "solana": 1235,
-      "base": 155,
-      "bsc": 177
+      "solana": 2269,
+      "base": 251,
+      "bsc": 318
     },
     "chain_prefilter_pass": {
-      "bsc": 4,
-      "base": 5
+      "bsc": 5,
+      "base": 6
     }
   },
   "signal_panel": {
@@ -72,6 +72,22 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T08:50:31Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "coal",
+      "mint": "0x89b5491170f80ba121c2f00c963873b4e2e0919e",
+      "note": "score=59 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T08:49:01Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "摩羯座",
+      "mint": "0xfaa54d8cf73f089fff505180abcc1945eea28144",
+      "note": "score=59 | Owner can modify tax/blacklist"
+    },
     {
       "ts": "2026-12-19T08:48:02Z",
       "level": "INFO",
@@ -210,22 +226,6 @@
     },
     {
       "ts": "2026-12-19T08:40:54Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:40:39Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:40:24Z",
       "level": "ERROR",
       "action": "CYCLE_ERR",
       "symbol": "SYS",
