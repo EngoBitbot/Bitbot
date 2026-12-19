@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.2-2026-12-19-multichain",
   "strategy_updated_at": "2026-12-19T08:32:47Z",
-  "updated_at": "2026-12-19T10:27:24Z",
+  "updated_at": "2026-12-19T10:47:13Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 12.84,
+  "uptime_hours": 13.17,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,33 +18,33 @@
     "total_pnl_pct": -26.42
   },
   "stats": {
-    "cycles": 1149,
+    "cycles": 1164,
     "trade_count": 85,
     "open_count": 0,
     "closed_count": 85,
     "green_count": 21,
     "red_count": 64,
     "win_rate_pct": 24.7,
-    "coins_scanned": 63621,
-    "coins_signaled": 316,
-    "coins_rejected": 254,
+    "coins_scanned": 64728,
+    "coins_signaled": 321,
+    "coins_rejected": 259,
     "rejects_by_gate": {
       "gate1_authority": 4,
-      "gate2_sell_sim": 44,
+      "gate2_sell_sim": 46,
       "gate3_liquidity": 108,
-      "gate4_holders": 24,
+      "gate4_holders": 26,
       "gate5_creator": 9,
-      "gate6_chase_impact": 41,
+      "gate6_chase_impact": 42,
       "gate7_freshness": 24
     },
     "chain_scanned": {
-      "solana": 7300,
-      "base": 754,
-      "bsc": 1047
+      "solana": 8187,
+      "base": 842,
+      "bsc": 1179
     },
     "chain_prefilter_pass": {
-      "bsc": 13,
-      "base": 17
+      "bsc": 15,
+      "base": 19
     }
   },
   "signal_panel": {
@@ -72,6 +72,46 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T10:46:33Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "WHOSRIGHT",
+      "mint": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
+      "note": "score=71 | Chased +28.62% vs signal price (limit <=+8.0%)"
+    },
+    {
+      "ts": "2026-12-19T10:29:57Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "FINNBAGS",
+      "mint": "0xb8fb766896d12da1c9f6d66f8145874d15c07fa1",
+      "note": "score=78 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T10:29:12Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "One",
+      "mint": "0x6445a8b8ef2c0b6cb59761afbadca5e2dddc7777",
+      "note": "score=56 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-19T10:28:26Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "FINNBAGS",
+      "mint": "0x8d6cbd0214272929e7417c6f5db2c075dec87464",
+      "note": "score=68 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T10:27:40Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "One",
+      "mint": "0xe624f60b0cb5b9ced87b521796e73816f1457777",
+      "note": "score=60 | Total holders 0 below floor (50)"
+    },
     {
       "ts": "2026-12-19T10:27:07Z",
       "level": "EXIT",
@@ -191,46 +231,6 @@
       "symbol": "SPACESHEEP",
       "mint": "0x8b9217e733e371220a312581d2eadbc0633d7777",
       "note": "score=61 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T10:06:35Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "SANTAMUS",
-      "mint": "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
-      "note": "P-0084 STOP_LOSS (-17.7%) | exit=$12.41 | total PnL=$-2.67 (-17.7%)"
-    },
-    {
-      "ts": "2026-12-19T10:06:14Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "SPACESHEEP",
-      "mint": "0x1143b5f1519658091c77284bf22e32e2503d7777",
-      "note": "score=69 | Chase +14.92% outside -8.0..+8.0%"
-    },
-    {
-      "ts": "2026-12-19T10:06:13Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "善绵绵",
-      "mint": "0xebcdaf7d455dfb1b69ba0791154313d39dc782d4",
-      "note": "score=68 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T10:06:11Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "DARKELON",
-      "mint": "0x21d2cfd27096b183e2cfec037c17232294926db7",
-      "note": "score=67 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-19T10:06:09Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "SANTAMUS",
-      "mint": "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
-      "note": "P-0084 $15.00 @ $0.00036591 | score=67 | no_history_halved_50pct | top10=6.65%"
     }
   ],
   "entries": [
