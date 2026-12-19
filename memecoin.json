@@ -1,30 +1,30 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-19T00:45:41Z",
+  "updated_at": "2026-12-19T00:50:53Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 3.15,
+  "uptime_hours": 3.23,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 907.2044,
-    "open_value_usd": 61.2199,
-    "equity_usd": 968.4243,
-    "realized_pnl_usd": -27.7956,
-    "unrealized_pnl_usd": -3.7801,
-    "total_pnl_usd": -31.5757,
-    "total_pnl_pct": -3.16
+    "cash_usd": 901.9594,
+    "open_value_usd": 57.7617,
+    "equity_usd": 959.7211,
+    "realized_pnl_usd": -40.5406,
+    "unrealized_pnl_usd": 0.2617,
+    "total_pnl_usd": -40.2789,
+    "total_pnl_pct": -4.03
   },
   "stats": {
-    "cycles": 337,
-    "trade_count": 22,
+    "cycles": 347,
+    "trade_count": 25,
     "open_count": 3,
-    "closed_count": 19,
+    "closed_count": 22,
     "green_count": 7,
-    "red_count": 12,
-    "win_rate_pct": 36.8,
-    "coins_scanned": 17671,
-    "coins_signaled": 72,
+    "red_count": 15,
+    "win_rate_pct": 31.8,
+    "coins_scanned": 18231,
+    "coins_signaled": 75,
     "coins_rejected": 55,
     "rejects_by_gate": {
       "gate1_authority": 0,
@@ -37,16 +37,16 @@
     }
   },
   "signal_panel": {
-    "symbol": "TETSUO",
-    "score": 62,
+    "symbol": "CT",
+    "score": 73,
     "dev_wallet": {
       "meter_pct": 72,
       "flat": true,
       "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 95,
-      "label": "Top-10: 0.0% (<30%)"
+      "meter_pct": 59,
+      "label": "Top-10: 18.4% (<30%)"
     },
     "insiders": {
       "meter_pct": 90,
@@ -59,46 +59,24 @@
     }
   },
   "lead_position": {
-    "mint": "FoCY4bMHDdjyxDHyiU6XdybQ6Vyu9MxPVcTnCSmppump",
-    "symbol": "TETSUO",
-    "name": "Tetsuo Coin",
-    "pair_url": "https://dexscreener.com/solana/6qkl9fowrcnrpd7m7bnbbdthncudhjldaxhsyjp2yxqq",
-    "market_cap_usd": 3075.66,
-    "volume_h1_usd": 3995.11,
-    "liquidity_usd": 3630.57,
-    "holders": 15,
-    "entry_price_usd": 3.1359389873185856e-06,
-    "last_price_usd": 3.0416342774665842e-06,
-    "pnl_usd": -0.7518,
-    "pnl_pct": -3.01,
+    "mint": "BiU8Q1LfMhDC8iGqrsQZaKDoYkipYMgifKdTtFKppump",
+    "symbol": "CT",
+    "name": "Crypto Tiktok",
+    "pair_url": "https://dexscreener.com/solana/ajr7jwc9japxalbgphn8utg4benvzp1ccarhjhhuuogt",
+    "market_cap_usd": 5072.08,
+    "volume_h1_usd": 10252.31,
+    "liquidity_usd": 3029.9,
+    "holders": 102,
+    "entry_price_usd": 4.785470917945755e-06,
+    "last_price_usd": 4.6932261805314335e-06,
+    "pnl_usd": -0.4819,
+    "pnl_pct": -1.93,
     "dev_flat": true,
-    "signal_score": 62,
+    "signal_score": 73,
     "tp_stage": 0,
-    "stop_price_usd": 2.3519542404889393e-06
+    "stop_price_usd": 3.5891031884593165e-06
   },
   "open_positions": [
-    {
-      "trade_id": "P-0018",
-      "mint": "FoCY4bMHDdjyxDHyiU6XdybQ6Vyu9MxPVcTnCSmppump",
-      "symbol": "TETSUO",
-      "name": "Tetsuo Coin",
-      "pair_url": "https://dexscreener.com/solana/6qkl9fowrcnrpd7m7bnbbdthncudhjldaxhsyjp2yxqq",
-      "entry_usd": 25.0,
-      "current_value_usd": 24.2482,
-      "entry_price_usd": 3.1359389873185856e-06,
-      "last_price_usd": 3.0416342774665842e-06,
-      "stop_price_usd": 2.3519542404889393e-06,
-      "pnl_usd": -0.7518,
-      "pnl_pct": -3.01,
-      "tp_stage": 0,
-      "signal_score": 62,
-      "dev_flat": true,
-      "top10_pct": 0.0,
-      "market_cap_usd": 3075.66,
-      "volume_h1_usd": 3995.11,
-      "liquidity_usd": 3630.57,
-      "holders": 15
-    },
     {
       "trade_id": "P-0020",
       "mint": "B1KA7DYz38UF7W75Y5NHaS5bEqmD91JokyF9t9Wopump",
@@ -106,12 +84,12 @@
       "name": "Luzia",
       "pair_url": "https://dexscreener.com/solana/d8upcdzmewqzftvcbnyf4xazkugdwaf2pybupp24zmu8",
       "entry_usd": 25.0,
-      "current_value_usd": 23.3354,
+      "current_value_usd": 23.303,
       "entry_price_usd": 1.7909910415795318e-06,
-      "last_price_usd": 1.6717422014544585e-06,
+      "last_price_usd": 1.6694218651006295e-06,
       "stop_price_usd": 1.3432432811846488e-06,
-      "pnl_usd": -1.6646,
-      "pnl_pct": -6.66,
+      "pnl_usd": -1.697,
+      "pnl_pct": -6.79,
       "tp_stage": 0,
       "signal_score": 76,
       "dev_flat": true,
@@ -128,23 +106,101 @@
       "name": "Solana Angels",
       "pair_url": "https://dexscreener.com/solana/3um9stjgqghpq9rmxmytt2c4edthmsxnkped7yx6lcnj",
       "entry_usd": 25.0,
-      "current_value_usd": 13.6363,
+      "current_value_usd": 9.9406,
       "entry_price_usd": 0.00020693696657593402,
-      "last_price_usd": 0.00018812298875005575,
+      "last_price_usd": 0.0002742778424003526,
       "stop_price_usd": 0.00020693696657593402,
-      "pnl_usd": 0.2058,
-      "pnl_pct": -9.09,
-      "tp_stage": 1,
+      "pnl_usd": 6.462,
+      "pnl_pct": 32.54,
+      "tp_stage": 2,
       "signal_score": 71,
       "dev_flat": true,
       "top10_pct": 19.25,
-      "market_cap_usd": 210829.0,
-      "volume_h1_usd": 339821.86,
-      "liquidity_usd": 29409.56,
+      "market_cap_usd": 278578.0,
+      "volume_h1_usd": 393013.47,
+      "liquidity_usd": 34049.35,
       "holders": 2280
+    },
+    {
+      "trade_id": "P-0025",
+      "mint": "BiU8Q1LfMhDC8iGqrsQZaKDoYkipYMgifKdTtFKppump",
+      "symbol": "CT",
+      "name": "Crypto Tiktok",
+      "pair_url": "https://dexscreener.com/solana/ajr7jwc9japxalbgphn8utg4benvzp1ccarhjhhuuogt",
+      "entry_usd": 25.0,
+      "current_value_usd": 24.5181,
+      "entry_price_usd": 4.785470917945755e-06,
+      "last_price_usd": 4.6932261805314335e-06,
+      "stop_price_usd": 3.5891031884593165e-06,
+      "pnl_usd": -0.4819,
+      "pnl_pct": -1.93,
+      "tp_stage": 0,
+      "signal_score": 73,
+      "dev_flat": true,
+      "top10_pct": 18.41,
+      "market_cap_usd": 5072.08,
+      "volume_h1_usd": 10252.31,
+      "liquidity_usd": 3029.9,
+      "holders": 102
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T00:50:36Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "CT",
+      "mint": "BiU8Q1LfMhDC8iGqrsQZaKDoYkipYMgifKdTtFKppump",
+      "note": "P-0025 $25.00 @ $0.00000479 | score=73 | no_history_halved_50pct | top10=18.41%"
+    },
+    {
+      "ts": "2026-12-19T00:50:27Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "ORICA",
+      "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+      "note": "P-0024 STOP_LOSS (-29.0%) | exit=$17.75 | total PnL=$-7.25 (-29.0%)"
+    },
+    {
+      "ts": "2026-12-19T00:49:42Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "ORICA",
+      "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+      "note": "P-0024 $25.00 @ $0.00001897 | score=66 | no_history_halved_50pct | top10=19.5%"
+    },
+    {
+      "ts": "2026-12-19T00:49:36Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "ORICA",
+      "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+      "note": "P-0023 STOP_LOSS (-28.6%) | exit=$17.85 | total PnL=$-7.15 (-28.6%)"
+    },
+    {
+      "ts": "2026-12-19T00:48:51Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "ORICA",
+      "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+      "note": "P-0023 $25.00 @ $0.00002882 | score=84 | no_history_halved_50pct | top10=18.6%"
+    },
+    {
+      "ts": "2026-12-19T00:48:43Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "TETSUO",
+      "mint": "FoCY4bMHDdjyxDHyiU6XdybQ6Vyu9MxPVcTnCSmppump",
+      "note": "P-0018 TIME_EXIT (60m, -3.2%) | exit=$24.21 | total PnL=$-0.79 (-3.2%)"
+    },
+    {
+      "ts": "2026-12-19T00:46:31Z",
+      "level": "TP",
+      "action": "PARTIAL_TP2",
+      "symbol": "ANGELS",
+      "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+      "note": "sold 50% for $9.95 (PnL +$2.45, +28.9%)"
+    },
     {
       "ts": "2026-12-19T00:30:29Z",
       "level": "TP",
@@ -248,65 +304,55 @@
       "symbol": "SNEAKO",
       "mint": "8FygDWJgVgHrz3wdXtX1otGyvVYnvNHAie8w9xApump",
       "note": "score=81 | Chased +46.28% vs signal price (limit <=+15%)"
-    },
-    {
-      "ts": "2026-12-18T23:50:50Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "Conductors",
-      "mint": "GVkNBdnDu3FnmHi8YTzBEx8re5WifdyEjcTTc1o9VG3p",
-      "note": "score=79 | Jupiter buy sim failed: HTTP 400"
-    },
-    {
-      "ts": "2026-12-18T23:50:45Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "wApe",
-      "mint": "94iQGdH11PM7jvZ3jGaeReR63Tig2r1hvfFCt65Mpump",
-      "note": "score=52 | Jupiter 100% sell sim failed (possible honeypot): HTTP 400"
-    },
-    {
-      "ts": "2026-12-18T23:49:29Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "Chainrat",
-      "mint": "H8uATtW3btTTnMfK2haFA4khDr9M3Vukniq3mqV9pump",
-      "note": "score=84 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-18T23:49:23Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "REVIVAL",
-      "mint": "Bfz2D1PTyjX3JYvUWxfaXogwxCdoWENpB1Jr59vUpump",
-      "note": "P-0017 STOP_LOSS (-31.6%) | exit=$17.11 | total PnL=$-7.89 (-31.6%)"
-    },
-    {
-      "ts": "2026-12-18T23:48:42Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "TETSUO",
-      "mint": "FoCY4bMHDdjyxDHyiU6XdybQ6Vyu9MxPVcTnCSmppump",
-      "note": "P-0018 $25.00 @ $0.00000314 | score=62 | no_history_halved_50pct | top10=0.0%"
-    },
-    {
-      "ts": "2026-12-18T23:48:37Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "ESP",
-      "mint": "HVQeM1EvZsEMECWDAYDi8NQmiMxtBJvHyCF1nwXax1UM",
-      "note": "score=77 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-18T23:48:33Z",
-      "level": "INFO",
-      "action": "REJECT[gate7_freshness]",
-      "symbol": "Lingo",
-      "mint": "DBpBkHXTLj5bM3P6L6ubWG9ukjAwV1mVHnygeAgZpump",
-      "note": "score=0 | DexScreener refresh failed: None"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0025",
+      "ts": "2026-12-19T00:50:36Z",
+      "mint": "BiU8Q1LfMhDC8iGqrsQZaKDoYkipYMgifKdTtFKppump",
+      "symbol": "CT",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 4.785470917945755e-06,
+      "signal_score": 73,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
+    {
+      "trade_id": "P-0024",
+      "ts": "2026-12-19T00:49:42Z",
+      "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+      "symbol": "ORICA",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 1.897465147462418e-05,
+      "signal_score": 66,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "LOSS",
+      "pnl_usd": -7.2548,
+      "pnl_pct": -29.02,
+      "exit_reason": "STOP_LOSS (-29.0%)",
+      "closed_at": "2026-12-19T00:50:27Z"
+    },
+    {
+      "trade_id": "P-0023",
+      "ts": "2026-12-19T00:48:51Z",
+      "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+      "symbol": "ORICA",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 2.881608827493516e-05,
+      "signal_score": 84,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "LOSS",
+      "pnl_usd": -7.1471,
+      "pnl_pct": -28.59,
+      "exit_reason": "STOP_LOSS (-28.6%)",
+      "closed_at": "2026-12-19T00:49:36Z"
+    },
     {
       "trade_id": "P-0022",
       "ts": "2026-12-19T00:17:46Z",
@@ -377,9 +423,11 @@
       "price_usd": 3.1359389873185856e-06,
       "signal_score": 62,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0
+      "status": "LOSS",
+      "pnl_usd": -0.795,
+      "pnl_pct": -3.18,
+      "exit_reason": "TIME_EXIT (60m, -3.2%)",
+      "closed_at": "2026-12-19T00:48:43Z"
     },
     {
       "trade_id": "P-0017",
