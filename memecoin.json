@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.2-2026-12-19-multichain",
   "strategy_updated_at": "2026-12-19T08:32:47Z",
-  "updated_at": "2026-12-19T08:32:48Z",
+  "updated_at": "2026-12-19T08:37:52Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 10.93,
+  "uptime_hours": 11.02,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,23 +18,23 @@
     "total_pnl_pct": -25.69
   },
   "stats": {
-    "cycles": 974,
+    "cycles": 994,
     "trade_count": 83,
     "open_count": 0,
     "closed_count": 83,
     "green_count": 21,
     "red_count": 62,
     "win_rate_pct": 25.3,
-    "coins_scanned": 52406,
-    "coins_signaled": 283,
-    "coins_rejected": 223,
+    "coins_scanned": 53573,
+    "coins_signaled": 284,
+    "coins_rejected": 224,
     "rejects_by_gate": {
       "gate1_authority": 0,
       "gate2_sell_sim": 32,
       "gate3_liquidity": 107,
       "gate4_holders": 12,
       "gate5_creator": 9,
-      "gate6_chase_impact": 39,
+      "gate6_chase_impact": 40,
       "gate7_freshness": 24
     }
   },
@@ -64,7 +64,7 @@
   "open_positions": [],
   "recent_logs": [
     {
-      "ts": "2026-12-19T08:32:48Z",
+      "ts": "2026-12-19T08:37:52Z",
       "level": "ERROR",
       "action": "CYCLE_ERR",
       "symbol": "SYS",
@@ -72,156 +72,156 @@
       "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:32:47Z",
-      "level": "INFO",
-      "action": "BOT_START",
+      "ts": "2026-12-19T08:37:37Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
       "symbol": "SYS",
       "mint": "000000",
-      "note": "Paper memecoin bot started (PID 449359, strategy=v2.2-2026-12-19-multichain)"
+      "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:32:44Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
+      "ts": "2026-12-19T08:37:22Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
       "symbol": "SYS",
       "mint": "000000",
-      "note": "Bot stopped cleanly"
+      "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:29:24Z",
-      "level": "INFO",
-      "action": "BOT_START",
+      "ts": "2026-12-19T08:37:06Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
       "symbol": "SYS",
       "mint": "000000",
-      "note": "Paper memecoin bot started (PID 447148, strategy=v2.1-2026-12-19)"
+      "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:29:21Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
+      "ts": "2026-12-19T08:36:51Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
       "symbol": "SYS",
       "mint": "000000",
-      "note": "Bot stopped cleanly"
+      "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T08:26:36Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "WAVE",
-      "mint": "ogfEL2SVZJpsux98m17EVdEgzXLv8mhoDdHGB7cpump",
-      "note": "score=77 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T08:26:24Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "SCLAUDE",
-      "mint": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
-      "note": "score=65 | Jupiter 100% sell sim failed (possible honeypot): <urlopen error _ssl.c:1012: The handshake operation timed out>"
-    },
-    {
-      "ts": "2026-12-19T06:42:29Z",
-      "level": "INFO",
-      "action": "REJECT[gate5_creator]",
-      "symbol": "SCLAUDE",
-      "mint": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
-      "note": "score=85 | Creator rugged 2 of last 10 launches (limit <2)"
-    },
-    {
-      "ts": "2026-12-19T06:27:19Z",
-      "level": "INFO",
-      "action": "REJECT[gate5_creator]",
-      "symbol": "SCLAUDE",
-      "mint": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
-      "note": "score=85 | Creator rugged 2 of last 10 launches (limit <2)"
-    },
-    {
-      "ts": "2026-12-19T05:44:26Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "Demy",
-      "mint": "2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump",
-      "note": "P-0082 TP3 (+41.6%) | exit=$10.62 | total PnL=$+6.48 (+25.9%)"
-    },
-    {
-      "ts": "2026-12-19T05:36:36Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "Tree",
-      "mint": "12EzxBJe7N7dZ3uK5EGQdP72udS7PNJQoA5LDJpxpump",
-      "note": "P-0076 STOP_LOSS (-23.6%) | exit=$19.09 | total PnL=$-5.91 (-23.6%)"
-    },
-    {
-      "ts": "2026-12-19T05:36:34Z",
-      "level": "INFO",
-      "action": "BOT_START",
+      "ts": "2026-12-19T08:36:36Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
       "symbol": "SYS",
       "mint": "000000",
-      "note": "Paper memecoin bot started (PID 420766, strategy=v2-2026-12-19)"
+      "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T05:36:32Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
+      "ts": "2026-12-19T08:36:21Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
       "symbol": "SYS",
       "mint": "000000",
-      "note": "Bot stopped cleanly"
+      "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T05:36:20Z",
-      "level": "TP",
-      "action": "PARTIAL_TP2",
-      "symbol": "Demy",
-      "mint": "2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump",
-      "note": "sold 50% for $9.47 (PnL +$1.97, +26.0%)"
+      "ts": "2026-12-19T08:36:12Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T05:35:58Z",
+      "ts": "2026-12-19T08:36:11Z",
       "level": "INFO",
       "action": "REJECT[gate6_chase_impact]",
-      "symbol": "www",
-      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "note": "score=58 | Chased +22.76% vs signal price (limit <=+15%)"
+      "symbol": "coal",
+      "mint": "CRfusAGWhYPRExJNoKMJW2abCGPFZ2kYLU9AqGYXpump",
+      "note": "score=76 | Falling knife -13.38% vs signal price (limit >=-8.0%)"
     },
     {
-      "ts": "2026-12-19T05:35:46Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "MIMI",
-      "mint": "DDHteHBzUsewnA1Q6buY33Q7kjvLZ4rTrA74Tpx6KNhY",
-      "note": "score=77 | No verified burned/locked (>=30d) LP found"
+      "ts": "2026-12-19T08:35:51Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T05:35:42Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "HELPFUL",
-      "mint": "2yjrAC2FQcCV5rvuh7esV2yRrP3vqU8yBfN8nv5qpump",
-      "note": "score=53 | Real top-10 holders = 30.36% (limit <30%)"
+      "ts": "2026-12-19T08:35:35Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T05:35:37Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "SKYNET",
-      "mint": "9pmawARZnymdyJpDSb1wk5Hr3gsnPiSqwnhbCJrA1qYh",
-      "note": "score=72 | No verified burned/locked (>=30d) LP found"
+      "ts": "2026-12-19T08:35:20Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T05:35:33Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "ABCDEFGHIJ",
-      "mint": "98VQ6RRJpqBQkeq7hap5W51HKXNQFLT7WoqUbJMSpump",
-      "note": "score=68 | Chased +82.22% vs signal price (limit <=+15%)"
+      "ts": "2026-12-19T08:35:04Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
     },
     {
-      "ts": "2026-12-19T05:35:27Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "www",
-      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "note": "P-0083 TP3 (+57.2%) | exit=$11.79 | total PnL=$+7.82 (+31.3%)"
+      "ts": "2026-12-19T08:34:49Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
+    },
+    {
+      "ts": "2026-12-19T08:34:34Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
+    },
+    {
+      "ts": "2026-12-19T08:34:19Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
+    },
+    {
+      "ts": "2026-12-19T08:34:04Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
+    },
+    {
+      "ts": "2026-12-19T08:33:49Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
+    },
+    {
+      "ts": "2026-12-19T08:33:33Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
+    },
+    {
+      "ts": "2026-12-19T08:33:18Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
     }
   ],
   "entries": [
