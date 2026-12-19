@@ -1,52 +1,52 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-19T05:12:36Z",
+  "updated_at": "2026-12-19T05:17:46Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 7.59,
+  "uptime_hours": 7.68,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 661.0132,
-    "open_value_usd": 67.1091,
-    "equity_usd": 728.1223,
-    "realized_pnl_usd": -263.9868,
-    "unrealized_pnl_usd": -7.8909,
-    "total_pnl_usd": -271.8777,
-    "total_pnl_pct": -27.19
+    "cash_usd": 694.622,
+    "open_value_usd": 33.1417,
+    "equity_usd": 727.7637,
+    "realized_pnl_usd": -265.378,
+    "unrealized_pnl_usd": -6.8583,
+    "total_pnl_usd": -272.2363,
+    "total_pnl_pct": -27.22
   },
   "stats": {
-    "cycles": 763,
+    "cycles": 775,
     "trade_count": 79,
-    "open_count": 3,
-    "closed_count": 76,
+    "open_count": 2,
+    "closed_count": 77,
     "green_count": 18,
-    "red_count": 58,
-    "win_rate_pct": 23.7,
-    "coins_scanned": 41089,
-    "coins_signaled": 252,
-    "coins_rejected": 196,
+    "red_count": 59,
+    "win_rate_pct": 23.4,
+    "coins_scanned": 41774,
+    "coins_signaled": 253,
+    "coins_rejected": 197,
     "rejects_by_gate": {
       "gate1_authority": 0,
       "gate2_sell_sim": 29,
       "gate3_liquidity": 90,
-      "gate4_holders": 10,
+      "gate4_holders": 11,
       "gate5_creator": 7,
       "gate6_chase_impact": 36,
       "gate7_freshness": 24
     }
   },
   "signal_panel": {
-    "symbol": "GRINCH",
-    "score": 63,
+    "symbol": "Tree",
+    "score": 68,
     "dev_wallet": {
       "meter_pct": 72,
       "flat": true,
       "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 46,
-      "label": "Top-10: 24.6% (<30%)"
+      "meter_pct": 61,
+      "label": "Top-10: 17.8% (<30%)"
     },
     "insiders": {
       "meter_pct": 90,
@@ -59,46 +59,24 @@
     }
   },
   "lead_position": {
-    "mint": "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
-    "symbol": "GRINCH",
-    "name": "The Grinch",
-    "pair_url": "https://dexscreener.com/solana/95s5kvt32f9j3cu8czdtwtcvqnjvoke4hirutybkzxth",
-    "market_cap_usd": 9624.0,
-    "volume_h1_usd": 64745.97,
-    "liquidity_usd": 5340.55,
-    "holders": 1042,
-    "entry_price_usd": 1.0518863383173071e-05,
-    "last_price_usd": 1.0866518550059506e-05,
-    "pnl_usd": 0.8263,
-    "pnl_pct": 3.31,
+    "mint": "12EzxBJe7N7dZ3uK5EGQdP72udS7PNJQoA5LDJpxpump",
+    "symbol": "Tree",
+    "name": "The Pink Tree",
+    "pair_url": "https://dexscreener.com/solana/72so9qxjb7ppuwbyxuvjbaa7nknxzrmx8agntafnaba9",
+    "market_cap_usd": 1716.41,
+    "volume_h1_usd": 15568.03,
+    "liquidity_usd": 2740.77,
+    "holders": 186,
+    "entry_price_usd": 2.190584682031221e-06,
+    "last_price_usd": 1.6803011238601403e-06,
+    "pnl_usd": -5.8236,
+    "pnl_pct": -23.29,
     "dev_flat": true,
-    "signal_score": 63,
+    "signal_score": 68,
     "tp_stage": 0,
-    "stop_price_usd": 7.889147537379803e-06
+    "stop_price_usd": 1.642938511523416e-06
   },
   "open_positions": [
-    {
-      "trade_id": "P-0069",
-      "mint": "38AvxLhUgCiWjtLkt5yoXuJiFwq8p5gXtadeaejwpump",
-      "symbol": "asta",
-      "name": "asta",
-      "pair_url": "https://dexscreener.com/solana/2cr3yzz6ryblyqp24zwrsxrnugtwvyp5fgkrdp6l1bxo",
-      "entry_usd": 25.0,
-      "current_value_usd": 22.1862,
-      "entry_price_usd": 1.870711124719065e-06,
-      "last_price_usd": 1.6601560027287751e-06,
-      "stop_price_usd": 1.4030333435392988e-06,
-      "pnl_usd": -2.8138,
-      "pnl_pct": -11.26,
-      "tp_stage": 0,
-      "signal_score": 56,
-      "dev_flat": true,
-      "top10_pct": 26.05,
-      "market_cap_usd": 1704.76,
-      "volume_h1_usd": 13035.42,
-      "liquidity_usd": 3456.64,
-      "holders": 70
-    },
     {
       "trade_id": "P-0076",
       "mint": "12EzxBJe7N7dZ3uK5EGQdP72udS7PNJQoA5LDJpxpump",
@@ -106,12 +84,12 @@
       "name": "The Pink Tree",
       "pair_url": "https://dexscreener.com/solana/72so9qxjb7ppuwbyxuvjbaa7nknxzrmx8agntafnaba9",
       "entry_usd": 25.0,
-      "current_value_usd": 19.0966,
+      "current_value_usd": 19.1764,
       "entry_price_usd": 2.190584682031221e-06,
-      "last_price_usd": 1.6733048345026688e-06,
+      "last_price_usd": 1.6803011238601403e-06,
       "stop_price_usd": 1.642938511523416e-06,
-      "pnl_usd": -5.9034,
-      "pnl_pct": -23.61,
+      "pnl_usd": -5.8236,
+      "pnl_pct": -23.29,
       "tp_stage": 0,
       "signal_score": 68,
       "dev_flat": true,
@@ -128,23 +106,47 @@
       "name": "The Grinch",
       "pair_url": "https://dexscreener.com/solana/95s5kvt32f9j3cu8czdtwtcvqnjvoke4hirutybkzxth",
       "entry_usd": 25.0,
-      "current_value_usd": 25.8263,
+      "current_value_usd": 13.9653,
       "entry_price_usd": 1.0518863383173071e-05,
-      "last_price_usd": 1.0866518550059506e-05,
-      "stop_price_usd": 7.889147537379803e-06,
-      "pnl_usd": 0.8263,
-      "pnl_pct": 3.31,
-      "tp_stage": 0,
+      "last_price_usd": 9.793296731016353e-06,
+      "stop_price_usd": 1.0518863383173071e-05,
+      "pnl_usd": 0.296,
+      "pnl_pct": -6.9,
+      "tp_stage": 1,
       "signal_score": 63,
       "dev_flat": true,
       "top10_pct": 24.64,
-      "market_cap_usd": 9624.0,
-      "volume_h1_usd": 64745.97,
-      "liquidity_usd": 5340.55,
+      "market_cap_usd": 9903.0,
+      "volume_h1_usd": 66412.42,
+      "liquidity_usd": 5441.75,
       "holders": 1042
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T05:17:45Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "TikTok US",
+      "mint": "6R7Gniyx8hu3YVKaX3ufTNGseYJo6Y1imkNYy4eTLPk3",
+      "note": "score=85 | Real top-10 holders = 78.15% (limit <30%)"
+    },
+    {
+      "ts": "2026-12-19T05:17:36Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "asta",
+      "mint": "38AvxLhUgCiWjtLkt5yoXuJiFwq8p5gXtadeaejwpump",
+      "note": "P-0069 TIME_EXIT (60m, -10.9%) | exit=$22.28 | total PnL=$-2.72 (-10.9%)"
+    },
+    {
+      "ts": "2026-12-19T05:13:02Z",
+      "level": "TP",
+      "action": "PARTIAL_TP1",
+      "symbol": "GRINCH",
+      "mint": "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
+      "note": "sold 40% for $11.33 (PnL +$1.33, +12.7%)"
+    },
     {
       "ts": "2026-12-19T05:10:17Z",
       "level": "BUY",
@@ -280,30 +282,6 @@
       "symbol": "Santa",
       "mint": "FDETdnyGgKpVgsSh6U6LRJZSXxJn8NYJKbX1b1Faq9rw",
       "note": "score=72 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T04:50:29Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "Jesus",
-      "mint": "DrN6s5cMNTQ8SQXUUWJFc8DZxuG3QD7AeXcPYZPQpump",
-      "note": "score=58 | Chased +85.88% vs signal price (limit <=+15%)"
-    },
-    {
-      "ts": "2026-12-19T04:43:20Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "Santa",
-      "mint": "5yLiPBK2s18MTFhshtRzpqfbDe1ho5aVCKGgmjux9Mxh",
-      "note": "score=77 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T04:43:16Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "Santa",
-      "mint": "Fm2dTB6tNrXNhLzpAWiXbKEnGbFd8FhtuzxX6jgszYYj",
-      "note": "score=75 | No verified burned/locked (>=30d) LP found"
     }
   ],
   "entries": [
@@ -473,9 +451,11 @@
       "price_usd": 1.870711124719065e-06,
       "signal_score": 56,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0
+      "status": "LOSS",
+      "pnl_usd": -2.7219,
+      "pnl_pct": -10.89,
+      "exit_reason": "TIME_EXIT (60m, -10.9%)",
+      "closed_at": "2026-12-19T05:17:36Z"
     },
     {
       "trade_id": "P-0068",
