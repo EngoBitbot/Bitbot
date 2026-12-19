@@ -1,55 +1,57 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-19T05:31:41Z",
+  "strategy_version": "v2-2026-12-19",
+  "strategy_updated_at": "2026-12-19T05:36:34Z",
+  "updated_at": "2026-12-19T05:36:52Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 7.91,
+  "uptime_hours": 8.0,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 709.7274,
-    "open_value_usd": 19.2372,
-    "equity_usd": 728.9646,
-    "realized_pnl_usd": -265.2726,
-    "unrealized_pnl_usd": -5.7628,
-    "total_pnl_usd": -271.0354,
-    "total_pnl_pct": -27.1
+    "cash_usd": 732.4938,
+    "open_value_usd": 9.1565,
+    "equity_usd": 741.6503,
+    "realized_pnl_usd": -260.0062,
+    "unrealized_pnl_usd": 1.6565,
+    "total_pnl_usd": -258.3497,
+    "total_pnl_pct": -25.83
   },
   "stats": {
-    "cycles": 796,
-    "trade_count": 81,
+    "cycles": 809,
+    "trade_count": 83,
     "open_count": 1,
-    "closed_count": 80,
-    "green_count": 19,
-    "red_count": 61,
-    "win_rate_pct": 23.8,
-    "coins_scanned": 42967,
-    "coins_signaled": 268,
-    "coins_rejected": 210,
+    "closed_count": 82,
+    "green_count": 20,
+    "red_count": 62,
+    "win_rate_pct": 24.4,
+    "coins_scanned": 43617,
+    "coins_signaled": 279,
+    "coins_rejected": 219,
     "rejects_by_gate": {
       "gate1_authority": 0,
-      "gate2_sell_sim": 30,
-      "gate3_liquidity": 101,
-      "gate4_holders": 11,
+      "gate2_sell_sim": 31,
+      "gate3_liquidity": 106,
+      "gate4_holders": 12,
       "gate5_creator": 7,
-      "gate6_chase_impact": 37,
+      "gate6_chase_impact": 39,
       "gate7_freshness": 24
     }
   },
   "signal_panel": {
-    "symbol": "Tree",
-    "score": 68,
+    "symbol": "Demy",
+    "score": 73,
     "dev_wallet": {
       "meter_pct": 72,
       "flat": true,
       "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 61,
-      "label": "Top-10: 17.8% (<30%)"
+      "meter_pct": 45,
+      "label": "Top-10: 25.2% (<22%)"
     },
     "insiders": {
-      "meter_pct": 90,
+      "meter_pct": 65,
       "label": "Kein Cluster erkannt"
     },
     "kols": {
@@ -59,48 +61,200 @@
     }
   },
   "lead_position": {
-    "mint": "12EzxBJe7N7dZ3uK5EGQdP72udS7PNJQoA5LDJpxpump",
-    "symbol": "Tree",
-    "name": "The Pink Tree",
-    "pair_url": "https://dexscreener.com/solana/72so9qxjb7ppuwbyxuvjbaa7nknxzrmx8agntafnaba9",
-    "market_cap_usd": 1716.41,
-    "volume_h1_usd": 15568.03,
-    "liquidity_usd": 2740.77,
-    "holders": 186,
-    "entry_price_usd": 2.190584682031221e-06,
-    "last_price_usd": 1.6856284505600655e-06,
-    "pnl_usd": -5.7628,
-    "pnl_pct": -23.05,
+    "mint": "2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump",
+    "symbol": "Demy",
+    "name": "Demy",
+    "pair_url": "https://dexscreener.com/solana/av7nfmrznmcpp5khmh586ppfchxdrwcdqttbexvrhgay",
+    "market_cap_usd": 16148.78,
+    "volume_h1_usd": 32979.67,
+    "liquidity_usd": 4831.42,
+    "holders": 288,
+    "entry_price_usd": 1.6695538567674532e-05,
+    "last_price_usd": 2.0382916718325062e-05,
+    "pnl_usd": 5.0128,
+    "pnl_pct": 22.09,
     "dev_flat": true,
-    "signal_score": 68,
-    "tp_stage": 0,
-    "stop_price_usd": 1.642938511523416e-06
+    "signal_score": 73,
+    "tp_stage": 2,
+    "stop_price_usd": 1.6695538567674532e-05
   },
   "open_positions": [
     {
-      "trade_id": "P-0076",
-      "mint": "12EzxBJe7N7dZ3uK5EGQdP72udS7PNJQoA5LDJpxpump",
-      "symbol": "Tree",
-      "name": "The Pink Tree",
-      "pair_url": "https://dexscreener.com/solana/72so9qxjb7ppuwbyxuvjbaa7nknxzrmx8agntafnaba9",
+      "trade_id": "P-0082",
+      "mint": "2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump",
+      "symbol": "Demy",
+      "name": "Demy",
+      "pair_url": "https://dexscreener.com/solana/av7nfmrznmcpp5khmh586ppfchxdrwcdqttbexvrhgay",
       "entry_usd": 25.0,
-      "current_value_usd": 19.2372,
-      "entry_price_usd": 2.190584682031221e-06,
-      "last_price_usd": 1.6856284505600655e-06,
-      "stop_price_usd": 1.642938511523416e-06,
-      "pnl_usd": -5.7628,
-      "pnl_pct": -23.05,
-      "tp_stage": 0,
-      "signal_score": 68,
+      "current_value_usd": 9.1565,
+      "entry_price_usd": 1.6695538567674532e-05,
+      "last_price_usd": 2.0382916718325062e-05,
+      "stop_price_usd": 1.6695538567674532e-05,
+      "pnl_usd": 5.0128,
+      "pnl_pct": 22.09,
+      "tp_stage": 2,
+      "signal_score": 73,
       "dev_flat": true,
-      "top10_pct": 17.83,
-      "market_cap_usd": 1716.41,
-      "volume_h1_usd": 15568.03,
-      "liquidity_usd": 2740.77,
-      "holders": 186
+      "top10_pct": 25.21,
+      "market_cap_usd": 16148.78,
+      "volume_h1_usd": 32979.67,
+      "liquidity_usd": 4831.42,
+      "holders": 288
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T05:36:36Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "Tree",
+      "mint": "12EzxBJe7N7dZ3uK5EGQdP72udS7PNJQoA5LDJpxpump",
+      "note": "P-0076 STOP_LOSS (-23.6%) | exit=$19.09 | total PnL=$-5.91 (-23.6%)"
+    },
+    {
+      "ts": "2026-12-19T05:36:34Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 420766, strategy=v2-2026-12-19)"
+    },
+    {
+      "ts": "2026-12-19T05:36:32Z",
+      "level": "INFO",
+      "action": "BOT_STOP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Bot stopped cleanly"
+    },
+    {
+      "ts": "2026-12-19T05:36:20Z",
+      "level": "TP",
+      "action": "PARTIAL_TP2",
+      "symbol": "Demy",
+      "mint": "2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump",
+      "note": "sold 50% for $9.47 (PnL +$1.97, +26.0%)"
+    },
+    {
+      "ts": "2026-12-19T05:35:58Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "www",
+      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
+      "note": "score=58 | Chased +22.76% vs signal price (limit <=+15%)"
+    },
+    {
+      "ts": "2026-12-19T05:35:46Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "MIMI",
+      "mint": "DDHteHBzUsewnA1Q6buY33Q7kjvLZ4rTrA74Tpx6KNhY",
+      "note": "score=77 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-19T05:35:42Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "HELPFUL",
+      "mint": "2yjrAC2FQcCV5rvuh7esV2yRrP3vqU8yBfN8nv5qpump",
+      "note": "score=53 | Real top-10 holders = 30.36% (limit <30%)"
+    },
+    {
+      "ts": "2026-12-19T05:35:37Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "SKYNET",
+      "mint": "9pmawARZnymdyJpDSb1wk5Hr3gsnPiSqwnhbCJrA1qYh",
+      "note": "score=72 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-19T05:35:33Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "ABCDEFGHIJ",
+      "mint": "98VQ6RRJpqBQkeq7hap5W51HKXNQFLT7WoqUbJMSpump",
+      "note": "score=68 | Chased +82.22% vs signal price (limit <=+15%)"
+    },
+    {
+      "ts": "2026-12-19T05:35:27Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "www",
+      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
+      "note": "P-0083 TP3 (+57.2%) | exit=$11.79 | total PnL=$+7.82 (+31.3%)"
+    },
+    {
+      "ts": "2026-12-19T05:35:03Z",
+      "level": "TP",
+      "action": "PARTIAL_TP2",
+      "symbol": "www",
+      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
+      "note": "sold 50% for $9.96 (PnL +$2.46, +32.5%)"
+    },
+    {
+      "ts": "2026-12-19T05:34:13Z",
+      "level": "TP",
+      "action": "PARTIAL_TP1",
+      "symbol": "www",
+      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
+      "note": "sold 40% for $11.07 (PnL +$1.07, +10.2%)"
+    },
+    {
+      "ts": "2026-12-19T05:33:56Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "www",
+      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
+      "note": "P-0083 $25.00 @ $0.00000644 | score=63 | no_history_halved_50pct | top10=22.75%"
+    },
+    {
+      "ts": "2026-12-19T05:33:51Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "HASH",
+      "mint": "573soy3487yu3y4Pdgv2Ke9VDBNs1TCbGPzJJ6LZk4ae",
+      "note": "score=55 | Round-trip loss 100.00% / excess tax 0.00% (limit <10% tax, <15% total)"
+    },
+    {
+      "ts": "2026-12-19T05:33:21Z",
+      "level": "TP",
+      "action": "PARTIAL_TP1",
+      "symbol": "Demy",
+      "mint": "2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump",
+      "note": "sold 40% for $11.38 (PnL +$1.38, +13.5%)"
+    },
+    {
+      "ts": "2026-12-19T05:33:05Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "Demy",
+      "mint": "2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump",
+      "note": "P-0082 $25.00 @ $0.00001670 | score=73 | no_history_halved_50pct | top10=25.21%"
+    },
+    {
+      "ts": "2026-12-19T05:32:59Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "rstiltskin",
+      "mint": "Gkeq32XxBon8YQ9RQ5nafUfTLxmu3yr7u6xhfm7Wpump",
+      "note": "score=56 | Order $50 is 2.28% of pool ($2192, max 2.0%)"
+    },
+    {
+      "ts": "2026-12-19T05:32:12Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "Blanda",
+      "mint": "Du1mo6o1J9JzAZSP8xfxyhJ9ZTW9ynRLp6dSVxQF1PTZ",
+      "note": "score=87 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-19T05:32:07Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "EYEKLO",
+      "mint": "BU6BZwCUVPk1FFETTrMBtDRt17cskRqexh94ywvD2D3o",
+      "note": "score=72 | No verified burned/locked (>=30d) LP found"
+    },
     {
       "ts": "2026-12-19T05:31:17Z",
       "level": "INFO",
@@ -108,161 +262,39 @@
       "symbol": "Hex",
       "mint": "CKJ4EDZcrxUrBXFGnmeF5dZkMEFFzvfQMbiQmkBgpjdD",
       "note": "score=72 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T05:30:52Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "WAJ",
-      "mint": "EAAnuHrW1vACGGNngJu5QcWSkaJRkR89NYSgsTyLysES",
-      "note": "score=72 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T05:30:02Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "XMAS",
-      "mint": "E3NDkERdSp8gNESZPHD9fqnHuCeLRXjCtS9DgRD5pump",
-      "note": "score=66 | Order $50 is 3.30% of pool ($1516, max 2.0%)"
-    },
-    {
-      "ts": "2026-12-19T05:29:08Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "www",
-      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "note": "P-0081 TP3 (+62.1%) | exit=$12.15 | total PnL=$+12.41 (+49.6%)"
-    },
-    {
-      "ts": "2026-12-19T05:28:48Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": ":]",
-      "mint": "DsZEPhoW3oCwYZMG73SgfbezN2QFFq6t1i4cfQsFpump",
-      "note": "score=67 | Order $50 is 2.67% of pool ($1870, max 2.0%)"
-    },
-    {
-      "ts": "2026-12-19T05:28:43Z",
-      "level": "TP",
-      "action": "PARTIAL_TP2",
-      "symbol": "www",
-      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "note": "sold 50% for $11.11 (PnL +$3.61, +48.1%)"
-    },
-    {
-      "ts": "2026-12-19T05:28:18Z",
-      "level": "TP",
-      "action": "PARTIAL_TP1",
-      "symbol": "www",
-      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "note": "sold 40% for $14.14 (PnL +$4.14, +43.3%)"
-    },
-    {
-      "ts": "2026-12-19T05:28:07Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "www",
-      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "note": "P-0081 $25.00 @ $0.00000456 | score=53 | no_history_halved_50pct | top10=21.13%"
-    },
-    {
-      "ts": "2026-12-19T05:28:01Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "Blanda",
-      "mint": "9pR6C97L9qdkbia58ifMVAUGNq6x2AXdHRmZdCxXUjEE",
-      "note": "score=87 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T05:27:57Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "GIFT",
-      "mint": "381Wb6FvEf31aH2VLFZ2AFAZNt4rjzBC8YYvoxyEpump",
-      "note": "score=61 | Order $50 is 2.64% of pool ($1897, max 2.0%)"
-    },
-    {
-      "ts": "2026-12-19T05:27:52Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "www",
-      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "note": "P-0080 STOP_LOSS (-61.7%) | exit=$5.74 | total PnL=$-7.37 (-29.5%)"
-    },
-    {
-      "ts": "2026-12-19T05:27:31Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "MIMI",
-      "mint": "3rbLg2BhNGq3FUtQj68JkjECTbqvG4qqtYbW7hhUtPA8",
-      "note": "score=77 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T05:27:06Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "JESUS",
-      "mint": "BQWbv1BezsxT8LsPMZtmiR3e391qXYL9DW4UZboapump",
-      "note": "score=54 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T05:26:12Z",
-      "level": "TP",
-      "action": "PARTIAL_TP1",
-      "symbol": "www",
-      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "note": "sold 40% for $11.89 (PnL +$1.89, +16.5%)"
-    },
-    {
-      "ts": "2026-12-19T05:25:31Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "www",
-      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "note": "P-0080 $25.00 @ $0.00000885 | score=63 | no_history_halved_50pct | top10=21.51%"
-    },
-    {
-      "ts": "2026-12-19T05:25:24Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "SOURCE",
-      "mint": "3ephh9rXwhdJnb4vVV2yFd548kEmqRQrvXaU6u3Cpump",
-      "note": "score=52 | Order $50 is 3.19% of pool ($1567, max 2.0%)"
-    },
-    {
-      "ts": "2026-12-19T05:25:08Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "Santa",
-      "mint": "DwHaPT36n7vqf5jGiXL5khPraDx9GLnzSKTJrbC1u71V",
-      "note": "score=77 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T05:25:04Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "A5",
-      "mint": "835ZAwd7vZsaAXLsygiSeNUHfgsNhXMb4EifDazN2ZFb",
-      "note": "score=72 | Jupiter buy sim failed: <urlopen error _ssl.c:1012: The handshake operation timed out>"
-    },
-    {
-      "ts": "2026-12-19T05:21:15Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "GRINCH",
-      "mint": "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
-      "note": "P-0079 STOP_LOSS (-32.9%) | exit=$10.07 | total PnL=$-3.60 (-14.4%)"
-    },
-    {
-      "ts": "2026-12-19T05:18:57Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "ECCHI",
-      "mint": "8KHKX43gy43P3KwJu1oRsqpoWrCKwPgod3LGHYx7CQTb",
-      "note": "score=69 | No verified burned/locked (>=30d) LP found"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0083",
+      "ts": "2026-12-19T05:33:56Z",
+      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
+      "symbol": "www",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 6.437375728397427e-06,
+      "signal_score": 63,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "WIN",
+      "pnl_usd": 7.8188,
+      "pnl_pct": 31.28,
+      "exit_reason": "TP3 (+57.2%)",
+      "closed_at": "2026-12-19T05:35:27Z"
+    },
+    {
+      "trade_id": "P-0082",
+      "ts": "2026-12-19T05:33:05Z",
+      "mint": "2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump",
+      "symbol": "Demy",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 1.6695538567674532e-05,
+      "signal_score": 73,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
     {
       "trade_id": "P-0081",
       "ts": "2026-12-19T05:28:07Z",
@@ -353,9 +385,11 @@
       "price_usd": 2.190584682031221e-06,
       "signal_score": 68,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0
+      "status": "LOSS",
+      "pnl_usd": -5.9087,
+      "pnl_pct": -23.63,
+      "exit_reason": "STOP_LOSS (-23.6%)",
+      "closed_at": "2026-12-19T05:36:36Z"
     },
     {
       "trade_id": "P-0075",
@@ -708,38 +742,6 @@
       "pnl_pct": -27.81,
       "exit_reason": "STOP_LOSS (-27.8%)",
       "closed_at": "2026-12-19T02:49:08Z"
-    },
-    {
-      "trade_id": "P-0053",
-      "ts": "2026-12-19T02:24:25Z",
-      "mint": "D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump",
-      "symbol": "ANIME",
-      "action": "BUY",
-      "usd": 25.0,
-      "price_usd": 5.615078173572856e-06,
-      "signal_score": 71,
-      "gate5_note": "no_history_halved_50pct",
-      "status": "LOSS",
-      "pnl_usd": -7.0022,
-      "pnl_pct": -28.01,
-      "exit_reason": "STOP_LOSS (-28.0%)",
-      "closed_at": "2026-12-19T02:32:43Z"
-    },
-    {
-      "trade_id": "P-0052",
-      "ts": "2026-12-19T02:11:23Z",
-      "mint": "GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump",
-      "symbol": "SHAO",
-      "action": "BUY",
-      "usd": 25.0,
-      "price_usd": 1.859060842780022e-05,
-      "signal_score": 58,
-      "gate5_note": "no_history_halved_50pct",
-      "status": "LOSS",
-      "pnl_usd": -6.507,
-      "pnl_pct": -26.03,
-      "exit_reason": "STOP_LOSS (-48.8%)",
-      "closed_at": "2026-12-19T02:23:52Z"
     }
   ],
   "audit": {
