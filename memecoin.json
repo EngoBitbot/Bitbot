@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.2-2026-12-19-multichain",
   "strategy_updated_at": "2026-12-19T08:32:47Z",
-  "updated_at": "2026-12-19T10:12:10Z",
+  "updated_at": "2026-12-19T10:17:16Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 12.59,
+  "uptime_hours": 12.67,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,33 +18,33 @@
     "total_pnl_pct": -25.96
   },
   "stats": {
-    "cycles": 1089,
+    "cycles": 1109,
     "trade_count": 84,
     "open_count": 0,
     "closed_count": 84,
     "green_count": 21,
     "red_count": 63,
     "win_rate_pct": 25.0,
-    "coins_scanned": 59569,
-    "coins_signaled": 303,
-    "coins_rejected": 242,
+    "coins_scanned": 60934,
+    "coins_signaled": 309,
+    "coins_rejected": 248,
     "rejects_by_gate": {
       "gate1_authority": 4,
-      "gate2_sell_sim": 38,
-      "gate3_liquidity": 107,
-      "gate4_holders": 19,
+      "gate2_sell_sim": 40,
+      "gate3_liquidity": 108,
+      "gate4_holders": 22,
       "gate5_creator": 9,
       "gate6_chase_impact": 41,
       "gate7_freshness": 24
     },
     "chain_scanned": {
-      "solana": 3996,
-      "base": 451,
-      "bsc": 602
+      "solana": 5082,
+      "base": 562,
+      "bsc": 770
     },
     "chain_prefilter_pass": {
-      "bsc": 8,
-      "base": 10
+      "bsc": 9,
+      "base": 13
     }
   },
   "signal_panel": {
@@ -72,6 +72,54 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T10:16:52Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "FINNBAGS",
+      "mint": "4P9gGvK8YvvDwAvGynkUfXv748iuPdA99i3aHZ4pBAGS",
+      "note": "score=76 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-19T10:16:48Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "SANTARALLY",
+      "mint": "8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump",
+      "note": "score=85 | Real top-10 holders = 83.39% (limit <28%)"
+    },
+    {
+      "ts": "2026-12-19T10:16:15Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "树懒",
+      "mint": "0xa9960f34e38d9e4ab7470be120baa78a23e57777",
+      "note": "score=61 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-19T10:15:29Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "FINNBAGS",
+      "mint": "0x132e4945cb84254ffbcacdfe8e96006e8dbf38d3",
+      "note": "score=82 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T10:14:45Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "ANTS",
+      "mint": "0x6a42739411c753f3b75ccdec5485854ece3e6b02",
+      "note": "score=67 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-19T10:14:44Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "FINNBAGS",
+      "mint": "0xaaca78bf1afc1794c77acbae67fd1142edc0a575",
+      "note": "score=59 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
     {
       "ts": "2026-12-19T10:11:41Z",
       "level": "INFO",
@@ -183,54 +231,6 @@
       "symbol": "Bridge",
       "mint": "0xadc782795af4fbd22c99ffe3cfa1ecd7d2407777",
       "note": "score=68 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T08:45:30Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "CLAV",
-      "mint": "g89ibGpVUshzePfrq57QY8YMUF2Tfr9NiNE9vP6pump",
-      "note": "score=71 | Real top-10 holders = 47.77% (limit <28%)"
-    },
-    {
-      "ts": "2026-12-19T08:44:58Z",
-      "level": "INFO",
-      "action": "REJECT[gate1_authority]",
-      "symbol": "ERC20",
-      "mint": "0x2c81db1c2558019e8de6e85c1e3e43394fdd4b6b",
-      "note": "score=64 | EVM transfer pausable"
-    },
-    {
-      "ts": "2026-12-19T08:44:57Z",
-      "level": "INFO",
-      "action": "REJECT[gate1_authority]",
-      "symbol": "NBC",
-      "mint": "0x156df8ad335421519684ec920a6f8a3c9c6852d8",
-      "note": "score=71 | Contract not verified/open source"
-    },
-    {
-      "ts": "2026-12-19T08:44:13Z",
-      "level": "INFO",
-      "action": "REJECT[gate1_authority]",
-      "symbol": "NBC",
-      "mint": "0x365b8cdc640aa87d5b38313af632434334473301",
-      "note": "score=64 | EVM transfer pausable"
-    },
-    {
-      "ts": "2026-12-19T08:44:12Z",
-      "level": "INFO",
-      "action": "REJECT[gate1_authority]",
-      "symbol": "American Crypto Rese",
-      "mint": "0x2efbeffc5ce7f6546f841677f3edf9afd92f4f5e",
-      "note": "score=64 | EVM transfer pausable"
-    },
-    {
-      "ts": "2026-12-19T08:42:40Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "三羊开",
-      "mint": "0x43eb6418b703f7a581e1be00d09f167cce917777",
-      "note": "score=60 | Total holders 0 below floor (50)"
     }
   ],
   "entries": [
