@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.3-2026-12-19-fast",
   "strategy_updated_at": "2026-12-19T10:48:46Z",
-  "updated_at": "2026-12-19T19:08:45Z",
+  "updated_at": "2026-12-19T19:16:09Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 21.53,
+  "uptime_hours": 21.65,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -26.64
   },
   "stats": {
-    "cycles": 1736,
+    "cycles": 1790,
     "trade_count": 86,
     "open_count": 0,
     "closed_count": 86,
     "green_count": 21,
     "red_count": 65,
     "win_rate_pct": 24.4,
-    "coins_scanned": 102347,
-    "coins_signaled": 369,
-    "coins_rejected": 306,
+    "coins_scanned": 106097,
+    "coins_signaled": 374,
+    "coins_rejected": 311,
     "rejects_by_gate": {
       "gate1_authority": 5,
-      "gate2_sell_sim": 66,
+      "gate2_sell_sim": 69,
       "gate3_liquidity": 111,
-      "gate4_holders": 45,
+      "gate4_holders": 47,
       "gate5_creator": 9,
       "gate6_chase_impact": 45,
       "gate7_freshness": 25
     },
     "chain_scanned": {
-      "solana": 37900,
-      "base": 3971,
-      "bsc": 5956
+      "solana": 40859,
+      "base": 4249,
+      "bsc": 6469
     },
     "chain_prefilter_pass": {
-      "bsc": 36,
-      "base": 37
+      "bsc": 38,
+      "base": 40
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.46,
-      "base": 0.35
+      "bsc": 0.45,
+      "base": 0.33
     },
     "cycle_sec_recent": [
-      1.25,
-      6.62,
-      1.08,
-      1.05,
-      1.13,
-      1.13,
-      1.21,
-      1.23,
       1.18,
-      1.35,
+      1.36,
+      1.32,
+      1.16,
+      1.65,
+      1.01,
       1.24,
-      1.07,
-      1.47,
-      1.24,
+      1.05,
+      1.27,
+      1.05,
+      1.28,
+      1.28,
+      1.14,
       1.3,
-      1.33,
-      1.23,
-      1.31,
-      1.22,
-      1.18,
-      2.0,
-      1.22,
-      1.05,
-      1.18,
-      1.03,
+      1.02,
+      1.27,
+      1.37,
+      1.42,
+      1.21,
+      1.34,
+      1.21,
       1.26,
-      1.18,
-      1.41,
-      1.26,
-      1.53
+      1.27,
+      1.39,
+      1.12,
+      1.21,
+      1.07,
+      1.16,
+      1.12,
+      1.21
     ],
     "latency_ms": [
       4114
@@ -111,6 +111,62 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T19:13:50Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "ANTS",
+      "mint": "0x1aa6db73ba0fb40c6072dfae29dc9afbe13f7477",
+      "note": "score=65 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T19:12:33Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "祥绵绵",
+      "mint": "0xbce65cbb7d9fc790b6752834c1ed96280a887777",
+      "note": "score=70 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-19T19:11:33Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 173s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-19T19:11:32Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "INSTAR",
+      "mint": "0x1cce072f144b11b37d8c0060cd0d7f3a9c491a3f",
+      "note": "score=61 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T19:11:32Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "Djungelsko",
+      "mint": "0xbafc783ae74e98dc6cd0ac7af4f9bfef2dc97777",
+      "note": "score=69 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-19T19:11:32Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "ALM",
+      "mint": "0x496cb672d30fd640bf894ffd5a3bd0845a398dd9",
+      "note": "score=64 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T19:11:31Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 515984, strategy=v2.3-2026-12-19-fast)"
+    },
     {
       "ts": "2026-12-19T19:07:52Z",
       "level": "INFO",
@@ -214,62 +270,6 @@
       "symbol": "喜羊羊",
       "mint": "0x0e4516f685dc86f860542e939c025f845c7d7777",
       "note": "score=74 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T15:13:46Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "法华经",
-      "mint": "0xe400ebf148b2e6750756038f3b4160d4ecfe7777",
-      "note": "score=74 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T15:11:40Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "Banthropic",
-      "mint": "0x6c25d227050910819bd33106482e1fd9faaadc3c",
-      "note": "score=56 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-19T15:10:08Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "YUMMY",
-      "mint": "0xf92c87e00bbdc01bca97ee88e206d01537336970",
-      "note": "score=70 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-19T12:21:18Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "WHOSRIGHT",
-      "mint": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
-      "note": "P-0086 STOP_LOSS (-15.1%) | exit=$12.81 | total PnL=$-2.27 (-15.1%)"
-    },
-    {
-      "ts": "2026-12-19T12:21:18Z",
-      "level": "WARN",
-      "action": "LOSS_COOLDOWN",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "3 consecutive losses -> pausing new entries for 30m"
-    },
-    {
-      "ts": "2026-12-19T12:19:33Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "ZGOAT",
-      "mint": "0xadf72cfe59efb24c35be601d3f38f87ef2327777",
-      "note": "score=64 | Only 0% of LP burned/locked (need >=80%)"
-    },
-    {
-      "ts": "2026-12-19T12:18:32Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "INUTILITY",
-      "mint": "0x3f6c594b35f0ad0c65cdf8d1179d60ec1a5185f5",
-      "note": "score=69 | GoPlus: buy/sell tax unknown (no trade simulation)"
     }
   ],
   "entries": [
