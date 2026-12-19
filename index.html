@@ -67,7 +67,7 @@ function bar(name,val,pct,col,note){return '<div class="bar"><div class="t"><spa
 function render(d){D=d;var w=d.wallet||{},s=d.stats||{};
 $('badge').textContent='🧪 Nur Spielgeld · kein echtes Geld'+(d.paper_only===false?' (?)':'');
 countTo(Number(w.equity_usd)||0);
-var p=Number(w.total_pnl_usd)||0;$('pnl').textContent=usd(p,1)+' ('+(p>=0?'+':'')+String(w.total_pnl_pct).replace('.',',')+' %)';$('pnl').className=p>=0?'pos':'neg';
+var p=Number(w.total_pnl_usd)||0;$('pnl').textContent=usd(p,1)+' ('+(p>=0?'+':'−')+String(Math.abs(w.total_pnl_pct)).replace('.',',')+' %)';$('pnl').className=p>=0?'pos':'neg';
 $('eq').className='big '+(p>=0?'pos':'neg');$('start').textContent=usd(w.start_usd);
 $('tc').textContent=s.trade_count;$('gw').textContent=s.green_count+'G';$('rl').textContent=s.red_count+'V';
 $('st').textContent=(d.bot_status==='running'?'Bot läuft':'Bot: '+d.bot_status)+' · seit '+String(d.uptime_hours).replace('.',',')+' Std · Stand '+tm(d.updated_at)+' Uhr';
@@ -95,11 +95,11 @@ function load(){fetch('memecoin.json?t='+Date.now(),{cache:'no-store'}).then(fun
 load();setInterval(load,60000);
 var cv=$('ring'),cx=cv.getContext('2d'),seeds=[];for(var i=0;i<90;i++)seeds.push([Math.random()*6.28,Math.random()*6.28,Math.random()]);
 function draw(t){var W=cv.clientWidth,H=300,dp=window.devicePixelRatio||1;if(cv.width!==W*dp){cv.width=W*dp;cv.height=H*dp}cx.setTransform(dp,0,0,dp,0,0);cx.clearRect(0,0,W,H);
-var X=W/2,Y=H/2,R=Math.min(W*0.27,95),a=t/6000;cx.lineWidth=.6;
+var X=W/2,Y=H/2,R=Math.min(W*0.2,85),a=t/6000;cx.lineWidth=.6;
 for(var i=0;i<seeds.length;i++){var s=seeds[i],a1=s[0]+a,a2=s[1]-a*.7,r=R*(.85+s[2]*.35);cx.strokeStyle=i%4?'rgba(31,157,85,.35)':'rgba(124,181,24,.45)';cx.beginPath();cx.moveTo(X+Math.cos(a1)*r,Y+Math.sin(a1)*r);cx.quadraticCurveTo(X+Math.cos((a1+a2)/2)*R*1.6,Y+Math.sin((a1+a2)/2)*R*1.6,X+Math.cos(a2)*r,Y+Math.sin(a2)*r);cx.stroke()}
 cx.fillStyle='#fff';cx.strokeStyle='#cfd5cf';cx.lineWidth=1.5;cx.beginPath();cx.arc(X,Y,R*.42,0,6.28);cx.fill();cx.stroke();
 cx.fillStyle='#1c201d';cx.font='700 10px JetBrains Mono';cx.textAlign='center';cx.fillText(D&&D.lead_position?'HÄLT':'PRÜFT',X,Y+4);
-var n=ringCoins.length;for(var j=0;j<n;j++){var an=j/n*6.28-1.57,px=X+Math.cos(an)*(R*1.55),py=Y+Math.sin(an)*(R*1.45);var c=ringCoins[j];
+var n=ringCoins.length;for(var j=0;j<n;j++){var an=j/n*6.28-1.57,px=X+Math.cos(an)*(R*1.55),py=Y+Math.sin(an)*(R*1.4);var c=ringCoins[j];
 cx.strokeStyle='#999';cx.lineWidth=1;cx.fillStyle=c.p>=0?'#1f9d55':'#fff';cx.beginPath();cx.arc(px,py,5,0,6.28);cx.fill();cx.stroke();
 cx.fillStyle='#1c201d';cx.font='600 10px JetBrains Mono';cx.textAlign=Math.cos(an)>0.2?'left':Math.cos(an)<-0.2?'right':'center';var ox=Math.cos(an)>0.2?9:Math.cos(an)<-0.2?-9:0;
 cx.fillText(String(c.s).slice(0,8).toUpperCase(),px+ox,py-6);cx.fillStyle=c.p>=0?'#1f9d55':'#d1344b';cx.fillText(usd(c.p,1),px+ox,py+14)}
