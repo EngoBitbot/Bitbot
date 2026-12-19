@@ -1,11 +1,11 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "strategy_version": "v2.2-2026-12-19-multichain",
-  "strategy_updated_at": "2026-12-19T08:32:47Z",
-  "updated_at": "2026-12-19T10:47:13Z",
+  "strategy_version": "v2.3-2026-12-19-fast",
+  "strategy_updated_at": "2026-12-19T10:48:46Z",
+  "updated_at": "2026-12-19T10:52:21Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 13.17,
+  "uptime_hours": 13.26,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,34 +18,70 @@
     "total_pnl_pct": -26.42
   },
   "stats": {
-    "cycles": 1164,
+    "cycles": 1211,
     "trade_count": 85,
     "open_count": 0,
     "closed_count": 85,
     "green_count": 21,
     "red_count": 64,
     "win_rate_pct": 24.7,
-    "coins_scanned": 64728,
-    "coins_signaled": 321,
-    "coins_rejected": 259,
+    "coins_scanned": 67781,
+    "coins_signaled": 326,
+    "coins_rejected": 264,
     "rejects_by_gate": {
-      "gate1_authority": 4,
-      "gate2_sell_sim": 46,
-      "gate3_liquidity": 108,
-      "gate4_holders": 26,
+      "gate1_authority": 5,
+      "gate2_sell_sim": 47,
+      "gate3_liquidity": 109,
+      "gate4_holders": 28,
       "gate5_creator": 9,
       "gate6_chase_impact": 42,
       "gate7_freshness": 24
     },
     "chain_scanned": {
-      "solana": 8187,
-      "base": 842,
-      "bsc": 1179
+      "solana": 10554,
+      "base": 1144,
+      "bsc": 1563
     },
     "chain_prefilter_pass": {
-      "bsc": 15,
-      "base": 19
-    }
+      "bsc": 18,
+      "base": 20
+    },
+    "evm_last_cycle_sec": {
+      "bsc": 0.88,
+      "base": 0.87
+    },
+    "cycle_sec_recent": [
+      1.31,
+      0.97,
+      0.96,
+      1.18,
+      1.21,
+      1.01,
+      1.29,
+      4.56,
+      1.33,
+      1.18,
+      1.66,
+      1.03,
+      1.23,
+      1.24,
+      1.12,
+      1.08,
+      1.05,
+      1.05,
+      1.16,
+      1.07,
+      1.02,
+      1.08,
+      1.13,
+      1.16,
+      1.22,
+      1.0,
+      1.04,
+      1.12,
+      1.12,
+      1.04
+    ]
   },
   "signal_panel": {
     "symbol": "Warte auf Signal",
@@ -72,6 +108,62 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T10:52:07Z",
+      "level": "INFO",
+      "action": "REJECT[gate1_authority]",
+      "symbol": "NOF",
+      "mint": "0x2d9747b9d9204ce723c38f183f5e630442bf27f5",
+      "note": "score=71 | EVM transfer pausable"
+    },
+    {
+      "ts": "2026-12-19T10:52:07Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "CST",
+      "mint": "0xf28b351fba0f95ee387e732b06557f6ea06758f5",
+      "note": "score=65 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T10:51:36Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "BURN",
+      "mint": "0x0baefd5d7b983c8e51411653770e4f7e9f327777",
+      "note": "score=56 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-19T10:51:36Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "喜羊羊",
+      "mint": "0x898ca29042e2b338e76b165aa6cffac05cb57777",
+      "note": "score=72 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-19T10:50:25Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "WAVE",
+      "mint": "6BgFiUdaG25qtaWopx64w8HnmS5ESMgNyQ4UNeaKpump",
+      "note": "score=72 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-19T10:48:46Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 480226, strategy=v2.3-2026-12-19-fast)"
+    },
+    {
+      "ts": "2026-12-19T10:48:44Z",
+      "level": "INFO",
+      "action": "BOT_STOP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Bot stopped cleanly"
+    },
     {
       "ts": "2026-12-19T10:46:33Z",
       "level": "INFO",
@@ -175,62 +267,6 @@
       "symbol": "树懒",
       "mint": "0x1529ddea59c2c093bd9de5899f488636b6ba7777",
       "note": "score=66 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T10:16:52Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "FINNBAGS",
-      "mint": "4P9gGvK8YvvDwAvGynkUfXv748iuPdA99i3aHZ4pBAGS",
-      "note": "score=76 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T10:16:48Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "SANTARALLY",
-      "mint": "8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump",
-      "note": "score=85 | Real top-10 holders = 83.39% (limit <28%)"
-    },
-    {
-      "ts": "2026-12-19T10:16:15Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "树懒",
-      "mint": "0xa9960f34e38d9e4ab7470be120baa78a23e57777",
-      "note": "score=61 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T10:15:29Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "FINNBAGS",
-      "mint": "0x132e4945cb84254ffbcacdfe8e96006e8dbf38d3",
-      "note": "score=82 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-19T10:14:45Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "ANTS",
-      "mint": "0x6a42739411c753f3b75ccdec5485854ece3e6b02",
-      "note": "score=67 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-19T10:14:44Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "FINNBAGS",
-      "mint": "0xaaca78bf1afc1794c77acbae67fd1142edc0a575",
-      "note": "score=59 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-19T10:11:41Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "SPACESHEEP",
-      "mint": "0x8b9217e733e371220a312581d2eadbc0633d7777",
-      "note": "score=61 | Total holders 0 below floor (50)"
     }
   ],
   "entries": [
