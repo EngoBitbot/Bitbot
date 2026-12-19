@@ -1,38 +1,38 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-19T05:06:46Z",
+  "updated_at": "2026-12-19T05:07:38Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 7.5,
+  "uptime_hours": 7.51,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
     "cash_usd": 686.0132,
-    "open_value_usd": 41.3374,
-    "equity_usd": 727.3506,
+    "open_value_usd": 41.3402,
+    "equity_usd": 727.3534,
     "realized_pnl_usd": -263.9868,
-    "unrealized_pnl_usd": -8.6626,
-    "total_pnl_usd": -272.6494,
+    "unrealized_pnl_usd": -8.6598,
+    "total_pnl_usd": -272.6466,
     "total_pnl_pct": -27.26
   },
   "stats": {
-    "cycles": 749,
+    "cycles": 751,
     "trade_count": 78,
     "open_count": 2,
     "closed_count": 76,
     "green_count": 18,
     "red_count": 58,
     "win_rate_pct": 23.7,
-    "coins_scanned": 40291,
-    "coins_signaled": 245,
-    "coins_rejected": 189,
+    "coins_scanned": 40409,
+    "coins_signaled": 248,
+    "coins_rejected": 192,
     "rejects_by_gate": {
       "gate1_authority": 0,
       "gate2_sell_sim": 29,
-      "gate3_liquidity": 86,
-      "gate4_holders": 9,
+      "gate3_liquidity": 87,
+      "gate4_holders": 10,
       "gate5_creator": 7,
-      "gate6_chase_impact": 35,
+      "gate6_chase_impact": 36,
       "gate7_freshness": 23
     }
   },
@@ -68,9 +68,9 @@
     "liquidity_usd": 3456.64,
     "holders": 70,
     "entry_price_usd": 1.870711124719065e-06,
-    "last_price_usd": 1.6623840196783155e-06,
-    "pnl_usd": -2.7841,
-    "pnl_pct": -11.14,
+    "last_price_usd": 1.6625009765378332e-06,
+    "pnl_usd": -2.7825,
+    "pnl_pct": -11.13,
     "dev_flat": true,
     "signal_score": 56,
     "tp_stage": 0,
@@ -84,12 +84,12 @@
       "name": "asta",
       "pair_url": "https://dexscreener.com/solana/2cr3yzz6ryblyqp24zwrsxrnugtwvyp5fgkrdp6l1bxo",
       "entry_usd": 25.0,
-      "current_value_usd": 22.2159,
+      "current_value_usd": 22.2175,
       "entry_price_usd": 1.870711124719065e-06,
-      "last_price_usd": 1.6623840196783155e-06,
+      "last_price_usd": 1.6625009765378332e-06,
       "stop_price_usd": 1.4030333435392988e-06,
-      "pnl_usd": -2.7841,
-      "pnl_pct": -11.14,
+      "pnl_usd": -2.7825,
+      "pnl_pct": -11.13,
       "tp_stage": 0,
       "signal_score": 56,
       "dev_flat": true,
@@ -106,11 +106,11 @@
       "name": "The Pink Tree",
       "pair_url": "https://dexscreener.com/solana/72so9qxjb7ppuwbyxuvjbaa7nknxzrmx8agntafnaba9",
       "entry_usd": 25.0,
-      "current_value_usd": 19.1215,
+      "current_value_usd": 19.1227,
       "entry_price_usd": 2.190584682031221e-06,
-      "last_price_usd": 1.6754874454564576e-06,
+      "last_price_usd": 1.675595747963137e-06,
       "stop_price_usd": 1.642938511523416e-06,
-      "pnl_usd": -5.8785,
+      "pnl_usd": -5.8773,
       "pnl_pct": -23.51,
       "tp_stage": 0,
       "signal_score": 68,
@@ -123,6 +123,30 @@
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T05:07:23Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "USEFUL",
+      "mint": "ivormQbWgV7oZHrna6MDdy8V6gjKzBy2uTKjHEvpump",
+      "note": "score=63 | Chased +19.26% vs signal price (limit <=+15%)"
+    },
+    {
+      "ts": "2026-12-19T05:07:18Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "HOUSE",
+      "mint": "GTSZD3nTmjhvwGAwTjL9hxqdntynuYSAksgani5XKwtk",
+      "note": "score=72 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-19T05:07:13Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "TikTok US",
+      "mint": "DgeHKHaWNKc8tJaR3vAYRifDnqWkvg6jfa7Mqa1BxNqZ",
+      "note": "score=85 | Real top-10 holders = 79.15% (limit <30%)"
+    },
     {
       "ts": "2026-12-19T05:06:16Z",
       "level": "EXIT",
@@ -258,30 +282,6 @@
       "symbol": "WIBWOB",
       "mint": "zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump",
       "note": "P-0074 STOP_LOSS (-25.8%) | exit=$18.56 | total PnL=$-6.44 (-25.8%)"
-    },
-    {
-      "ts": "2026-12-19T04:39:29Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "Tree",
-      "mint": "12EzxBJe7N7dZ3uK5EGQdP72udS7PNJQoA5LDJpxpump",
-      "note": "P-0076 $25.00 @ $0.00000219 | score=68 | no_history_halved_50pct | top10=17.83%"
-    },
-    {
-      "ts": "2026-12-19T04:39:21Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "Tree",
-      "mint": "12EzxBJe7N7dZ3uK5EGQdP72udS7PNJQoA5LDJpxpump",
-      "note": "P-0075 STOP_LOSS (-37.9%) | exit=$15.53 | total PnL=$-9.47 (-37.9%)"
-    },
-    {
-      "ts": "2026-12-19T04:39:06Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "Tree",
-      "mint": "12EzxBJe7N7dZ3uK5EGQdP72udS7PNJQoA5LDJpxpump",
-      "note": "P-0075 $25.00 @ $0.00000376 | score=68 | no_history_halved_50pct | top10=19.49%"
     }
   ],
   "entries": [
