@@ -1,49 +1,32 @@
 {
-  "updatedBerlin": "19. Dez. 2026, 01:32",
+  "updatedBerlin": "19. Dez. 2026, 01:42",
   "startCollateral": 10000,
-  "collateral": 9622.57,
-  "marginUsed": 2018.45,
+  "collateral": 9441.67,
+  "marginUsed": 2154.55,
   "position": {
-    "symbol": "PF_SOLUSD",
+    "symbol": "PF_XBTUSD",
     "side": "short",
-    "size": 105,
-    "entry": 57.67,
-    "stop": 59,
-    "target": 56.3,
+    "size": 0.14,
+    "entry": 46169,
+    "stop": 47100,
+    "target": 45200,
     "leverage": 3
   },
   "positions": [
     {
-      "symbol": "PF_SOLUSD",
+      "symbol": "PF_XBTUSD",
       "side": "short",
-      "size": 105,
-      "entry": 57.67,
-      "stop": 59,
-      "target": 56.3,
+      "size": 0.14,
+      "entry": 46169,
+      "stop": 47100,
+      "target": 45200,
       "leverage": 3
     }
   ],
-  "lastCheckBerlin": "19. Dez. 2026, 01:32",
-  "botStatus": "1 offene Position (SOL Short 3x) — FET Long mit +1,74 USD netto geschlossen",
-  "lastTrade": {
-    "symbol": "PF_FETUSD",
-    "side": "long",
-    "entry": null,
-    "exit": null,
-    "pnl": 5.2,
-    "reason": "Geschlossen",
-    "exitedBerlin": ""
-  },
+  "lastCheckBerlin": "19. Dez. 2026, 01:42",
+  "botStatus": "1 offene Position (BTC Short 3x) — SOL Short am Stop-Loss (-180,70 USD netto) geschlossen, BTC Short neu eroeffnet",
+  "lastTrade": null,
   "recentTrades": [
-    {
-      "symbol": "PF_FETUSD",
-      "side": "long",
-      "entry": null,
-      "exit": null,
-      "pnl": 5.2,
-      "reason": "Geschlossen",
-      "exitedBerlin": ""
-    },
     {
       "symbol": "PF_XBTUSD",
       "side": "long",
@@ -97,6 +80,15 @@
       "pnl": -55.47,
       "reason": "Notbremse",
       "exitedBerlin": "5. Dez. 2026, 06:45"
+    },
+    {
+      "symbol": "PF_XBTUSD",
+      "side": "short",
+      "entry": 43702.0,
+      "exit": 44472.21,
+      "pnl": -346.59,
+      "reason": "Notbremse",
+      "exitedBerlin": "5. Dez. 2026, 03:18"
     }
   ]
 }
