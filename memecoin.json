@@ -1,39 +1,39 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-19T01:11:06Z",
+  "updated_at": "2026-12-19T01:12:54Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 3.57,
+  "uptime_hours": 3.6,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 863.9258,
-    "open_value_usd": 25.8023,
-    "equity_usd": 889.7281,
+    "cash_usd": 838.9258,
+    "open_value_usd": 50.5884,
+    "equity_usd": 889.5142,
     "realized_pnl_usd": -111.0742,
-    "unrealized_pnl_usd": 0.8023,
-    "total_pnl_usd": -110.2719,
-    "total_pnl_pct": -11.03
+    "unrealized_pnl_usd": 0.5884,
+    "total_pnl_usd": -110.4858,
+    "total_pnl_pct": -11.05
   },
   "stats": {
-    "cycles": 382,
-    "trade_count": 33,
-    "open_count": 1,
+    "cycles": 386,
+    "trade_count": 34,
+    "open_count": 2,
     "closed_count": 32,
     "green_count": 8,
     "red_count": 24,
     "win_rate_pct": 25.0,
-    "coins_scanned": 20174,
-    "coins_signaled": 93,
-    "coins_rejected": 68,
+    "coins_scanned": 20403,
+    "coins_signaled": 95,
+    "coins_rejected": 72,
     "rejects_by_gate": {
       "gate1_authority": 0,
-      "gate2_sell_sim": 11,
+      "gate2_sell_sim": 12,
       "gate3_liquidity": 23,
       "gate4_holders": 6,
       "gate5_creator": 1,
       "gate6_chase_impact": 19,
-      "gate7_freshness": 8
+      "gate7_freshness": 11
     }
   },
   "signal_panel": {
@@ -63,14 +63,14 @@
     "symbol": "ANGELS",
     "name": "Solana Angels",
     "pair_url": "https://dexscreener.com/solana/3um9stjgqghpq9rmxmytt2c4edthmsxnkped7yx6lcnj",
-    "market_cap_usd": 183826.0,
-    "volume_h1_usd": 243323.23,
-    "liquidity_usd": 27530.8,
+    "market_cap_usd": 181438.0,
+    "volume_h1_usd": 231492.18,
+    "liquidity_usd": 27351.55,
     "holders": 5369,
     "entry_price_usd": 0.00018216504473876578,
-    "last_price_usd": 0.00018801099791530078,
-    "pnl_usd": 0.8023,
-    "pnl_pct": 3.21,
+    "last_price_usd": 0.00018645231363989624,
+    "pnl_usd": 0.5884,
+    "pnl_pct": 2.35,
     "dev_flat": true,
     "signal_score": 67,
     "tp_stage": 0,
@@ -84,23 +84,85 @@
       "name": "Solana Angels",
       "pair_url": "https://dexscreener.com/solana/3um9stjgqghpq9rmxmytt2c4edthmsxnkped7yx6lcnj",
       "entry_usd": 25.0,
-      "current_value_usd": 25.8023,
+      "current_value_usd": 25.5884,
       "entry_price_usd": 0.00018216504473876578,
-      "last_price_usd": 0.00018801099791530078,
+      "last_price_usd": 0.00018645231363989624,
       "stop_price_usd": 0.00013662378355407432,
-      "pnl_usd": 0.8023,
-      "pnl_pct": 3.21,
+      "pnl_usd": 0.5884,
+      "pnl_pct": 2.35,
       "tp_stage": 0,
       "signal_score": 67,
       "dev_flat": true,
       "top10_pct": 9.73,
-      "market_cap_usd": 183826.0,
-      "volume_h1_usd": 243323.23,
-      "liquidity_usd": 27530.8,
+      "market_cap_usd": 181438.0,
+      "volume_h1_usd": 231492.18,
+      "liquidity_usd": 27351.55,
       "holders": 5369
+    },
+    {
+      "trade_id": "P-0034",
+      "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+      "symbol": "ORICA",
+      "name": "Orica",
+      "pair_url": "https://dexscreener.com/solana/fpemfef5k5daeoxl4xwgbo4keslvnsgbxtl9mehnv6cb",
+      "entry_usd": 25.0,
+      "current_value_usd": 25.0,
+      "entry_price_usd": 1.399589626257497e-05,
+      "last_price_usd": 1.399589626257497e-05,
+      "stop_price_usd": 1.0496922196931228e-05,
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "tp_stage": 0,
+      "signal_score": 71,
+      "dev_flat": true,
+      "top10_pct": 25.58,
+      "market_cap_usd": 13176.0,
+      "volume_h1_usd": 0.0,
+      "liquidity_usd": 6446.74,
+      "holders": 806
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T01:12:53Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "ORICA",
+      "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+      "note": "P-0034 $25.00 @ $0.00001400 | score=71 | no_history_halved_50pct | top10=25.58%"
+    },
+    {
+      "ts": "2026-12-19T01:12:46Z",
+      "level": "INFO",
+      "action": "REJECT[gate7_freshness]",
+      "symbol": "CLAVICULAR",
+      "mint": "4Zo84YGvTK8gXXDP7bWinr4VNKksjvqkEFNSDQaKpump",
+      "note": "score=0 | DexScreener refresh failed: None"
+    },
+    {
+      "ts": "2026-12-19T01:12:45Z",
+      "level": "INFO",
+      "action": "REJECT[gate7_freshness]",
+      "symbol": "CLAVICULAR",
+      "mint": "D3n5vQdioHemTHVysX7GKHsyxJaQ72FfWoB9xkeqspSo",
+      "note": "score=0 | DexScreener refresh failed: None"
+    },
+    {
+      "ts": "2026-12-19T01:12:20Z",
+      "level": "INFO",
+      "action": "REJECT[gate7_freshness]",
+      "symbol": "VANA",
+      "mint": "5ChDTekJkaA1B8SkGBmFcfofk1wnMLbPAdKgCrBipump",
+      "note": "score=0 | DexScreener refresh failed: None"
+    },
+    {
+      "ts": "2026-12-19T01:11:58Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "$OFCOURSE",
+      "mint": "5zSbTR6u4T7K89jhUVtggT3vYevHEdFnoRYsThs4pump",
+      "note": "score=63 | Jupiter 100% sell sim failed (possible honeypot): HTTP 400"
+    },
     {
       "ts": "2026-12-19T01:10:42Z",
       "level": "INFO",
@@ -220,49 +282,23 @@
       "symbol": ">buys",
       "mint": "7PPX1gqEuvipTnrtiTmwaEvYZa7PwpA536sMAeJspump",
       "note": "P-0031 $25.00 @ $0.00000782 | score=70 | no_history_halved_50pct | top10=16.87%"
-    },
-    {
-      "ts": "2026-12-19T01:03:34Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "RALPHIE",
-      "mint": "2xdYYarZjgmE7E5r3Gf3BdAynLRDha5rzdTeTmRDpump",
-      "note": "P-0028 STOP_LOSS (-39.8%) | exit=$15.04 | total PnL=$-9.96 (-39.8%)"
-    },
-    {
-      "ts": "2026-12-19T01:02:57Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "MEOW",
-      "mint": "8MeA29diN798jN8iL6V34kV4wCkB7hacAm2cLfxFpump",
-      "note": "P-0030 $25.00 @ $0.00000759 | score=64 | no_history_halved_50pct | top10=16.53%"
-    },
-    {
-      "ts": "2026-12-19T01:02:50Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "NEURON",
-      "mint": "FPzZ9rCcuKK2DtzKdgVQgk7LGZkrcU5rpc8Y5AWopump",
-      "note": "score=57 | Jupiter 100% sell sim failed (possible honeypot): HTTP 400"
-    },
-    {
-      "ts": "2026-12-19T01:02:25Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "ANGELS",
-      "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
-      "note": "P-0029 $25.00 @ $0.00018217 | score=67 | no_history_halved_50pct | top10=9.73%"
-    },
-    {
-      "ts": "2026-12-19T01:02:19Z",
-      "level": "INFO",
-      "action": "REJECT[gate7_freshness]",
-      "symbol": "AGENT",
-      "mint": "3Cw41DnnC7NnoeD4T7KoqGbLPm9msVkwgbi3HX9wpump",
-      "note": "score=0 | DexScreener refresh failed: None"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0034",
+      "ts": "2026-12-19T01:12:53Z",
+      "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+      "symbol": "ORICA",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 1.399589626257497e-05,
+      "signal_score": 71,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
     {
       "trade_id": "P-0033",
       "ts": "2026-12-19T01:06:39Z",
@@ -724,22 +760,6 @@
       "pnl_pct": -28.01,
       "exit_reason": "STOP_LOSS (-28.0%)",
       "closed_at": "2026-12-18T21:55:30Z"
-    },
-    {
-      "trade_id": "P-0004",
-      "ts": "2026-12-18T21:43:50Z",
-      "mint": "CYbqp68FwEBDTRDjSEWtHSUZNxRNxNBSjDcKjKfspump",
-      "symbol": "RATLA",
-      "action": "BUY",
-      "usd": 25.0,
-      "price_usd": 2.8905585667100836e-06,
-      "signal_score": 66,
-      "gate5_note": "no_history_halved_50pct",
-      "status": "LOSS",
-      "pnl_usd": -9.1719,
-      "pnl_pct": -36.69,
-      "exit_reason": "STOP_LOSS (-36.7%)",
-      "closed_at": "2026-12-18T21:46:16Z"
     }
   ],
   "audit": {
@@ -779,6 +799,15 @@
         "reason": "Price impact 3.20% (limit <=3%)",
         "signal_price_usd": 2.158e-05,
         "max_price_usd": 0.0003005
+      },
+      {
+        "mint": "4SHVUZDvBTKA3Bv6vDbEJWZE1hptTjRM4vdJAT3Goooo",
+        "symbol": "SOLONION",
+        "max_mult": 6.09,
+        "gate_failed": "gate6_chase_impact",
+        "reason": "Chased +49.32% vs signal price (limit <=+15%)",
+        "signal_price_usd": 3.887e-06,
+        "max_price_usd": 2.369e-05
       },
       {
         "mint": "5yrMvcExwQuv1FaXPjb7yAq8Fr1XyF1VKZC3vrfWsgVM",
@@ -869,15 +898,6 @@
         "reason": "Chased +29.83% vs signal price (limit <=+15%)",
         "signal_price_usd": 6.396e-06,
         "max_price_usd": 1.939e-05
-      },
-      {
-        "mint": "BJeTXbLnNWJP7rSpPXa4VJN2KEA6U9py1sr41Uso5iRV",
-        "symbol": "马始皇",
-        "max_mult": 2.74,
-        "gate_failed": "gate3_liquidity",
-        "reason": "No verified burned/locked (>=30d) LP found",
-        "signal_price_usd": 7.619e-06,
-        "max_price_usd": 2.09e-05
       }
     ],
     "passed_then_rugged": [
