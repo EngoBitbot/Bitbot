@@ -1,11 +1,11 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "strategy_version": "v2-2026-12-19",
-  "strategy_updated_at": "2026-12-19T05:36:34Z",
-  "updated_at": "2026-12-19T08:27:49Z",
+  "strategy_version": "v2.2-2026-12-19-multichain",
+  "strategy_updated_at": "2026-12-19T08:32:47Z",
+  "updated_at": "2026-12-19T08:32:48Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 10.85,
+  "uptime_hours": 10.93,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,14 +18,14 @@
     "total_pnl_pct": -25.69
   },
   "stats": {
-    "cycles": 953,
+    "cycles": 974,
     "trade_count": 83,
     "open_count": 0,
     "closed_count": 83,
     "green_count": 21,
     "red_count": 62,
     "win_rate_pct": 25.3,
-    "coins_scanned": 51317,
+    "coins_scanned": 52406,
     "coins_signaled": 283,
     "coins_rejected": 223,
     "rejects_by_gate": {
@@ -63,6 +63,46 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T08:32:48Z",
+      "level": "ERROR",
+      "action": "CYCLE_ERR",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "'chain_scanned'"
+    },
+    {
+      "ts": "2026-12-19T08:32:47Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 449359, strategy=v2.2-2026-12-19-multichain)"
+    },
+    {
+      "ts": "2026-12-19T08:32:44Z",
+      "level": "INFO",
+      "action": "BOT_STOP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Bot stopped cleanly"
+    },
+    {
+      "ts": "2026-12-19T08:29:24Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 447148, strategy=v2.1-2026-12-19)"
+    },
+    {
+      "ts": "2026-12-19T08:29:21Z",
+      "level": "INFO",
+      "action": "BOT_STOP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Bot stopped cleanly"
+    },
     {
       "ts": "2026-12-19T08:26:36Z",
       "level": "INFO",
@@ -182,46 +222,6 @@
       "symbol": "www",
       "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
       "note": "P-0083 TP3 (+57.2%) | exit=$11.79 | total PnL=$+7.82 (+31.3%)"
-    },
-    {
-      "ts": "2026-12-19T05:35:03Z",
-      "level": "TP",
-      "action": "PARTIAL_TP2",
-      "symbol": "www",
-      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "note": "sold 50% for $9.96 (PnL +$2.46, +32.5%)"
-    },
-    {
-      "ts": "2026-12-19T05:34:13Z",
-      "level": "TP",
-      "action": "PARTIAL_TP1",
-      "symbol": "www",
-      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "note": "sold 40% for $11.07 (PnL +$1.07, +10.2%)"
-    },
-    {
-      "ts": "2026-12-19T05:33:56Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "www",
-      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "note": "P-0083 $25.00 @ $0.00000644 | score=63 | no_history_halved_50pct | top10=22.75%"
-    },
-    {
-      "ts": "2026-12-19T05:33:51Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "HASH",
-      "mint": "573soy3487yu3y4Pdgv2Ke9VDBNs1TCbGPzJJ6LZk4ae",
-      "note": "score=55 | Round-trip loss 100.00% / excess tax 0.00% (limit <10% tax, <15% total)"
-    },
-    {
-      "ts": "2026-12-19T05:33:21Z",
-      "level": "TP",
-      "action": "PARTIAL_TP1",
-      "symbol": "Demy",
-      "mint": "2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump",
-      "note": "sold 40% for $11.38 (PnL +$1.38, +13.5%)"
     }
   ],
   "entries": [
@@ -239,7 +239,11 @@
       "pnl_usd": 7.8188,
       "pnl_pct": 31.28,
       "exit_reason": "TP3 (+57.2%)",
-      "closed_at": "2026-12-19T05:35:27Z"
+      "closed_at": "2026-12-19T05:35:27Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
+      "dexscreener_url": "https://dexscreener.com/solana/4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump"
     },
     {
       "trade_id": "P-0082",
@@ -255,7 +259,11 @@
       "pnl_usd": 6.477,
       "pnl_pct": 25.91,
       "exit_reason": "TP3 (+41.6%)",
-      "closed_at": "2026-12-19T05:44:26Z"
+      "closed_at": "2026-12-19T05:44:26Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump",
+      "dexscreener_url": "https://dexscreener.com/solana/2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump"
     },
     {
       "trade_id": "P-0081",
@@ -271,7 +279,11 @@
       "pnl_usd": 12.4077,
       "pnl_pct": 49.63,
       "exit_reason": "TP3 (+62.1%)",
-      "closed_at": "2026-12-19T05:29:08Z"
+      "closed_at": "2026-12-19T05:29:08Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
+      "dexscreener_url": "https://dexscreener.com/solana/4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump"
     },
     {
       "trade_id": "P-0080",
@@ -287,7 +299,11 @@
       "pnl_usd": -7.3713,
       "pnl_pct": -29.49,
       "exit_reason": "STOP_LOSS (-61.7%)",
-      "closed_at": "2026-12-19T05:27:52Z"
+      "closed_at": "2026-12-19T05:27:52Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
+      "dexscreener_url": "https://dexscreener.com/solana/4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump"
     },
     {
       "trade_id": "P-0079",
@@ -303,7 +319,11 @@
       "pnl_usd": -3.6003,
       "pnl_pct": -14.4,
       "exit_reason": "STOP_LOSS (-32.9%)",
-      "closed_at": "2026-12-19T05:21:15Z"
+      "closed_at": "2026-12-19T05:21:15Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
+      "dexscreener_url": "https://dexscreener.com/solana/HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump"
     },
     {
       "trade_id": "P-0078",
@@ -319,7 +339,11 @@
       "pnl_usd": -9.3175,
       "pnl_pct": -37.27,
       "exit_reason": "STOP_LOSS (-37.3%)",
-      "closed_at": "2026-12-19T05:06:16Z"
+      "closed_at": "2026-12-19T05:06:16Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
+      "dexscreener_url": "https://dexscreener.com/solana/HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump"
     },
     {
       "trade_id": "P-0077",
@@ -335,7 +359,11 @@
       "pnl_usd": -9.2193,
       "pnl_pct": -36.88,
       "exit_reason": "STOP_LOSS (-36.9%)",
-      "closed_at": "2026-12-19T04:52:49Z"
+      "closed_at": "2026-12-19T04:52:49Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
+      "dexscreener_url": "https://dexscreener.com/solana/HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump"
     },
     {
       "trade_id": "P-0076",
@@ -351,7 +379,11 @@
       "pnl_usd": -5.9087,
       "pnl_pct": -23.63,
       "exit_reason": "STOP_LOSS (-23.6%)",
-      "closed_at": "2026-12-19T05:36:36Z"
+      "closed_at": "2026-12-19T05:36:36Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/12EzxBJe7N7dZ3uK5EGQdP72udS7PNJQoA5LDJpxpump",
+      "dexscreener_url": "https://dexscreener.com/solana/12EzxBJe7N7dZ3uK5EGQdP72udS7PNJQoA5LDJpxpump"
     },
     {
       "trade_id": "P-0075",
@@ -367,7 +399,11 @@
       "pnl_usd": -9.4696,
       "pnl_pct": -37.88,
       "exit_reason": "STOP_LOSS (-37.9%)",
-      "closed_at": "2026-12-19T04:39:21Z"
+      "closed_at": "2026-12-19T04:39:21Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/12EzxBJe7N7dZ3uK5EGQdP72udS7PNJQoA5LDJpxpump",
+      "dexscreener_url": "https://dexscreener.com/solana/12EzxBJe7N7dZ3uK5EGQdP72udS7PNJQoA5LDJpxpump"
     },
     {
       "trade_id": "P-0074",
@@ -383,7 +419,11 @@
       "pnl_usd": -6.4381,
       "pnl_pct": -25.75,
       "exit_reason": "STOP_LOSS (-25.8%)",
-      "closed_at": "2026-12-19T04:41:52Z"
+      "closed_at": "2026-12-19T04:41:52Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump",
+      "dexscreener_url": "https://dexscreener.com/solana/zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump"
     },
     {
       "trade_id": "P-0073",
@@ -399,7 +439,11 @@
       "pnl_usd": -4.5507,
       "pnl_pct": -18.2,
       "exit_reason": "STOP_LOSS (-36.4%)",
-      "closed_at": "2026-12-19T04:35:32Z"
+      "closed_at": "2026-12-19T04:35:32Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR",
+      "dexscreener_url": "https://dexscreener.com/solana/EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR"
     },
     {
       "trade_id": "P-0072",
@@ -415,7 +459,11 @@
       "pnl_usd": -7.4861,
       "pnl_pct": -29.94,
       "exit_reason": "STOP_LOSS (-29.9%)",
-      "closed_at": "2026-12-19T04:22:41Z"
+      "closed_at": "2026-12-19T04:22:41Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR",
+      "dexscreener_url": "https://dexscreener.com/solana/EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR"
     },
     {
       "trade_id": "P-0071",
@@ -431,7 +479,11 @@
       "pnl_usd": -13.2252,
       "pnl_pct": -52.9,
       "exit_reason": "STOP_LOSS (-52.9%)",
-      "closed_at": "2026-12-19T04:20:33Z"
+      "closed_at": "2026-12-19T04:20:33Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/7k6pbdm1Pe9GmisQehxit8GsUPcbKHXZ1cp9UsWNpump",
+      "dexscreener_url": "https://dexscreener.com/solana/7k6pbdm1Pe9GmisQehxit8GsUPcbKHXZ1cp9UsWNpump"
     },
     {
       "trade_id": "P-0070",
@@ -447,7 +499,11 @@
       "pnl_usd": -5.1006,
       "pnl_pct": -20.4,
       "exit_reason": "STOP_LOSS (-48.5%)",
-      "closed_at": "2026-12-19T04:23:05Z"
+      "closed_at": "2026-12-19T04:23:05Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
+      "dexscreener_url": "https://dexscreener.com/solana/HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump"
     },
     {
       "trade_id": "P-0069",
@@ -463,7 +519,11 @@
       "pnl_usd": -2.7219,
       "pnl_pct": -10.89,
       "exit_reason": "TIME_EXIT (60m, -10.9%)",
-      "closed_at": "2026-12-19T05:17:36Z"
+      "closed_at": "2026-12-19T05:17:36Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/38AvxLhUgCiWjtLkt5yoXuJiFwq8p5gXtadeaejwpump",
+      "dexscreener_url": "https://dexscreener.com/solana/38AvxLhUgCiWjtLkt5yoXuJiFwq8p5gXtadeaejwpump"
     },
     {
       "trade_id": "P-0068",
@@ -479,7 +539,11 @@
       "pnl_usd": 13.3429,
       "pnl_pct": 53.37,
       "exit_reason": "TP3 (+73.9%)",
-      "closed_at": "2026-12-19T04:17:59Z"
+      "closed_at": "2026-12-19T04:17:59Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
+      "dexscreener_url": "https://dexscreener.com/solana/HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump"
     },
     {
       "trade_id": "P-0067",
@@ -495,7 +559,11 @@
       "pnl_usd": -8.0341,
       "pnl_pct": -32.14,
       "exit_reason": "STOP_LOSS (-32.1%)",
-      "closed_at": "2026-12-19T04:16:19Z"
+      "closed_at": "2026-12-19T04:16:19Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
+      "dexscreener_url": "https://dexscreener.com/solana/HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump"
     },
     {
       "trade_id": "P-0066",
@@ -511,7 +579,11 @@
       "pnl_usd": -11.5045,
       "pnl_pct": -46.02,
       "exit_reason": "STOP_LOSS (-46.0%)",
-      "closed_at": "2026-12-19T04:11:56Z"
+      "closed_at": "2026-12-19T04:11:56Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump",
+      "dexscreener_url": "https://dexscreener.com/solana/4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump"
     },
     {
       "trade_id": "P-0065",
@@ -527,7 +599,11 @@
       "pnl_usd": -6.3919,
       "pnl_pct": -25.57,
       "exit_reason": "STOP_LOSS (-25.6%)",
-      "closed_at": "2026-12-19T04:06:45Z"
+      "closed_at": "2026-12-19T04:06:45Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump",
+      "dexscreener_url": "https://dexscreener.com/solana/4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump"
     },
     {
       "trade_id": "P-0064",
@@ -543,7 +619,11 @@
       "pnl_usd": -6.5641,
       "pnl_pct": -26.26,
       "exit_reason": "STOP_LOSS (-26.3%)",
-      "closed_at": "2026-12-19T04:16:43Z"
+      "closed_at": "2026-12-19T04:16:43Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
+      "dexscreener_url": "https://dexscreener.com/solana/EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump"
     },
     {
       "trade_id": "P-0063",
@@ -559,7 +639,11 @@
       "pnl_usd": -9.6836,
       "pnl_pct": -38.73,
       "exit_reason": "STOP_LOSS (-38.7%)",
-      "closed_at": "2026-12-19T04:03:02Z"
+      "closed_at": "2026-12-19T04:03:02Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/2y9N8y7G4QsRzkKge6KhcZtE9uwH5jLSiY84b47ypump",
+      "dexscreener_url": "https://dexscreener.com/solana/2y9N8y7G4QsRzkKge6KhcZtE9uwH5jLSiY84b47ypump"
     },
     {
       "trade_id": "P-0062",
@@ -575,7 +659,11 @@
       "pnl_usd": -9.6186,
       "pnl_pct": -38.47,
       "exit_reason": "STOP_LOSS (-38.5%)",
-      "closed_at": "2026-12-19T03:50:16Z"
+      "closed_at": "2026-12-19T03:50:16Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/2y9N8y7G4QsRzkKge6KhcZtE9uwH5jLSiY84b47ypump",
+      "dexscreener_url": "https://dexscreener.com/solana/2y9N8y7G4QsRzkKge6KhcZtE9uwH5jLSiY84b47ypump"
     },
     {
       "trade_id": "P-0061",
@@ -591,7 +679,11 @@
       "pnl_usd": 14.8921,
       "pnl_pct": 59.57,
       "exit_reason": "TP3 (+90.8%)",
-      "closed_at": "2026-12-19T04:03:21Z"
+      "closed_at": "2026-12-19T04:03:21Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump",
+      "dexscreener_url": "https://dexscreener.com/solana/4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump"
     },
     {
       "trade_id": "P-0060",
@@ -607,7 +699,11 @@
       "pnl_usd": -1.8162,
       "pnl_pct": -7.26,
       "exit_reason": "TIME_EXIT (60m, -7.3%)",
-      "closed_at": "2026-12-19T04:15:28Z"
+      "closed_at": "2026-12-19T04:15:28Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/2xA6vFdnmPxjbCLL5RgtqUqyUSC8hkevmodLXyxdpump",
+      "dexscreener_url": "https://dexscreener.com/solana/2xA6vFdnmPxjbCLL5RgtqUqyUSC8hkevmodLXyxdpump"
     },
     {
       "trade_id": "P-0059",
@@ -623,7 +719,11 @@
       "pnl_usd": -7.3641,
       "pnl_pct": -29.46,
       "exit_reason": "STOP_LOSS (-29.5%)",
-      "closed_at": "2026-12-19T03:14:22Z"
+      "closed_at": "2026-12-19T03:14:22Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
+      "dexscreener_url": "https://dexscreener.com/solana/5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK"
     },
     {
       "trade_id": "P-0058",
@@ -639,7 +739,11 @@
       "pnl_usd": -4.3974,
       "pnl_pct": -17.59,
       "exit_reason": "TIME_EXIT (60m, -17.6%)",
-      "closed_at": "2026-12-19T03:49:49Z"
+      "closed_at": "2026-12-19T03:49:49Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/EaNkJQuHq8Sgr8hGFvb95intHLftRHQh6WxA5j5hpump",
+      "dexscreener_url": "https://dexscreener.com/solana/EaNkJQuHq8Sgr8hGFvb95intHLftRHQh6WxA5j5hpump"
     },
     {
       "trade_id": "P-0057",
@@ -655,7 +759,11 @@
       "pnl_usd": 7.1106,
       "pnl_pct": 28.44,
       "exit_reason": "TP3 (+40.1%)",
-      "closed_at": "2026-12-19T03:02:37Z"
+      "closed_at": "2026-12-19T03:02:37Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
+      "dexscreener_url": "https://dexscreener.com/solana/5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK"
     },
     {
       "trade_id": "P-0056",
@@ -671,7 +779,11 @@
       "pnl_usd": -4.5311,
       "pnl_pct": -18.12,
       "exit_reason": "TIME_EXIT (60m, -18.1%)",
-      "closed_at": "2026-12-19T03:46:27Z"
+      "closed_at": "2026-12-19T03:46:27Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/FddkpLVyp2KWe7UQ1pgNp9aPznCvjjrchct3tz3Gpump",
+      "dexscreener_url": "https://dexscreener.com/solana/FddkpLVyp2KWe7UQ1pgNp9aPznCvjjrchct3tz3Gpump"
     },
     {
       "trade_id": "P-0055",
@@ -687,7 +799,11 @@
       "pnl_usd": 7.3033,
       "pnl_pct": 29.21,
       "exit_reason": "TP3 (+51.5%)",
-      "closed_at": "2026-12-19T02:48:19Z"
+      "closed_at": "2026-12-19T02:48:19Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
+      "dexscreener_url": "https://dexscreener.com/solana/5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK"
     },
     {
       "trade_id": "P-0054",
@@ -703,7 +819,11 @@
       "pnl_usd": -6.9519,
       "pnl_pct": -27.81,
       "exit_reason": "STOP_LOSS (-27.8%)",
-      "closed_at": "2026-12-19T02:49:08Z"
+      "closed_at": "2026-12-19T02:49:08Z",
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump",
+      "dexscreener_url": "https://dexscreener.com/solana/GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump"
     }
   ],
   "audit": {

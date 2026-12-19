@@ -74,6 +74,8 @@ $('st').textContent=(d.bot_status==='running'?'Bot läuft':'Bot: '+d.bot_status)
 $('upd').textContent=s.cycles+' Runden';
 $('scan').textContent=Number(s.coins_scanned).toLocaleString('de-DE');$('rej').textContent=Number(s.coins_rejected).toLocaleString('de-DE');
 $('green').textContent=s.green_count+' von '+s.closed_count;$('wr').textContent=String(s.win_rate_pct).replace('.',',')+' %';
+function cb(o){var c=(o&&o.chain_label)||'SOL';var col={SOL:'#9945FF',BASE:'#0052FF',BSC:'#F0B90B'}[c]||'#888';return '<span style="font-size:10px;font-weight:700;padding:1px 5px;border-radius:4px;margin-right:5px;background:'+col+';color:'+(c=='BSC'?'#000':'#fff')+'">'+c+'</span>'}
+function lk(o,txt){var u=(o&&(o.dexscreener_url||o.pair_url));return u?'<a href="'+u+'" target="_blank" rel="noopener" style="color:inherit">'+txt+'</a>'+(o.explorer_url?' <a href="'+o.explorer_url+'" target="_blank" rel="noopener" style="font-size:10px;opacity:.6">↗</a>':''):txt}
 var sp=d.signal_panel||{};$('sigsym').textContent=sp.symbol||'';
 var g='';function grp(n,o,c){o=o||{};g+=bar(n,o.label||'–',o.meter_pct||0,c)}
 grp('Entwickler-Wallet',sp.dev_wallet,'#1f9d55');grp('Wale (große Käufer)',sp.whales,'#7cb518');grp('Insider',sp.insiders,'#e07b24');
@@ -82,13 +84,13 @@ g+='<div class="k" style="margin-top:8px;display:flex;justify-content:space-betw
 var names={gate1_authority:'Gefährliche Coin-Rechte',gate2_sell_sim:'Verkauf nicht möglich',gate3_liquidity:'Zu wenig Geld im Handel',gate4_holders:'Wenige Besitzer halten zu viel',gate5_creator:'Ersteller unseriös',gate6_chase_impact:'Preis rennt schon / fällt',gate7_freshness:'Zu frisch (unter 5 Min.)'};
 var rb=s.rejects_by_gate||{},mx=1,k;for(k in rb)mx=Math.max(mx,rb[k]);var gt='';for(k in rb)gt+=bar(names[k]||k,rb[k],rb[k]/mx*100,'#d1344b');$('gates').innerHTML=gt;
 var lp=d.lead_position||(d.open_positions&&d.open_positions[0]);
-if(lp){var pn=Number(lp.pnl_usd)||0;$('lp').innerHTML='<div class="sym">'+esc(lp.symbol)+'</div><div class="kv">Einsatz<b>'+usd(lp.entry_usd)+'</b></div><div class="kv">Wert jetzt<b>'+usd(lp.current_value_usd)+'</b></div>'+(lp.opened_at||lp.ts?'<div class="kv">Gekauft<b>'+tm(lp.opened_at||lp.ts)+'</b></div>':'')+'<div class="big '+(pn>=0?'pos':'neg')+'" style="font-size:30px;margin-top:8px">'+usd(pn,1)+'</div><div class="na">Verkauf in Stufen: +10 % · +25 % · +40 % · Stop −15 %</div>'+((d.open_positions||[]).length>1?'<div class="na">+'+(d.open_positions.length-1)+' weitere offen</div>':'')}
+if(lp){var pn=Number(lp.pnl_usd)||0;$('lp').innerHTML='<div class="sym">'+cb(lp)+lk(lp,esc(lp.symbol))+'</div><div class="kv">Einsatz<b>'+usd(lp.entry_usd)+'</b></div><div class="kv">Wert jetzt<b>'+usd(lp.current_value_usd)+'</b></div>'+(lp.opened_at||lp.ts?'<div class="kv">Gekauft<b>'+tm(lp.opened_at||lp.ts)+'</b></div>':'')+'<div class="big '+(pn>=0?'pos':'neg')+'" style="font-size:30px;margin-top:8px">'+usd(pn,1)+'</div><div class="na">Verkauf in Stufen: +10 % · +25 % · +40 % · Stop −15 %</div>'+((d.open_positions||[]).length>1?'<div class="na">+'+(d.open_positions.length-1)+' weitere offen</div>':'')}
 else $('lp').innerHTML='<div class="sym">—</div><div class="kv">Gerade nichts gekauft<b>wartet auf Signal</b></div><div class="na" style="margin-top:8px">Verkauf in Stufen: +10 % · +25 % · +40 % · Stop −15 %</div>';
 var L=(d.recent_logs||[]).map(function(l){var a=String(l.action||l.level||'');var c=/BUY/.test(a)?'t-buy':/STOP|LOSS/.test(a+l.note)?'t-stop':'t-sell';var lab=/BUY/.test(a)?'KAUF':/SELL/.test(a)?'VERK':a.slice(0,5);
 return '<div class="row"><span>'+tm(l.ts)+'</span><span class="tag '+c+'">'+esc(lab)+'</span><span><b>'+esc(l.symbol)+'</b> '+esc(String(l.note||'').slice(0,70))+'</span></div>'}).join('');
 $('log').innerHTML=L+L;
 var E=(d.entries||[]).slice(0,12),sum=0;$('ent').innerHTML=E.map(function(e){var pn=Number(e.pnl_usd);var open=!e.closed_at&&e.status!=='WIN'&&e.status!=='LOSS';if(!open)sum+=pn||0;
-return '<tr><td>'+tm(e.ts)+'</td><td><b>'+esc(e.symbol)+'</b></td><td class="n">'+usd(e.usd)+'</td><td class="n '+(open?'':(pn>=0?'pos':'neg'))+'">'+(open?'offen':usd(pn,1))+'</td></tr>'}).join('');
+return '<tr><td>'+tm(e.ts)+'</td><td>'+cb(e)+'<b>'+lk(e,esc(e.symbol))+'</b></td><td class="n">'+usd(e.usd)+'</td><td class="n '+(open?'':(pn>=0?'pos':'neg'))+'">'+(open?'offen':usd(pn,1))+'</td></tr>'}).join('');
 $('sum').textContent='Summe '+usd(sum,1);
 ringCoins=(d.entries||[]).slice(0,8).map(function(e){return{s:e.symbol,p:Number(e.pnl_usd)||0}});}
 function load(){fetch('memecoin.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(render).catch(function(){$('st').textContent='Daten konnten nicht geladen werden – neuer Versuch in 60 s'})}
