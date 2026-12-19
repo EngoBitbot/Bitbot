@@ -1,55 +1,55 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-19T03:12:16Z",
+  "updated_at": "2026-12-19T03:17:20Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 5.59,
+  "uptime_hours": 5.67,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 767.4909,
-    "open_value_usd": 64.6671,
-    "equity_usd": 832.158,
-    "realized_pnl_usd": -157.5091,
-    "unrealized_pnl_usd": -10.3329,
-    "total_pnl_usd": -167.842,
-    "total_pnl_pct": -16.78
+    "cash_usd": 760.1268,
+    "open_value_usd": 66.2364,
+    "equity_usd": 826.3632,
+    "realized_pnl_usd": -164.8732,
+    "unrealized_pnl_usd": -8.7636,
+    "total_pnl_usd": -173.6368,
+    "total_pnl_pct": -17.36
   },
   "stats": {
-    "cycles": 575,
-    "trade_count": 59,
+    "cycles": 587,
+    "trade_count": 60,
     "open_count": 3,
-    "closed_count": 56,
+    "closed_count": 57,
     "green_count": 16,
-    "red_count": 40,
-    "win_rate_pct": 28.6,
-    "coins_scanned": 30635,
-    "coins_signaled": 175,
-    "coins_rejected": 134,
+    "red_count": 41,
+    "win_rate_pct": 28.1,
+    "coins_scanned": 31319,
+    "coins_signaled": 183,
+    "coins_rejected": 141,
     "rejects_by_gate": {
       "gate1_authority": 0,
-      "gate2_sell_sim": 24,
-      "gate3_liquidity": 52,
+      "gate2_sell_sim": 27,
+      "gate3_liquidity": 54,
       "gate4_holders": 8,
       "gate5_creator": 6,
-      "gate6_chase_impact": 25,
+      "gate6_chase_impact": 27,
       "gate7_freshness": 19
     }
   },
   "signal_panel": {
-    "symbol": "Smugcat",
-    "score": 61,
+    "symbol": "WTP",
+    "score": 53,
     "dev_wallet": {
       "meter_pct": 72,
       "flat": true,
       "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 82,
-      "label": "Top-10: 8.0% (<30%)"
+      "meter_pct": 37,
+      "label": "Top-10: 28.8% (<30%)"
     },
     "insiders": {
-      "meter_pct": 90,
+      "meter_pct": 65,
       "label": "Kein Cluster erkannt"
     },
     "kols": {
@@ -59,22 +59,22 @@
     }
   },
   "lead_position": {
-    "mint": "FddkpLVyp2KWe7UQ1pgNp9aPznCvjjrchct3tz3Gpump",
-    "symbol": "Smugcat",
-    "name": "Eleanor The Smugcat",
-    "pair_url": "https://dexscreener.com/solana/91r1wrskylf6iqhr3dua6nzj9sqa5k9znthgu5cfiles",
-    "market_cap_usd": 2011.5,
-    "volume_h1_usd": 4934.09,
-    "liquidity_usd": 3194.42,
-    "holders": 35,
-    "entry_price_usd": 1.9901198866914382e-06,
-    "last_price_usd": 1.9645491546865217e-06,
-    "pnl_usd": -0.3212,
-    "pnl_pct": -1.28,
+    "mint": "2xA6vFdnmPxjbCLL5RgtqUqyUSC8hkevmodLXyxdpump",
+    "symbol": "WTP",
+    "name": "Wig the Pig",
+    "pair_url": "https://dexscreener.com/solana/kxkqr8ze5mccx89djuirtjanrtneap6k9ncs9aje87d",
+    "market_cap_usd": 20087.0,
+    "volume_h1_usd": 6496.52,
+    "liquidity_usd": 8120.77,
+    "holders": 257,
+    "entry_price_usd": 2.0443398389442486e-05,
+    "last_price_usd": 2.0823037203950045e-05,
+    "pnl_usd": 0.4643,
+    "pnl_pct": 1.86,
     "dev_flat": true,
-    "signal_score": 61,
+    "signal_score": 53,
     "tp_stage": 0,
-    "stop_price_usd": 1.4925899150185787e-06
+    "stop_price_usd": 1.5332548792081865e-05
   },
   "open_positions": [
     {
@@ -84,18 +84,18 @@
       "name": "Eleanor The Smugcat",
       "pair_url": "https://dexscreener.com/solana/91r1wrskylf6iqhr3dua6nzj9sqa5k9znthgu5cfiles",
       "entry_usd": 25.0,
-      "current_value_usd": 24.6788,
+      "current_value_usd": 20.4246,
       "entry_price_usd": 1.9901198866914382e-06,
-      "last_price_usd": 1.9645491546865217e-06,
+      "last_price_usd": 1.6258926028977173e-06,
       "stop_price_usd": 1.4925899150185787e-06,
-      "pnl_usd": -0.3212,
-      "pnl_pct": -1.28,
+      "pnl_usd": -4.5754,
+      "pnl_pct": -18.3,
       "tp_stage": 0,
       "signal_score": 61,
       "dev_flat": true,
       "top10_pct": 8.04,
-      "market_cap_usd": 2011.5,
-      "volume_h1_usd": 4934.09,
+      "market_cap_usd": 1664.72,
+      "volume_h1_usd": 5112.31,
       "liquidity_usd": 3194.42,
       "holders": 35
     },
@@ -106,12 +106,12 @@
       "name": "Baton Corporation LTD",
       "pair_url": "https://dexscreener.com/solana/7odttv4iqdqzjciyx4v2calr4xcaqv9mu5h3bjm885nk",
       "entry_usd": 25.0,
-      "current_value_usd": 20.2573,
+      "current_value_usd": 20.3475,
       "entry_price_usd": 3.774855730887947e-06,
-      "last_price_usd": 3.0587350979041977e-06,
+      "last_price_usd": 3.0723550793697e-06,
       "stop_price_usd": 2.83114179816596e-06,
-      "pnl_usd": -4.7427,
-      "pnl_pct": -18.97,
+      "pnl_usd": -4.6525,
+      "pnl_pct": -18.61,
       "tp_stage": 0,
       "signal_score": 66,
       "dev_flat": true,
@@ -122,29 +122,109 @@
       "holders": 64
     },
     {
-      "trade_id": "P-0059",
-      "mint": "5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
-      "symbol": "Link",
-      "name": "Link",
-      "pair_url": "https://dexscreener.com/solana/g9cxnmzdkg2e2hgyvv2gopku7vvvhfvbyeb9sdvwy2os",
+      "trade_id": "P-0060",
+      "mint": "2xA6vFdnmPxjbCLL5RgtqUqyUSC8hkevmodLXyxdpump",
+      "symbol": "WTP",
+      "name": "Wig the Pig",
+      "pair_url": "https://dexscreener.com/solana/kxkqr8ze5mccx89djuirtjanrtneap6k9ncs9aje87d",
       "entry_usd": 25.0,
-      "current_value_usd": 19.731,
-      "entry_price_usd": 1.9045186639405446e-05,
-      "last_price_usd": 1.5031197201830522e-05,
-      "stop_price_usd": 1.4283889979554085e-05,
-      "pnl_usd": -5.269,
-      "pnl_pct": -21.08,
+      "current_value_usd": 25.4643,
+      "entry_price_usd": 2.0443398389442486e-05,
+      "last_price_usd": 2.0823037203950045e-05,
+      "stop_price_usd": 1.5332548792081865e-05,
+      "pnl_usd": 0.4643,
+      "pnl_pct": 1.86,
       "tp_stage": 0,
-      "signal_score": 58,
+      "signal_score": 53,
       "dev_flat": true,
-      "top10_pct": 25.94,
-      "market_cap_usd": 15693.0,
-      "volume_h1_usd": 23067.01,
-      "liquidity_usd": 7072.79,
-      "holders": 710
+      "top10_pct": 28.75,
+      "market_cap_usd": 20087.0,
+      "volume_h1_usd": 6496.52,
+      "liquidity_usd": 8120.77,
+      "holders": 257
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T03:15:17Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "WTP",
+      "mint": "2xA6vFdnmPxjbCLL5RgtqUqyUSC8hkevmodLXyxdpump",
+      "note": "P-0060 $25.00 @ $0.00002044 | score=53 | no_history_halved_50pct | top10=28.75%"
+    },
+    {
+      "ts": "2026-12-19T03:15:05Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "I Lost",
+      "mint": "28WmQCMoT9wkKw8U7Zjwj8Kcomw1bPNjWGv3g1Q1pump",
+      "note": "score=52 | Jupiter 100% sell sim failed (possible honeypot): HTTP 400"
+    },
+    {
+      "ts": "2026-12-19T03:15:00Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "SEYONG",
+      "mint": "FkXftxXCN8gQJGiPaHZCd1WkHYPJRqHk7xGvwvsApump",
+      "note": "score=60 | Chased +60.96% vs signal price (limit <=+15%)"
+    },
+    {
+      "ts": "2026-12-19T03:14:55Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "BROK",
+      "mint": "4rh8jFrh23fMKZQDHahcn8F85cSd5QdfeX4xeRsWL5bR",
+      "note": "score=72 | Round-trip loss 15.49% / excess tax 2.21% (limit <10% tax, <15% total)"
+    },
+    {
+      "ts": "2026-12-19T03:14:50Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "SEYONG",
+      "mint": "8hHisb6TEEoSNUFUv9h62gL8GU2QzGu3ocsJpk95pump",
+      "note": "score=52 | Order $50 is 3.60% of pool ($1387, max 2.0%)"
+    },
+    {
+      "ts": "2026-12-19T03:14:40Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "CLAVICULAR",
+      "mint": "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump",
+      "note": "score=80 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-19T03:14:31Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "SEYONG",
+      "mint": "7PJTW4KWZweAvxo1MENZ61YTYZamLQpJ8p1as3nspump",
+      "note": "score=68 | Round-trip loss 42.04% / excess tax 32.24% (limit <10% tax, <15% total)"
+    },
+    {
+      "ts": "2026-12-19T03:14:27Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "Link",
+      "mint": "5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
+      "note": "score=48 | Price impact 3.00% (limit <=3%)"
+    },
+    {
+      "ts": "2026-12-19T03:14:23Z",
+      "level": "INFO",
+      "action": "DIP_TRIGGER",
+      "symbol": "Link",
+      "mint": "5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
+      "note": "pullback -24.5% with dev flat -> running 7 gates"
+    },
+    {
+      "ts": "2026-12-19T03:14:22Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "Link",
+      "mint": "5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
+      "note": "P-0059 STOP_LOSS (-29.5%) | exit=$17.64 | total PnL=$-7.36 (-29.5%)"
+    },
     {
       "ts": "2026-12-19T03:02:57Z",
       "level": "BUY",
@@ -224,89 +304,23 @@
       "symbol": "Link",
       "mint": "5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
       "note": "P-0057 $25.00 @ $0.00001419 | score=63 | no_history_halved_50pct | top10=20.23%"
-    },
-    {
-      "ts": "2026-12-19T02:48:30Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "Stareye",
-      "mint": "BZBmbrpB8CJMPjeo5hEvqn8KxSV41V3EScq4ZTZKbonk",
-      "note": "score=74 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T02:48:25Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "WBTC",
-      "mint": "6EtzbGmdWyBtWGzgrf8vkCwd76bXV9dzV7VaQNKk4ZV",
-      "note": "score=95 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T02:48:19Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "Link",
-      "mint": "5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
-      "note": "P-0055 TP3 (+51.5%) | exit=$11.36 | total PnL=$+7.30 (+29.2%)"
-    },
-    {
-      "ts": "2026-12-19T02:46:39Z",
-      "level": "TP",
-      "action": "PARTIAL_TP2",
-      "symbol": "Link",
-      "mint": "5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
-      "note": "sold 50% for $9.40 (PnL +$1.90, +25.1%)"
-    },
-    {
-      "ts": "2026-12-19T02:46:25Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "Smugcat",
-      "mint": "FddkpLVyp2KWe7UQ1pgNp9aPznCvjjrchct3tz3Gpump",
-      "note": "P-0056 $25.00 @ $0.00000199 | score=61 | no_history_halved_50pct | top10=8.04%"
-    },
-    {
-      "ts": "2026-12-19T02:46:19Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "SCHLONG",
-      "mint": "62jKReodVpZCThfDz5PBpkMGoNiDSSL7x2ZeMsDpPkuu",
-      "note": "score=64 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T02:46:14Z",
-      "level": "TP",
-      "action": "PARTIAL_TP1",
-      "symbol": "Link",
-      "mint": "5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
-      "note": "sold 40% for $11.54 (PnL +$1.54, +15.8%)"
-    },
-    {
-      "ts": "2026-12-19T02:45:31Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "SCHLONG",
-      "mint": "xmzxmnBnMhXip15sqa6XhoEC5biqmMR4hDPYvwJperp",
-      "note": "score=71 | Chased +91.15% vs signal price (limit <=+15%)"
-    },
-    {
-      "ts": "2026-12-19T02:45:21Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "CUTT",
-      "mint": "5k56Kyx99G1n834W7RARJsiUNkXrXCgjWY5mQGwocutt",
-      "note": "P-0051 STOP_LOSS (-66.2%) | exit=$8.45 | total PnL=$-16.55 (-66.2%)"
-    },
-    {
-      "ts": "2026-12-19T02:45:08Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "Link",
-      "mint": "5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
-      "note": "P-0055 $25.00 @ $0.00000994 | score=68 | no_history_halved_50pct | top10=19.66%"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0060",
+      "ts": "2026-12-19T03:15:17Z",
+      "mint": "2xA6vFdnmPxjbCLL5RgtqUqyUSC8hkevmodLXyxdpump",
+      "symbol": "WTP",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 2.0443398389442486e-05,
+      "signal_score": 53,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
     {
       "trade_id": "P-0059",
       "ts": "2026-12-19T03:02:57Z",
@@ -317,9 +331,11 @@
       "price_usd": 1.9045186639405446e-05,
       "signal_score": 58,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0
+      "status": "LOSS",
+      "pnl_usd": -7.3641,
+      "pnl_pct": -29.46,
+      "exit_reason": "STOP_LOSS (-29.5%)",
+      "closed_at": "2026-12-19T03:14:22Z"
     },
     {
       "trade_id": "P-0058",
@@ -764,22 +780,6 @@
       "pnl_pct": -43.4,
       "exit_reason": "STOP_LOSS (-43.4%)",
       "closed_at": "2026-12-19T01:04:27Z"
-    },
-    {
-      "trade_id": "P-0030",
-      "ts": "2026-12-19T01:02:57Z",
-      "mint": "8MeA29diN798jN8iL6V34kV4wCkB7hacAm2cLfxFpump",
-      "symbol": "MEOW",
-      "action": "BUY",
-      "usd": 25.0,
-      "price_usd": 7.59211739058082e-06,
-      "signal_score": 64,
-      "gate5_note": "no_history_halved_50pct",
-      "status": "LOSS",
-      "pnl_usd": -7.1617,
-      "pnl_pct": -28.65,
-      "exit_reason": "STOP_LOSS (-28.6%)",
-      "closed_at": "2026-12-19T01:04:52Z"
     }
   ],
   "audit": {
