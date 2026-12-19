@@ -3,48 +3,48 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.2-2026-12-19-multichain",
   "strategy_updated_at": "2026-12-19T08:32:47Z",
-  "updated_at": "2026-12-19T08:53:17Z",
+  "updated_at": "2026-12-19T10:07:06Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 11.27,
+  "uptime_hours": 12.5,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 743.1145,
+    "cash_usd": 740.4436,
     "open_value_usd": 0,
-    "equity_usd": 743.1145,
-    "realized_pnl_usd": -256.8855,
+    "equity_usd": 740.4436,
+    "realized_pnl_usd": -259.5564,
     "unrealized_pnl_usd": 0,
-    "total_pnl_usd": -256.8855,
-    "total_pnl_pct": -25.69
+    "total_pnl_usd": -259.5564,
+    "total_pnl_pct": -25.96
   },
   "stats": {
-    "cycles": 1055,
-    "trade_count": 83,
+    "cycles": 1069,
+    "trade_count": 84,
     "open_count": 0,
-    "closed_count": 83,
+    "closed_count": 84,
     "green_count": 21,
-    "red_count": 62,
-    "win_rate_pct": 25.3,
-    "coins_scanned": 57358,
-    "coins_signaled": 295,
-    "coins_rejected": 235,
+    "red_count": 63,
+    "win_rate_pct": 25.0,
+    "coins_scanned": 58362,
+    "coins_signaled": 302,
+    "coins_rejected": 241,
     "rejects_by_gate": {
       "gate1_authority": 4,
-      "gate2_sell_sim": 35,
+      "gate2_sell_sim": 38,
       "gate3_liquidity": 107,
-      "gate4_holders": 16,
+      "gate4_holders": 18,
       "gate5_creator": 9,
-      "gate6_chase_impact": 40,
+      "gate6_chase_impact": 41,
       "gate7_freshness": 24
     },
     "chain_scanned": {
-      "solana": 2269,
-      "base": 251,
-      "bsc": 318
+      "solana": 3037,
+      "base": 345,
+      "bsc": 460
     },
     "chain_prefilter_pass": {
-      "bsc": 5,
-      "base": 6
+      "bsc": 7,
+      "base": 10
     }
   },
   "signal_panel": {
@@ -72,6 +72,70 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T10:06:35Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "SANTAMUS",
+      "mint": "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
+      "note": "P-0084 STOP_LOSS (-17.7%) | exit=$12.41 | total PnL=$-2.67 (-17.7%)"
+    },
+    {
+      "ts": "2026-12-19T10:06:14Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "SPACESHEEP",
+      "mint": "0x1143b5f1519658091c77284bf22e32e2503d7777",
+      "note": "score=69 | Chase +14.92% outside -8.0..+8.0%"
+    },
+    {
+      "ts": "2026-12-19T10:06:13Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "善绵绵",
+      "mint": "0xebcdaf7d455dfb1b69ba0791154313d39dc782d4",
+      "note": "score=68 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-19T10:06:11Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "DARKELON",
+      "mint": "0x21d2cfd27096b183e2cfec037c17232294926db7",
+      "note": "score=67 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T10:06:09Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "SANTAMUS",
+      "mint": "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
+      "note": "P-0084 $15.00 @ $0.00036591 | score=67 | no_history_halved_50pct | top10=6.65%"
+    },
+    {
+      "ts": "2026-12-19T08:57:03Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "BIDEN",
+      "mint": "0x4f5b8bfff457ab5d9ac03870fc9e2853fffa754e",
+      "note": "score=68 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-19T08:55:05Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "coal",
+      "mint": "0x63d0d29aac2f8dac6aab5efba279e9f59d0b0462",
+      "note": "score=56 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-19T08:53:33Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "ANTS",
+      "mint": "0xc48ed87e42bd3aad72a8de2232925c327080809d",
+      "note": "score=69 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
     {
       "ts": "2026-12-19T08:50:31Z",
       "level": "INFO",
@@ -167,73 +231,30 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "Paper memecoin bot started (PID 455134, strategy=v2.2-2026-12-19-multichain)"
-    },
-    {
-      "ts": "2026-12-19T08:42:36Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
-    },
-    {
-      "ts": "2026-12-19T08:42:26Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:42:10Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:41:55Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:41:40Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:41:25Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:41:09Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
-    },
-    {
-      "ts": "2026-12-19T08:40:54Z",
-      "level": "ERROR",
-      "action": "CYCLE_ERR",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "'chain_scanned'"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0084",
+      "strategy_version": "v2.2-2026-12-19-multichain",
+      "chain": "solana",
+      "ts": "2026-12-19T10:06:09Z",
+      "mint": "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
+      "symbol": "SANTAMUS",
+      "action": "BUY",
+      "usd": 15.08,
+      "price_usd": 0.0003659103076225179,
+      "signal_score": 67,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "LOSS",
+      "pnl_usd": -2.6709,
+      "pnl_pct": -17.71,
+      "exit_reason": "STOP_LOSS (-17.7%)",
+      "closed_at": "2026-12-19T10:06:35Z",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
+      "dexscreener_url": "https://dexscreener.com/solana/GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump"
+    },
     {
       "trade_id": "P-0083",
       "ts": "2026-12-19T05:33:56Z",
@@ -813,26 +834,6 @@
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK",
       "dexscreener_url": "https://dexscreener.com/solana/5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK"
-    },
-    {
-      "trade_id": "P-0054",
-      "ts": "2026-12-19T02:44:21Z",
-      "mint": "GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump",
-      "symbol": "SHAO",
-      "action": "BUY",
-      "usd": 25.0,
-      "price_usd": 1.2827980276606115e-05,
-      "signal_score": 58,
-      "gate5_note": "no_history_halved_50pct",
-      "status": "LOSS",
-      "pnl_usd": -6.9519,
-      "pnl_pct": -27.81,
-      "exit_reason": "STOP_LOSS (-27.8%)",
-      "closed_at": "2026-12-19T02:49:08Z",
-      "chain": "solana",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump",
-      "dexscreener_url": "https://dexscreener.com/solana/GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump"
     }
   ],
   "audit": {
