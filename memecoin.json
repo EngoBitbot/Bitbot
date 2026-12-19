@@ -1,30 +1,30 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-19T01:30:01Z",
+  "updated_at": "2026-12-19T01:41:41Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 3.88,
+  "uptime_hours": 4.08,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 854.7809,
-    "open_value_usd": 39.5253,
-    "equity_usd": 894.3062,
-    "realized_pnl_usd": -105.2191,
-    "unrealized_pnl_usd": -0.4747,
-    "total_pnl_usd": -105.6938,
-    "total_pnl_pct": -10.57
+    "cash_usd": 828.8152,
+    "open_value_usd": 67.9624,
+    "equity_usd": 896.7776,
+    "realized_pnl_usd": -96.1848,
+    "unrealized_pnl_usd": -7.0376,
+    "total_pnl_usd": -103.2224,
+    "total_pnl_pct": -10.32
   },
   "stats": {
-    "cycles": 415,
-    "trade_count": 39,
+    "cycles": 424,
+    "trade_count": 41,
     "open_count": 3,
-    "closed_count": 36,
-    "green_count": 9,
+    "closed_count": 38,
+    "green_count": 11,
     "red_count": 27,
-    "win_rate_pct": 25.0,
-    "coins_scanned": 22005,
-    "coins_signaled": 110,
+    "win_rate_pct": 28.9,
+    "coins_scanned": 22464,
+    "coins_signaled": 112,
     "coins_rejected": 84,
     "rejects_by_gate": {
       "gate1_authority": 0,
@@ -37,16 +37,16 @@
     }
   },
   "signal_panel": {
-    "symbol": "ORICA",
-    "score": 57,
+    "symbol": "ANGELS",
+    "score": 77,
     "dev_wallet": {
-      "meter_pct": 100,
+      "meter_pct": 72,
       "flat": true,
-      "label": "Hält (Flat)"
+      "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 46,
-      "label": "Top-10: 24.5% (<30%)"
+      "meter_pct": 86,
+      "label": "Top-10: 6.2% (<30%)"
     },
     "insiders": {
       "meter_pct": 90,
@@ -59,68 +59,24 @@
     }
   },
   "lead_position": {
-    "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
-    "symbol": "ORICA",
-    "name": "Orica",
-    "pair_url": "https://dexscreener.com/solana/fpemfef5k5daeoxl4xwgbo4keslvnsgbxtl9mehnv6cb",
-    "market_cap_usd": 8398.0,
-    "volume_h1_usd": 121493.7,
-    "liquidity_usd": 4942.3,
-    "holders": 791,
-    "entry_price_usd": 8.981748615599672e-06,
-    "last_price_usd": 8.250119085189267e-06,
-    "pnl_usd": -2.0364,
-    "pnl_pct": -8.15,
+    "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+    "symbol": "ANGELS",
+    "name": "Solana Angels",
+    "pair_url": "https://dexscreener.com/solana/3um9stjgqghpq9rmxmytt2c4edthmsxnkped7yx6lcnj",
+    "market_cap_usd": 226738.0,
+    "volume_h1_usd": 335603.24,
+    "liquidity_usd": 31299.51,
+    "holders": 5132,
+    "entry_price_usd": 0.00021972581228483763,
+    "last_price_usd": 0.00021441234116893827,
+    "pnl_usd": -0.6046,
+    "pnl_pct": -2.42,
     "dev_flat": true,
-    "signal_score": 57,
+    "signal_score": 77,
     "tp_stage": 0,
-    "stop_price_usd": 6.7363114616997536e-06
+    "stop_price_usd": 0.00016479435921362822
   },
   "open_positions": [
-    {
-      "trade_id": "P-0029",
-      "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
-      "symbol": "ANGELS",
-      "name": "Solana Angels",
-      "pair_url": "https://dexscreener.com/solana/3um9stjgqghpq9rmxmytt2c4edthmsxnkped7yx6lcnj",
-      "entry_usd": 25.0,
-      "current_value_usd": 8.1001,
-      "entry_price_usd": 0.00018216504473876578,
-      "last_price_usd": 0.00019673948703634845,
-      "stop_price_usd": 0.00018216504473876578,
-      "pnl_usd": 3.7914,
-      "pnl_pct": 8.0,
-      "tp_stage": 2,
-      "signal_score": 67,
-      "dev_flat": true,
-      "top10_pct": 9.73,
-      "market_cap_usd": 196502.0,
-      "volume_h1_usd": 177857.62,
-      "liquidity_usd": 28635.76,
-      "holders": 5369
-    },
-    {
-      "trade_id": "P-0038",
-      "mint": "DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump",
-      "symbol": "ASTRABLOX",
-      "name": "ASTRABLOX",
-      "pair_url": "https://dexscreener.com/solana/gh2avm56zwgqa87dkzgq8gcaxfmi14wswurgb4symghk",
-      "entry_usd": 25.0,
-      "current_value_usd": 8.4616,
-      "entry_price_usd": 1.2261788374240422e-05,
-      "last_price_usd": 1.383391640413767e-05,
-      "stop_price_usd": 1.2261788374240422e-05,
-      "pnl_usd": 6.0448,
-      "pnl_pct": 12.82,
-      "tp_stage": 2,
-      "signal_score": 53,
-      "dev_flat": true,
-      "top10_pct": 21.69,
-      "market_cap_usd": 13695.61,
-      "volume_h1_usd": 78729.23,
-      "liquidity_usd": 4657.29,
-      "holders": 640
-    },
     {
       "trade_id": "P-0039",
       "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
@@ -128,23 +84,107 @@
       "name": "Orica",
       "pair_url": "https://dexscreener.com/solana/fpemfef5k5daeoxl4xwgbo4keslvnsgbxtl9mehnv6cb",
       "entry_usd": 25.0,
-      "current_value_usd": 22.9636,
+      "current_value_usd": 22.6292,
       "entry_price_usd": 8.981748615599672e-06,
-      "last_price_usd": 8.250119085189267e-06,
+      "last_price_usd": 8.129991430885124e-06,
       "stop_price_usd": 6.7363114616997536e-06,
-      "pnl_usd": -2.0364,
-      "pnl_pct": -8.15,
+      "pnl_usd": -2.3708,
+      "pnl_pct": -9.48,
       "tp_stage": 0,
       "signal_score": 57,
       "dev_flat": true,
       "top10_pct": 24.54,
-      "market_cap_usd": 8398.0,
-      "volume_h1_usd": 121493.7,
-      "liquidity_usd": 4942.3,
+      "market_cap_usd": 8288.0,
+      "volume_h1_usd": 122159.44,
+      "liquidity_usd": 4913.83,
       "holders": 791
+    },
+    {
+      "trade_id": "P-0040",
+      "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+      "symbol": "RATTLE",
+      "name": "Rattle Client",
+      "pair_url": "https://dexscreener.com/solana/aigrqbm8zam3zkreddcg3bstzyoh2ybvx71hzusz5axa",
+      "entry_usd": 25.0,
+      "current_value_usd": 20.9378,
+      "entry_price_usd": 2.993851474401112e-05,
+      "last_price_usd": 2.5073872545529778e-05,
+      "stop_price_usd": 2.245388605800834e-05,
+      "pnl_usd": -4.0622,
+      "pnl_pct": -16.25,
+      "tp_stage": 0,
+      "signal_score": 84,
+      "dev_flat": true,
+      "top10_pct": 24.7,
+      "market_cap_usd": 24754.0,
+      "volume_h1_usd": 24184.88,
+      "liquidity_usd": 9356.98,
+      "holders": 380
+    },
+    {
+      "trade_id": "P-0041",
+      "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+      "symbol": "ANGELS",
+      "name": "Solana Angels",
+      "pair_url": "https://dexscreener.com/solana/3um9stjgqghpq9rmxmytt2c4edthmsxnkped7yx6lcnj",
+      "entry_usd": 25.0,
+      "current_value_usd": 24.3954,
+      "entry_price_usd": 0.00021972581228483763,
+      "last_price_usd": 0.00021441234116893827,
+      "stop_price_usd": 0.00016479435921362822,
+      "pnl_usd": -0.6046,
+      "pnl_pct": -2.42,
+      "tp_stage": 0,
+      "signal_score": 77,
+      "dev_flat": true,
+      "top10_pct": 6.17,
+      "market_cap_usd": 226738.0,
+      "volume_h1_usd": 335603.24,
+      "liquidity_usd": 31299.51,
+      "holders": 5132
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T01:41:20Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "ANGELS",
+      "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+      "note": "P-0041 $25.00 @ $0.00021973 | score=77 | no_history_halved_50pct | top10=6.17%"
+    },
+    {
+      "ts": "2026-12-19T01:41:15Z",
+      "level": "INFO",
+      "action": "DIP_TRIGGER",
+      "symbol": "ANGELS",
+      "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+      "note": "pullback -13.4% with dev flat -> running 7 gates"
+    },
+    {
+      "ts": "2026-12-19T01:41:12Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "ASTRABLOX",
+      "mint": "DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump",
+      "note": "P-0038 TP3 (+64.6%) | exit=$12.34 | total PnL=$+9.93 (+39.7%)"
+    },
+    {
+      "ts": "2026-12-19T01:40:13Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "RATTLE",
+      "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+      "note": "P-0040 $25.00 @ $0.00002994 | score=84 | no_history_halved_50pct | top10=24.7%"
+    },
+    {
+      "ts": "2026-12-19T01:33:18Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "ANGELS",
+      "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+      "note": "P-0029 TP3 (+55.9%) | exit=$11.69 | total PnL=$+7.38 (+29.5%)"
+    },
     {
       "ts": "2026-12-19T01:26:12Z",
       "level": "TP",
@@ -264,49 +304,37 @@
       "symbol": "20267",
       "mint": "7KZKbgKwWvt66yVL7G5kyxewRNSBozADapNGUMFb7vQc",
       "note": "score=77 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-19T01:17:34Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "MobileDive",
-      "mint": "HSyKHaYHPUfKk2moQ27gWdntNEocdYWZjkkVkjj5pump",
-      "note": "score=52 | Order $50 is 2.74% of pool ($1827, max 2.0%)"
-    },
-    {
-      "ts": "2026-12-19T01:17:29Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "Clavicular",
-      "mint": "57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC",
-      "note": "score=61 | Chased +36.22% vs signal price (limit <=+15%)"
-    },
-    {
-      "ts": "2026-12-19T01:17:25Z",
-      "level": "INFO",
-      "action": "DIP_TRIGGER",
-      "symbol": "Clavicular",
-      "mint": "57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC",
-      "note": "pullback -24.3% with dev flat -> running 7 gates"
-    },
-    {
-      "ts": "2026-12-19T01:17:23Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "Clavicular",
-      "mint": "57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC",
-      "note": "P-0036 TP3 (+87.5%) | exit=$14.06 | total PnL=$+14.36 (+57.5%)"
-    },
-    {
-      "ts": "2026-12-19T01:17:07Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "TRUCADO",
-      "mint": "HTPS55SNi8E2wbEto4QWB9Lh5t6B57a2F2k7Wn6qpump",
-      "note": "P-0037 $25.00 @ $0.00000617 | score=58 | no_history_halved_50pct | top10=24.8%"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0041",
+      "ts": "2026-12-19T01:41:20Z",
+      "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+      "symbol": "ANGELS",
+      "action": "DIP_BUY",
+      "usd": 25.0,
+      "price_usd": 0.00021972581228483763,
+      "signal_score": 77,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
+    {
+      "trade_id": "P-0040",
+      "ts": "2026-12-19T01:40:13Z",
+      "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+      "symbol": "RATTLE",
+      "action": "BUY",
+      "usd": 25.0,
+      "price_usd": 2.993851474401112e-05,
+      "signal_score": 84,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0
+    },
     {
       "trade_id": "P-0039",
       "ts": "2026-12-19T01:24:15Z",
@@ -331,9 +359,11 @@
       "price_usd": 1.2261788374240422e-05,
       "signal_score": 53,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0
+      "status": "WIN",
+      "pnl_usd": 9.9261,
+      "pnl_pct": 39.7,
+      "exit_reason": "TP3 (+64.6%)",
+      "closed_at": "2026-12-19T01:41:12Z"
     },
     {
       "trade_id": "P-0037",
@@ -473,9 +503,11 @@
       "price_usd": 0.00018216504473876578,
       "signal_score": 67,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0
+      "status": "WIN",
+      "pnl_usd": 7.3827,
+      "pnl_pct": 29.53,
+      "exit_reason": "TP3 (+55.9%)",
+      "closed_at": "2026-12-19T01:33:18Z"
     },
     {
       "trade_id": "P-0028",
@@ -748,38 +780,6 @@
       "pnl_pct": 33.76,
       "exit_reason": "TP3 (+45.7%)",
       "closed_at": "2026-12-18T23:26:25Z"
-    },
-    {
-      "trade_id": "P-0011",
-      "ts": "2026-12-18T22:50:20Z",
-      "mint": "Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump",
-      "symbol": "AGI",
-      "action": "BUY",
-      "usd": 25.0,
-      "price_usd": 9.254778202220801e-05,
-      "signal_score": 67,
-      "gate5_note": "no_history_halved_50pct",
-      "status": "WIN",
-      "pnl_usd": 8.4019,
-      "pnl_pct": 33.61,
-      "exit_reason": "TP3 (+48.2%)",
-      "closed_at": "2026-12-18T23:16:43Z"
-    },
-    {
-      "trade_id": "P-0010",
-      "ts": "2026-12-18T22:44:03Z",
-      "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
-      "symbol": "ATTENTION",
-      "action": "BUY",
-      "usd": 25.0,
-      "price_usd": 9.513207234427236e-05,
-      "signal_score": 74,
-      "gate5_note": "no_history_halved_50pct",
-      "status": "WIN",
-      "pnl_usd": 2.2274,
-      "pnl_pct": 8.91,
-      "exit_reason": "TIME_EXIT (62m, -13.2%)",
-      "closed_at": "2026-12-18T23:45:59Z"
     }
   ],
   "audit": {
@@ -922,14 +922,14 @@
     ],
     "passed_then_rugged": [
       {
-        "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
-        "symbol": "Tesla",
-        "min_mult": 0.03,
+        "mint": "D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump",
+        "symbol": "T100",
+        "min_mult": 0.02,
         "rugged_on_exit": false
       },
       {
-        "mint": "D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump",
-        "symbol": "T100",
+        "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
+        "symbol": "Tesla",
         "min_mult": 0.03,
         "rugged_on_exit": false
       }
