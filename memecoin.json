@@ -1,29 +1,29 @@
 {
   "paper_only": true,
   "badge": "PAPER / Spielgeld",
-  "updated_at": "2026-12-19T00:21:49Z",
+  "updated_at": "2026-12-19T00:28:23Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 2.75,
+  "uptime_hours": 2.86,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
     "cash_usd": 895.6349,
-    "open_value_usd": 70.308,
-    "equity_usd": 965.9429,
+    "open_value_usd": 72.0352,
+    "equity_usd": 967.6701,
     "realized_pnl_usd": -29.3651,
-    "unrealized_pnl_usd": -4.692,
-    "total_pnl_usd": -34.0571,
-    "total_pnl_pct": -3.41
+    "unrealized_pnl_usd": -2.9648,
+    "total_pnl_usd": -32.3299,
+    "total_pnl_pct": -3.23
   },
   "stats": {
-    "cycles": 291,
+    "cycles": 299,
     "trade_count": 22,
     "open_count": 3,
     "closed_count": 19,
     "green_count": 7,
     "red_count": 12,
     "win_rate_pct": 36.8,
-    "coins_scanned": 15148,
+    "coins_scanned": 15546,
     "coins_signaled": 72,
     "coins_rejected": 55,
     "rejects_by_gate": {
@@ -37,16 +37,16 @@
     }
   },
   "signal_panel": {
-    "symbol": "TETSUO",
-    "score": 62,
+    "symbol": "ANGELS",
+    "score": 71,
     "dev_wallet": {
       "meter_pct": 72,
       "flat": true,
       "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 95,
-      "label": "Top-10: 0.0% (<30%)"
+      "meter_pct": 58,
+      "label": "Top-10: 19.2% (<30%)"
     },
     "insiders": {
       "meter_pct": 90,
@@ -59,22 +59,22 @@
     }
   },
   "lead_position": {
-    "mint": "FoCY4bMHDdjyxDHyiU6XdybQ6Vyu9MxPVcTnCSmppump",
-    "symbol": "TETSUO",
-    "name": "Tetsuo Coin",
-    "pair_url": "https://dexscreener.com/solana/6qkl9fowrcnrpd7m7bnbbdthncudhjldaxhsyjp2yxqq",
-    "market_cap_usd": 3075.66,
-    "volume_h1_usd": 3995.11,
-    "liquidity_usd": 3630.57,
-    "holders": 15,
-    "entry_price_usd": 3.1359389873185856e-06,
-    "last_price_usd": 3.0140878130892987e-06,
-    "pnl_usd": -0.9714,
-    "pnl_pct": -3.89,
+    "mint": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
+    "symbol": "ANGELS",
+    "name": "Solana Angels",
+    "pair_url": "https://dexscreener.com/solana/3um9stjgqghpq9rmxmytt2c4edthmsxnkped7yx6lcnj",
+    "market_cap_usd": 217912.0,
+    "volume_h1_usd": 308401.39,
+    "liquidity_usd": 29587.41,
+    "holders": 2280,
+    "entry_price_usd": 0.00020693696657593402,
+    "last_price_usd": 0.00020378638436973007,
+    "pnl_usd": -0.3806,
+    "pnl_pct": -1.52,
     "dev_flat": true,
-    "signal_score": 62,
+    "signal_score": 71,
     "tp_stage": 0,
-    "stop_price_usd": 2.3519542404889393e-06
+    "stop_price_usd": 0.00015520272493195052
   },
   "open_positions": [
     {
@@ -84,12 +84,12 @@
       "name": "Tetsuo Coin",
       "pair_url": "https://dexscreener.com/solana/6qkl9fowrcnrpd7m7bnbbdthncudhjldaxhsyjp2yxqq",
       "entry_usd": 25.0,
-      "current_value_usd": 24.0286,
+      "current_value_usd": 24.033,
       "entry_price_usd": 3.1359389873185856e-06,
-      "last_price_usd": 3.0140878130892987e-06,
+      "last_price_usd": 3.014637982225234e-06,
       "stop_price_usd": 2.3519542404889393e-06,
-      "pnl_usd": -0.9714,
-      "pnl_pct": -3.89,
+      "pnl_usd": -0.967,
+      "pnl_pct": -3.87,
       "tp_stage": 0,
       "signal_score": 62,
       "dev_flat": true,
@@ -106,12 +106,12 @@
       "name": "Luzia",
       "pair_url": "https://dexscreener.com/solana/d8upcdzmewqzftvcbnyf4xazkugdwaf2pybupp24zmu8",
       "entry_usd": 25.0,
-      "current_value_usd": 23.3408,
+      "current_value_usd": 23.3828,
       "entry_price_usd": 1.7909910415795318e-06,
-      "last_price_usd": 1.6721246855012982e-06,
+      "last_price_usd": 1.6751382070278598e-06,
       "stop_price_usd": 1.3432432811846488e-06,
-      "pnl_usd": -1.6592,
-      "pnl_pct": -6.64,
+      "pnl_usd": -1.6172,
+      "pnl_pct": -6.47,
       "tp_stage": 0,
       "signal_score": 76,
       "dev_flat": true,
@@ -128,23 +128,31 @@
       "name": "Solana Angels",
       "pair_url": "https://dexscreener.com/solana/3um9stjgqghpq9rmxmytt2c4edthmsxnkped7yx6lcnj",
       "entry_usd": 25.0,
-      "current_value_usd": 22.9386,
+      "current_value_usd": 24.6194,
       "entry_price_usd": 0.00020693696657593402,
-      "last_price_usd": 0.00018987365617524754,
+      "last_price_usd": 0.00020378638436973007,
       "stop_price_usd": 0.00015520272493195052,
-      "pnl_usd": -2.0614,
-      "pnl_pct": -8.25,
+      "pnl_usd": -0.3806,
+      "pnl_pct": -1.52,
       "tp_stage": 0,
       "signal_score": 71,
       "dev_flat": true,
       "top10_pct": 19.25,
-      "market_cap_usd": 197910.0,
-      "volume_h1_usd": 293452.87,
-      "liquidity_usd": 28106.36,
+      "market_cap_usd": 217912.0,
+      "volume_h1_usd": 308401.39,
+      "liquidity_usd": 29587.41,
       "holders": 2280
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-19T00:25:53Z",
+      "level": "WARN",
+      "action": "SELL_QUOTE_FAIL",
+      "symbol": "Luzia",
+      "mint": "B1KA7DYz38UF7W75Y5NHaS5bEqmD91JokyF9t9Wopump",
+      "note": "streak=1 err=The read operation timed out"
+    },
     {
       "ts": "2026-12-19T00:17:46Z",
       "level": "BUY",
@@ -296,14 +304,6 @@
       "symbol": "KONTORA",
       "mint": "4BrdhDkPha3WqRnWhCbHPc51U33ZogcMmgrAYnYKpump",
       "note": "score=57 | Real top-10 holders = 34.23% (limit <30%)"
-    },
-    {
-      "ts": "2026-12-18T23:47:48Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "ESP",
-      "mint": "HDaBt4EdMro9vZWwnEAQibPu99bAAyV1xX1ssbTHpump",
-      "note": "score=58 | Chased +84.98% vs signal price (limit <=+15%)"
     }
   ],
   "entries": [
@@ -802,7 +802,7 @@
       {
         "mint": "D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump",
         "symbol": "T100",
-        "min_mult": 0.04,
+        "min_mult": 0.03,
         "rugged_on_exit": false
       }
     ]
