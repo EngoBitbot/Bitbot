@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.3-2026-12-19-fast",
   "strategy_updated_at": "2026-12-19T10:48:46Z",
-  "updated_at": "2026-12-20T00:21:11Z",
+  "updated_at": "2026-12-20T00:27:02Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 26.74,
+  "uptime_hours": 26.83,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -27.99
   },
   "stats": {
-    "cycles": 2787,
+    "cycles": 2827,
     "trade_count": 97,
     "open_count": 0,
     "closed_count": 97,
     "green_count": 26,
     "red_count": 71,
     "win_rate_pct": 26.8,
-    "coins_scanned": 162505,
-    "coins_signaled": 503,
-    "coins_rejected": 429,
+    "coins_scanned": 165324,
+    "coins_signaled": 512,
+    "coins_rejected": 438,
     "rejects_by_gate": {
-      "gate1_authority": 14,
-      "gate2_sell_sim": 108,
-      "gate3_liquidity": 113,
+      "gate1_authority": 17,
+      "gate2_sell_sim": 111,
+      "gate3_liquidity": 115,
       "gate4_holders": 99,
       "gate5_creator": 9,
-      "gate6_chase_impact": 59,
+      "gate6_chase_impact": 60,
       "gate7_freshness": 27
     },
     "chain_scanned": {
-      "solana": 84934,
-      "base": 9351,
-      "bsc": 13700
+      "solana": 87233,
+      "base": 9563,
+      "bsc": 14008
     },
     "chain_prefilter_pass": {
-      "bsc": 94,
-      "base": 90
+      "bsc": 97,
+      "base": 94
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.8,
-      "base": 0.44
+      "bsc": 0.44,
+      "base": 0.34
     },
     "cycle_sec_recent": [
-      2.61,
-      2.65,
-      2.51,
-      2.57,
-      2.72,
-      2.72,
-      2.64,
-      2.28,
-      2.48,
-      2.98,
-      2.23,
-      2.73,
-      2.41,
-      2.67,
-      2.64,
-      2.86,
-      2.35,
-      2.63,
-      2.55,
-      2.85,
-      2.1,
-      4.28,
-      2.82,
-      2.88,
-      2.69,
-      2.44,
-      3.64,
-      3.29,
-      1.84,
-      1.03
+      1.15,
+      1.1,
+      1.31,
+      1.15,
+      1.31,
+      1.18,
+      1.37,
+      1.26,
+      1.06,
+      1.16,
+      1.34,
+      1.35,
+      1.08,
+      1.25,
+      5.34,
+      4.77,
+      1.15,
+      1.32,
+      1.11,
+      1.69,
+      1.29,
+      1.34,
+      1.09,
+      1.27,
+      1.03,
+      1.38,
+      1.18,
+      1.23,
+      1.17,
+      1.15
     ],
     "latency_ms": [
       4114,
@@ -122,6 +122,86 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-20T00:26:46Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "ANTS",
+      "mint": "0xfea42860aae2dc5023ccb86357fb06b31c8d3016",
+      "note": "score=65 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-20T00:25:46Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "COIL",
+      "mint": "BuBCt27MhC4LjF5Xdzp3juvfu6Qa3tVAxpSz8vEYCoiL",
+      "note": "score=76 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-20T00:25:44Z",
+      "level": "INFO",
+      "action": "REJECT[gate1_authority]",
+      "symbol": "不到100B不砸🔥🔥🔥",
+      "mint": "0xdc48dbe8308cfe237368d8040fff69b626fc872b",
+      "note": "score=67 | Contract not verified/open source"
+    },
+    {
+      "ts": "2026-12-20T00:25:39Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "WAVE",
+      "mint": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
+      "note": "score=72 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-20T00:24:43Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 94s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-20T00:24:43Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "INSTAR",
+      "mint": "0xabf83c070793a81862286972bc4e40bc973993a0",
+      "note": "score=68 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-20T00:22:58Z",
+      "level": "INFO",
+      "action": "REJECT[gate1_authority]",
+      "symbol": "Djungelsko",
+      "mint": "0x2ceee7e299064bb8524ce91322228869a81a7777",
+      "note": "score=61 | Contract not verified/open source"
+    },
+    {
+      "ts": "2026-12-20T00:22:42Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "TRUMP2028",
+      "mint": "0xcf9e784c6ce0d97742296715fdbabdec4def9526",
+      "note": "score=69 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-20T00:22:27Z",
+      "level": "INFO",
+      "action": "REJECT[gate1_authority]",
+      "symbol": "SMAR",
+      "mint": "0xed15266fee89b66d427149e70507022dc7bac371",
+      "note": "score=71 | Contract not verified/open source"
+    },
+    {
+      "ts": "2026-12-20T00:21:58Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "BOOBILLIONS",
+      "mint": "9ey1Gmz9391ptEEiBDLJCg5JAVjQZ1faAeYxusBwpump",
+      "note": "score=77 | Falling knife -8.00% vs signal price (limit >=-3.0%)"
+    },
     {
       "ts": "2026-12-20T00:21:01Z",
       "level": "WARN",
@@ -201,86 +281,6 @@
       "symbol": "不到100B不砸🔥🔥🔥",
       "mint": "0xc61e97d0567146728ffea276f841e70f480f1b3b",
       "note": "score=68 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-20T00:06:19Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "DECLAUDE",
-      "mint": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
-      "note": "P-0097 STOP_LOSS (-19.9%) | exit=$12.08 | total PnL=$-3.00 (-19.9%)"
-    },
-    {
-      "ts": "2026-12-20T00:06:08Z",
-      "level": "INFO",
-      "action": "LATENCY",
-      "symbol": "DECLAUDE",
-      "mint": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
-      "note": "P-0097 signal->fill 5265 ms (solana)"
-    },
-    {
-      "ts": "2026-12-20T00:06:08Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "DECLAUDE",
-      "mint": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
-      "note": "P-0097 $15.00 @ $0.00024313 | score=76 | no_history_halved_50pct | top10=25.68%"
-    },
-    {
-      "ts": "2026-12-20T00:04:32Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "REBOOT",
-      "mint": "0x9ec0c386358ca0ddb5ecf2407cb97debe44b7bbd",
-      "note": "score=68 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-20T00:03:47Z",
-      "level": "INFO",
-      "action": "LATENCY",
-      "symbol": "SANTABALLS",
-      "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
-      "note": "P-0096 signal->fill 5183 ms (solana)"
-    },
-    {
-      "ts": "2026-12-20T00:03:47Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "SANTABALLS",
-      "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
-      "note": "P-0096 $15.00 @ $0.00017493 | score=77 | no_history_halved_50pct | top10=4.15%"
-    },
-    {
-      "ts": "2026-12-20T00:02:45Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "FLOOR",
-      "mint": "0xf7d6c77b831a94fd950bfc5d2ec192bb8ccd7276",
-      "note": "score=73 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-20T00:02:45Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "SANTANA",
-      "mint": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-      "note": "P-0095 TP3 (+55.0%) | exit=$7.01 | total PnL=$+5.65 (+37.5%)"
-    },
-    {
-      "ts": "2026-12-20T00:02:44Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 575554, strategy=v2.3-2026-12-19-fast)"
-    },
-    {
-      "ts": "2026-12-20T00:02:40Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
     }
   ],
   "entries": [
