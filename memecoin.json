@@ -3,84 +3,84 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.3-2026-12-19-fast",
   "strategy_updated_at": "2026-12-19T10:48:46Z",
-  "updated_at": "2026-12-20T01:18:38Z",
+  "updated_at": "2026-12-20T01:27:54Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 27.69,
+  "uptime_hours": 27.85,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 696.7994,
-    "open_value_usd": 26.8605,
-    "equity_usd": 723.6599,
-    "realized_pnl_usd": -279.0726,
-    "unrealized_pnl_usd": 2.7325,
-    "total_pnl_usd": -276.3401,
-    "total_pnl_pct": -27.63
+    "cash_usd": 713.8661,
+    "open_value_usd": 9.4846,
+    "equity_usd": 723.3507,
+    "realized_pnl_usd": -277.0859,
+    "unrealized_pnl_usd": 0.4366,
+    "total_pnl_usd": -276.6493,
+    "total_pnl_pct": -27.66
   },
   "stats": {
-    "cycles": 3070,
+    "cycles": 3105,
     "trade_count": 100,
-    "open_count": 2,
-    "closed_count": 98,
-    "green_count": 27,
+    "open_count": 1,
+    "closed_count": 99,
+    "green_count": 28,
     "red_count": 71,
-    "win_rate_pct": 27.6,
-    "coins_scanned": 181472,
-    "coins_signaled": 541,
-    "coins_rejected": 464,
+    "win_rate_pct": 28.3,
+    "coins_scanned": 183616,
+    "coins_signaled": 544,
+    "coins_rejected": 467,
     "rejects_by_gate": {
       "gate1_authority": 18,
       "gate2_sell_sim": 120,
-      "gate3_liquidity": 118,
-      "gate4_holders": 108,
+      "gate3_liquidity": 119,
+      "gate4_holders": 110,
       "gate5_creator": 9,
       "gate6_chase_impact": 62,
       "gate7_freshness": 29
     },
     "chain_scanned": {
-      "solana": 100922,
-      "base": 10640,
-      "bsc": 15390
+      "solana": 102881,
+      "base": 10715,
+      "bsc": 15500
     },
     "chain_prefilter_pass": {
-      "bsc": 103,
-      "base": 106
+      "bsc": 104,
+      "base": 107
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.0,
-      "base": 0.0
+      "bsc": 0.44,
+      "base": 0.33
     },
     "cycle_sec_recent": [
-      4.38,
-      3.55,
-      4.35,
-      4.0,
-      3.9,
-      4.21,
-      3.66,
-      3.87,
-      3.68,
-      4.72,
-      3.94,
-      3.79,
-      4.25,
-      4.15,
-      3.85,
-      4.52,
-      4.1,
-      3.98,
-      4.37,
-      4.14,
+      3.86,
       4.03,
-      3.79,
-      4.23,
-      3.5,
-      3.59,
-      4.2,
-      4.02,
-      4.53,
       3.99,
-      3.83
+      3.89,
+      4.13,
+      3.49,
+      4.47,
+      5.0,
+      4.6,
+      4.51,
+      3.61,
+      4.0,
+      5.73,
+      3.77,
+      4.39,
+      4.55,
+      4.14,
+      14.56,
+      2.94,
+      2.65,
+      2.39,
+      2.61,
+      2.3,
+      2.48,
+      2.68,
+      2.61,
+      2.58,
+      2.68,
+      2.74,
+      2.83
     ],
     "latency_ms": [
       4114,
@@ -101,16 +101,16 @@
     ]
   },
   "signal_panel": {
-    "symbol": "SANTABALLS",
-    "score": 72,
+    "symbol": "SANTANA",
+    "score": 66,
     "dev_wallet": {
       "meter_pct": 72,
       "flat": true,
       "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 92,
-      "label": "Top-10: 3.7% (<28%)"
+      "meter_pct": 60,
+      "label": "Top-10: 18.0% (<28%)"
     },
     "insiders": {
       "meter_pct": 90,
@@ -123,26 +123,26 @@
     }
   },
   "lead_position": {
-    "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
-    "symbol": "SANTABALLS",
-    "name": "Santa Balls",
-    "pair_url": "https://dexscreener.com/solana/dr1mjlgqasc82nzniqttikfpgijeh4zlmquitie9qj6g",
-    "market_cap_usd": 244960.0,
-    "volume_h1_usd": 69520.51,
-    "liquidity_usd": 32476.18,
-    "holders": 4942,
-    "entry_price_usd": 0.0002226270585411764,
-    "last_price_usd": 0.00024273097616069584,
-    "pnl_usd": 1.3618,
-    "pnl_pct": 9.03,
+    "mint": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
+    "symbol": "SANTANA",
+    "name": "Santana",
+    "pair_url": "https://dexscreener.com/solana/dqxeds7yfclygblrmyygm3phlfb3r31ouc98rpalu27f",
+    "market_cap_usd": 187688.0,
+    "volume_h1_usd": 32048.34,
+    "liquidity_usd": 28269.2,
+    "holders": 5362,
+    "entry_price_usd": 0.000159758118125482,
+    "last_price_usd": 0.00016746697181650936,
+    "pnl_usd": 1.0472,
+    "pnl_pct": 4.83,
     "dev_flat": true,
-    "signal_score": 72,
-    "tp_stage": 0,
-    "stop_price_usd": 0.00018923299975999992,
+    "signal_score": 66,
+    "tp_stage": 1,
+    "stop_price_usd": 0.00016135569930673683,
     "chain": "solana",
     "chain_label": "SOL",
-    "explorer_url": "https://solscan.io/token/GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
-    "dexscreener_url": "https://dexscreener.com/solana/GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump"
+    "explorer_url": "https://solscan.io/token/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
+    "dexscreener_url": "https://dexscreener.com/solana/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump"
   },
   "open_positions": [
     {
@@ -152,53 +152,107 @@
       "name": "Santana",
       "pair_url": "https://dexscreener.com/solana/dqxeds7yfclygblrmyygm3phlfb3r31ouc98rpalu27f",
       "entry_usd": 15.08,
-      "current_value_usd": 10.4187,
+      "current_value_usd": 9.4846,
       "entry_price_usd": 0.000159758118125482,
-      "last_price_usd": 0.00018395938855395619,
+      "last_price_usd": 0.00016746697181650936,
       "stop_price_usd": 0.00016135569930673683,
-      "pnl_usd": 1.9813,
-      "pnl_pct": 15.15,
+      "pnl_usd": 1.0472,
+      "pnl_pct": 4.83,
       "tp_stage": 1,
       "signal_score": 66,
       "dev_flat": true,
       "top10_pct": 18.01,
-      "market_cap_usd": 195862.0,
-      "volume_h1_usd": 35384.14,
-      "liquidity_usd": 28903.12,
+      "market_cap_usd": 187688.0,
+      "volume_h1_usd": 32048.34,
+      "liquidity_usd": 28269.2,
       "holders": 5362,
       "chain": "solana",
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
       "dexscreener_url": "https://dexscreener.com/solana/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump"
-    },
-    {
-      "trade_id": "P-0100",
-      "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
-      "symbol": "SANTABALLS",
-      "name": "Santa Balls",
-      "pair_url": "https://dexscreener.com/solana/dr1mjlgqasc82nzniqttikfpgijeh4zlmquitie9qj6g",
-      "entry_usd": 15.08,
-      "current_value_usd": 16.4418,
-      "entry_price_usd": 0.0002226270585411764,
-      "last_price_usd": 0.00024273097616069584,
-      "stop_price_usd": 0.00018923299975999992,
-      "pnl_usd": 1.3618,
-      "pnl_pct": 9.03,
-      "tp_stage": 0,
-      "signal_score": 72,
-      "dev_flat": true,
-      "top10_pct": 3.74,
-      "market_cap_usd": 244960.0,
-      "volume_h1_usd": 69520.51,
-      "liquidity_usd": 32476.18,
-      "holders": 4942,
-      "chain": "solana",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
-      "dexscreener_url": "https://dexscreener.com/solana/GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump"
     }
   ],
   "recent_logs": [
+    {
+      "ts": "2026-12-20T01:26:50Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "喜羊羊",
+      "mint": "0x7b28b95096d27059230730caf1254df1b6de7777",
+      "note": "score=62 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-20T01:26:50Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "TRUMP",
+      "mint": "0xe8205abaf70bffd2fe32ddb75eba1dbe016aed47",
+      "note": "score=75 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-20T01:26:49Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 601690, strategy=v2.3-2026-12-19-fast)"
+    },
+    {
+      "ts": "2026-12-20T01:26:45Z",
+      "level": "INFO",
+      "action": "BOT_STOP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Bot stopped cleanly"
+    },
+    {
+      "ts": "2026-12-20T01:26:45Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 302s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-20T01:26:44Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "WAVE",
+      "mint": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
+      "note": "score=72 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-20T01:26:40Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "SANTABALLS",
+      "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
+      "note": "P-0100 TRAILING_STOP (+5.9%) | exit=$4.79 | total PnL=$+1.99 (+13.2%)"
+    },
+    {
+      "ts": "2026-12-20T01:21:16Z",
+      "level": "TP",
+      "action": "PARTIAL_TP2",
+      "symbol": "SANTABALLS",
+      "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
+      "note": "sold 50% for $5.51 (PnL +$0.99, +22.7%)"
+    },
+    {
+      "ts": "2026-12-20T01:19:44Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 60s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-20T01:19:43Z",
+      "level": "TP",
+      "action": "PARTIAL_TP1",
+      "symbol": "SANTABALLS",
+      "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
+      "note": "sold 40% for $6.76 (PnL +$0.73, +12.8%)"
+    },
     {
       "ts": "2026-12-20T01:13:48Z",
       "level": "INFO",
@@ -278,86 +332,6 @@
       "symbol": "WOTSPAD",
       "mint": "0x618fad2eb57217e1c48addcb333b6df3cb47f702",
       "note": "score=65 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-20T01:04:09Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "OS",
-      "mint": "42fEcC8RE3XeZTsm7LNxcqeNiaSffRbQfRt26FQ1pump",
-      "note": "P-0098 TRAILING_STOP (-4.3%) | exit=$8.66 | total PnL=$+0.21 (+1.4%)"
-    },
-    {
-      "ts": "2026-12-20T01:02:53Z",
-      "level": "INFO",
-      "action": "LATENCY",
-      "symbol": "SANTANA",
-      "mint": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-      "note": "P-0099 signal->fill 4525 ms (solana)"
-    },
-    {
-      "ts": "2026-12-20T01:02:53Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "SANTANA",
-      "mint": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-      "note": "P-0099 $15.00 @ $0.00015976 | score=66 | no_history_halved_50pct | top10=18.01%"
-    },
-    {
-      "ts": "2026-12-20T01:01:23Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "TWH",
-      "mint": "0x500ef186fb051ad441ec1f0d5bb6d1040c51ebf2",
-      "note": "score=67 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-20T01:01:23Z",
-      "level": "TP",
-      "action": "PARTIAL_TP1",
-      "symbol": "OS",
-      "mint": "42fEcC8RE3XeZTsm7LNxcqeNiaSffRbQfRt26FQ1pump",
-      "note": "sold 40% for $6.63 (PnL +$0.60, +10.6%)"
-    },
-    {
-      "ts": "2026-12-20T01:01:18Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 151s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-20T00:58:47Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 97s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-20T00:58:47Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "INSTAR",
-      "mint": "0x4578a0dde9d480fb3507316490d7bb8600cdaae3",
-      "note": "score=70 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-20T00:58:46Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "CLAUDIA",
-      "mint": "0xc57f90089fdebcdf664402e0f473b1b558f47107",
-      "note": "score=69 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-20T00:57:06Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "LIPREADER",
-      "mint": "FKk7SPEQcRK1tuyBJ61s7VimFxKBJjbL9mCNrYh5pump",
-      "note": "score=71 | Real top-10 holders = 28.68% (limit <28%)"
     }
   ],
   "entries": [
@@ -373,10 +347,12 @@
       "price_usd": 0.0002226270585411764,
       "signal_score": 72,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0,
+      "status": "WIN",
+      "pnl_usd": 1.9867,
+      "pnl_pct": 13.17,
       "signal_to_fill_ms": 4761,
+      "exit_reason": "TRAILING_STOP (+5.9%)",
+      "closed_at": "2026-12-20T01:26:40Z",
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
       "dexscreener_url": "https://dexscreener.com/solana/GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump"
