@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-20T21:09:41Z",
+  "updated_at": "2026-12-20T21:15:59Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 47.55,
+  "uptime_hours": 47.65,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,7 +18,7 @@
     "total_pnl_pct": -30.56
   },
   "stats": {
-    "cycles": 7001,
+    "cycles": 7059,
     "trade_count": 107,
     "open_count": 0,
     "closed_count": 107,
@@ -51,7 +51,10 @@
       "base": 0.0
     },
     "cycle_sec_recent": [
-      1.56,
+      0.0,
+      0.0,
+      0.0,
+      0.22,
       0.0,
       0.0,
       0.0,
@@ -59,9 +62,6 @@
       0.0,
       0.0,
       0.0,
-      0.01,
-      0.0,
-      0.01,
       0.0,
       0.0,
       0.0,
