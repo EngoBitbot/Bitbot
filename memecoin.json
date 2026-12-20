@@ -3,29 +3,29 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-20T22:11:14Z",
+  "updated_at": "2026-12-20T22:38:32Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 48.57,
+  "uptime_hours": 49.03,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 677.7852,
-    "open_value_usd": 23.1551,
-    "equity_usd": 700.9403,
-    "realized_pnl_usd": -302.1148,
-    "unrealized_pnl_usd": 3.0551,
-    "total_pnl_usd": -299.0597,
-    "total_pnl_pct": -29.91
+    "cash_usd": 706.8802,
+    "open_value_usd": 0,
+    "equity_usd": 706.8802,
+    "realized_pnl_usd": -293.1198,
+    "unrealized_pnl_usd": 0,
+    "total_pnl_usd": -293.1198,
+    "total_pnl_pct": -29.31
   },
   "stats": {
-    "cycles": 7276,
+    "cycles": 7376,
     "trade_count": 109,
-    "open_count": 1,
-    "closed_count": 108,
-    "green_count": 30,
+    "open_count": 0,
+    "closed_count": 109,
+    "green_count": 31,
     "red_count": 78,
-    "win_rate_pct": 27.8,
-    "coins_scanned": 445936,
+    "win_rate_pct": 28.4,
+    "coins_scanned": 452003,
     "coins_signaled": 794,
     "coins_rejected": 708,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 29
     },
     "chain_scanned": {
-      "solana": 312591,
-      "base": 31980,
-      "bsc": 46845
+      "solana": 317410,
+      "base": 32499,
+      "bsc": 47574
     },
     "chain_prefilter_pass": {
       "bsc": 225,
       "base": 209
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.32,
-      "base": 0.41
+      "bsc": 0.33,
+      "base": 0.33
     },
     "cycle_sec_recent": [
-      2.53,
-      2.4,
-      2.36,
-      2.52,
-      2.66,
-      2.71,
-      2.43,
-      2.69,
-      2.4,
-      2.62,
-      2.75,
-      2.47,
-      2.61,
-      2.09,
-      2.27,
-      2.09,
-      2.84,
-      2.39,
-      2.57,
-      2.44,
-      2.68,
-      1.29,
-      1.38,
+      1.49,
+      1.23,
+      1.18,
+      1.16,
       1.19,
-      1.21,
-      1.12,
-      1.2,
-      1.47,
-      1.2,
-      1.32
+      1.24,
+      1.17,
+      1.18,
+      1.1,
+      1.34,
+      1.02,
+      1.18,
+      1.5,
+      1.09,
+      1.14,
+      1.08,
+      1.13,
+      1.07,
+      1.39,
+      1.29,
+      1.13,
+      1.17,
+      1.22,
+      1.28,
+      1.51,
+      1.16,
+      1.19,
+      1.07,
+      1.08,
+      0.99
     ],
     "latency_ms": [
       4114,
@@ -110,9 +110,9 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 53,
-      "low_liq": 30281,
-      "chg_m5_band": 816,
-      "low_buy_ratio": 714,
+      "low_liq": 31883,
+      "chg_m5_band": 886,
+      "low_buy_ratio": 753,
       "low_mcap": 43,
       "chg_h1_band": 107,
       "parabolic_top": 43,
@@ -120,20 +120,20 @@
     }
   },
   "signal_panel": {
-    "symbol": "币安不打羊",
-    "score": 79,
+    "symbol": "Warte auf Signal",
+    "score": 0,
     "dev_wallet": {
-      "meter_pct": 10,
+      "meter_pct": 0,
       "flat": false,
-      "label": "Verkauft"
+      "label": "Keine offene Position"
     },
     "whales": {
-      "meter_pct": 88,
-      "label": "Top-10: 5.7% (<25%)"
+      "meter_pct": 0,
+      "label": "–"
     },
     "insiders": {
-      "meter_pct": 90,
-      "label": "Kein Cluster erkannt"
+      "meter_pct": 0,
+      "label": "–"
     },
     "kols": {
       "meter_pct": 15,
@@ -141,57 +141,57 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": {
-    "mint": "0xefd66675c3966b14534ad4608f14971a817d7777",
-    "symbol": "币安不打羊",
-    "name": "币安不打羊",
-    "pair_url": "https://dexscreener.com/bsc/0x4ca12fe83b1e987d0612ae67f9681a1ac7f5b903",
-    "market_cap_usd": 235114.0,
-    "volume_h1_usd": 513179.37,
-    "liquidity_usd": 100037.01,
-    "holders": 452,
-    "entry_price_usd": 0.00020209257409609352,
-    "last_price_usd": 0.00023280970195839086,
-    "pnl_usd": 3.0551,
-    "pnl_pct": 15.2,
-    "dev_flat": false,
-    "signal_score": 79,
-    "tp_stage": 0,
-    "stop_price_usd": 0.00017177868798167947,
-    "chain": "solana",
-    "chain_label": "SOL",
-    "explorer_url": "https://solscan.io/token/0xefd66675c3966b14534ad4608f14971a817d7777",
-    "dexscreener_url": "https://dexscreener.com/solana/0xefd66675c3966b14534ad4608f14971a817d7777"
-  },
-  "open_positions": [
-    {
-      "trade_id": "P-0109",
-      "mint": "0xefd66675c3966b14534ad4608f14971a817d7777",
-      "symbol": "币安不打羊",
-      "name": "币安不打羊",
-      "pair_url": "https://dexscreener.com/bsc/0x4ca12fe83b1e987d0612ae67f9681a1ac7f5b903",
-      "entry_usd": 20.1,
-      "current_value_usd": 23.1551,
-      "entry_price_usd": 0.00020209257409609352,
-      "last_price_usd": 0.00023280970195839086,
-      "stop_price_usd": 0.00017177868798167947,
-      "pnl_usd": 3.0551,
-      "pnl_pct": 15.2,
-      "tp_stage": 0,
-      "signal_score": 79,
-      "dev_flat": false,
-      "top10_pct": 5.65,
-      "market_cap_usd": 235114.0,
-      "volume_h1_usd": 513179.37,
-      "liquidity_usd": 100037.01,
-      "holders": 452,
-      "chain": "bsc",
-      "chain_label": "BSC",
-      "explorer_url": "https://bscscan.com/token/0xefd66675c3966b14534ad4608f14971a817d7777",
-      "dexscreener_url": "https://dexscreener.com/bsc/0xefd66675c3966b14534ad4608f14971a817d7777"
-    }
-  ],
+  "lead_position": null,
+  "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-20T22:36:16Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "币安不打羊",
+      "mint": "0xefd66675c3966b14534ad4608f14971a817d7777",
+      "note": "P-0109 TRAILING_STOP (+64.6%) | exit=$16.54 | total PnL=$+8.99 (+44.8%)"
+    },
+    {
+      "ts": "2026-12-20T22:33:30Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 333s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-20T22:27:57Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 93s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-20T22:24:13Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 617s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-20T22:13:56Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 93s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-20T22:11:39Z",
+      "level": "TP",
+      "action": "PARTIAL_TP1",
+      "symbol": "币安不打羊",
+      "mint": "0xefd66675c3966b14534ad4608f14971a817d7777",
+      "note": "sold 50% for $12.55 (PnL +$2.50, +25.4%)"
+    },
     {
       "ts": "2026-12-20T22:10:23Z",
       "level": "INFO",
@@ -303,54 +303,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 825s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-20T21:21:07Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 108s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-20T21:17:08Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 70s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-20T21:15:59Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 93s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-20T21:07:12Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "FROGBOY",
-      "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
-      "note": "P-0107 STOP_LOSS (-20.4%) | exit=$8.02 | total PnL=$-2.06 (-20.4%)"
-    },
-    {
-      "ts": "2026-12-20T21:07:12Z",
-      "level": "WARN",
-      "action": "LOSS_COOLDOWN",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "3 consecutive losses -> pausing new entries for 30m"
-    },
-    {
-      "ts": "2026-12-20T21:07:10Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 849343, strategy=v3-2026-12-20-asymmetric)"
     }
   ],
   "entries": [
@@ -366,10 +318,12 @@
       "price_usd": 0.00020209257409609352,
       "signal_score": 79,
       "gate5_note": "creator_ok",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0,
+      "status": "WIN",
+      "pnl_usd": 8.995,
+      "pnl_pct": 44.75,
       "signal_to_fill_ms": 444,
+      "exit_reason": "TRAILING_STOP (+64.6%)",
+      "closed_at": "2026-12-20T22:36:16Z",
       "chain_label": "BSC",
       "explorer_url": "https://bscscan.com/token/0xefd66675c3966b14534ad4608f14971a817d7777",
       "dexscreener_url": "https://dexscreener.com/bsc/0xefd66675c3966b14534ad4608f14971a817d7777"
