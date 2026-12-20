@@ -3,84 +3,84 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.3-2026-12-19-fast",
   "strategy_updated_at": "2026-12-19T10:48:46Z",
-  "updated_at": "2026-12-20T01:27:54Z",
+  "updated_at": "2026-12-20T01:42:43Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 27.85,
+  "uptime_hours": 28.1,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 713.8661,
-    "open_value_usd": 9.4846,
-    "equity_usd": 723.3507,
-    "realized_pnl_usd": -277.0859,
-    "unrealized_pnl_usd": 0.4366,
-    "total_pnl_usd": -276.6493,
-    "total_pnl_pct": -27.66
+    "cash_usd": 718.556,
+    "open_value_usd": 0,
+    "equity_usd": 718.556,
+    "realized_pnl_usd": -281.444,
+    "unrealized_pnl_usd": 0,
+    "total_pnl_usd": -281.444,
+    "total_pnl_pct": -28.14
   },
   "stats": {
-    "cycles": 3105,
+    "cycles": 3140,
     "trade_count": 100,
-    "open_count": 1,
-    "closed_count": 99,
+    "open_count": 0,
+    "closed_count": 100,
     "green_count": 28,
-    "red_count": 71,
-    "win_rate_pct": 28.3,
-    "coins_scanned": 183616,
-    "coins_signaled": 544,
-    "coins_rejected": 467,
+    "red_count": 72,
+    "win_rate_pct": 28.0,
+    "coins_scanned": 185991,
+    "coins_signaled": 548,
+    "coins_rejected": 471,
     "rejects_by_gate": {
       "gate1_authority": 18,
       "gate2_sell_sim": 120,
-      "gate3_liquidity": 119,
-      "gate4_holders": 110,
+      "gate3_liquidity": 121,
+      "gate4_holders": 112,
       "gate5_creator": 9,
       "gate6_chase_impact": 62,
       "gate7_freshness": 29
     },
     "chain_scanned": {
-      "solana": 102881,
-      "base": 10715,
-      "bsc": 15500
+      "solana": 104724,
+      "base": 10963,
+      "bsc": 15784
     },
     "chain_prefilter_pass": {
-      "bsc": 104,
-      "base": 107
+      "bsc": 106,
+      "base": 108
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.44,
-      "base": 0.33
+      "bsc": 0.35,
+      "base": 0.4
     },
     "cycle_sec_recent": [
-      3.86,
-      4.03,
-      3.99,
-      3.89,
-      4.13,
-      3.49,
-      4.47,
-      5.0,
-      4.6,
-      4.51,
-      3.61,
-      4.0,
-      5.73,
-      3.77,
-      4.39,
-      4.55,
-      4.14,
-      14.56,
-      2.94,
-      2.65,
+      2.89,
       2.39,
-      2.61,
-      2.3,
-      2.48,
-      2.68,
-      2.61,
-      2.58,
-      2.68,
-      2.74,
-      2.83
+      2.46,
+      2.73,
+      2.79,
+      94.92,
+      4.73,
+      1.31,
+      1.31,
+      1.28,
+      1.14,
+      1.12,
+      1.11,
+      1.21,
+      1.26,
+      1.52,
+      1.42,
+      1.05,
+      1.23,
+      1.09,
+      4.82,
+      1.34,
+      1.22,
+      1.13,
+      1.17,
+      1.08,
+      1.36,
+      1.17,
+      1.07,
+      1.3
     ],
     "latency_ms": [
       4114,
@@ -101,20 +101,20 @@
     ]
   },
   "signal_panel": {
-    "symbol": "SANTANA",
-    "score": 66,
+    "symbol": "Warte auf Signal",
+    "score": 0,
     "dev_wallet": {
-      "meter_pct": 72,
-      "flat": true,
-      "label": "0-Bag (kein Dump)"
+      "meter_pct": 0,
+      "flat": false,
+      "label": "Keine offene Position"
     },
     "whales": {
-      "meter_pct": 60,
-      "label": "Top-10: 18.0% (<28%)"
+      "meter_pct": 0,
+      "label": "–"
     },
     "insiders": {
-      "meter_pct": 90,
-      "label": "Kein Cluster erkannt"
+      "meter_pct": 0,
+      "label": "–"
     },
     "kols": {
       "meter_pct": 15,
@@ -122,57 +122,65 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": {
-    "mint": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-    "symbol": "SANTANA",
-    "name": "Santana",
-    "pair_url": "https://dexscreener.com/solana/dqxeds7yfclygblrmyygm3phlfb3r31ouc98rpalu27f",
-    "market_cap_usd": 187688.0,
-    "volume_h1_usd": 32048.34,
-    "liquidity_usd": 28269.2,
-    "holders": 5362,
-    "entry_price_usd": 0.000159758118125482,
-    "last_price_usd": 0.00016746697181650936,
-    "pnl_usd": 1.0472,
-    "pnl_pct": 4.83,
-    "dev_flat": true,
-    "signal_score": 66,
-    "tp_stage": 1,
-    "stop_price_usd": 0.00016135569930673683,
-    "chain": "solana",
-    "chain_label": "SOL",
-    "explorer_url": "https://solscan.io/token/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-    "dexscreener_url": "https://dexscreener.com/solana/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump"
-  },
-  "open_positions": [
-    {
-      "trade_id": "P-0099",
-      "mint": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-      "symbol": "SANTANA",
-      "name": "Santana",
-      "pair_url": "https://dexscreener.com/solana/dqxeds7yfclygblrmyygm3phlfb3r31ouc98rpalu27f",
-      "entry_usd": 15.08,
-      "current_value_usd": 9.4846,
-      "entry_price_usd": 0.000159758118125482,
-      "last_price_usd": 0.00016746697181650936,
-      "stop_price_usd": 0.00016135569930673683,
-      "pnl_usd": 1.0472,
-      "pnl_pct": 4.83,
-      "tp_stage": 1,
-      "signal_score": 66,
-      "dev_flat": true,
-      "top10_pct": 18.01,
-      "market_cap_usd": 187688.0,
-      "volume_h1_usd": 32048.34,
-      "liquidity_usd": 28269.2,
-      "holders": 5362,
-      "chain": "solana",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-      "dexscreener_url": "https://dexscreener.com/solana/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump"
-    }
-  ],
+  "lead_position": null,
+  "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-20T01:41:53Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "WAVE",
+      "mint": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
+      "note": "score=77 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-20T01:40:40Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "喜羊羊",
+      "mint": "0xc3dbced9b8584caae5001a936743fec32cfa7777",
+      "note": "score=70 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-20T01:40:39Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 619s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-20T01:40:36Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "SANTANA",
+      "mint": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
+      "note": "P-0099 TRAILING_STOP (-48.2%) | exit=$4.69 | total PnL=$-3.75 (-24.9%)"
+    },
+    {
+      "ts": "2026-12-20T01:30:19Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 97s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-20T01:30:18Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "Sable",
+      "mint": "0xb200000000000000000000abd712bf7c5b338a04",
+      "note": "score=81 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-20T01:30:18Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "领头羊",
+      "mint": "0x63029c72b5409348a33753d409f7571079837777",
+      "note": "score=68 | Only 0% of LP burned/locked (need >=80%)"
+    },
     {
       "ts": "2026-12-20T01:26:50Z",
       "level": "INFO",
@@ -276,62 +284,6 @@
       "symbol": "BOOBILLIONS",
       "mint": "9ey1Gmz9391ptEEiBDLJCg5JAVjQZ1faAeYxusBwpump",
       "note": "score=62 | Gate data stale (>10s): creator_history=764.0s"
-    },
-    {
-      "ts": "2026-12-20T01:11:20Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "Sable",
-      "mint": "0xb200000000000000000000abd712bf7c5b338a04",
-      "note": "score=85 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-20T01:10:24Z",
-      "level": "TP",
-      "action": "PARTIAL_TP1",
-      "symbol": "SANTANA",
-      "mint": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-      "note": "sold 40% for $6.64 (PnL +$0.61, +10.8%)"
-    },
-    {
-      "ts": "2026-12-20T01:07:44Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "币安人",
-      "mint": "0x25284f6f6c1b13c3ac1345373929475f551a7777",
-      "note": "score=56 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-20T01:04:25Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "AERO",
-      "mint": "0xb200000000000000000000507076ea1aefa90231",
-      "note": "score=69 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-20T01:04:25Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "Djungelsko",
-      "mint": "0x0c244f8e10744d4f5ceec70618fe74a239407777",
-      "note": "score=70 | Total holders 3 below floor (50)"
-    },
-    {
-      "ts": "2026-12-20T01:04:25Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "INSTAR",
-      "mint": "0x4bfab17e794ef60c004fd5b637503c08474a4d6a",
-      "note": "score=68 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-20T01:04:25Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "WOTSPAD",
-      "mint": "0x618fad2eb57217e1c48addcb333b6df3cb47f702",
-      "note": "score=65 | GoPlus: buy/sell tax unknown (no trade simulation)"
     }
   ],
   "entries": [
@@ -369,10 +321,12 @@
       "price_usd": 0.000159758118125482,
       "signal_score": 66,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0,
+      "status": "LOSS",
+      "pnl_usd": -3.7475,
+      "pnl_pct": -24.85,
       "signal_to_fill_ms": 4525,
+      "exit_reason": "TRAILING_STOP (-48.2%)",
+      "closed_at": "2026-12-20T01:40:36Z",
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
       "dexscreener_url": "https://dexscreener.com/solana/EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump"
