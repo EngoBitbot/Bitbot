@@ -48,6 +48,7 @@ table{width:100%;border-collapse:collapse;font-size:11px}th{color:var(--mut);fon
 <div class="card"><div class="ct"><span>Signal-Gruppen</span><span id="sigsym"></span></div><div id="groups"></div>
 <div class="ct" style="margin-top:12px"><span>Warum rausgeworfen</span></div><div id="gates"></div></div>
 <div class="card lp"><div class="ct"><span>Aktuelle Position</span></div><div id="lp"></div></div>
+<div class="card"><div class="ct"><span>Kurs-Chart · offener Trade</span><span id="chsym"></span></div><div id="charts"></div></div>
 </div>
 <div class="grid">
 <div class="card"><div class="ct"><span>Bot · Live-Log</span><span class="pos">● live</span></div><div class="log"><div class="in" id="log"></div></div></div>
@@ -57,6 +58,17 @@ table{width:100%;border-collapse:collapse;font-size:11px}th{color:var(--mut);fon
 <p class="sub" style="text-align:center;margin:16px 0">Alle Zahlen kommen live aus dem Bot (memecoin.json) · aktualisiert jede Minute · nur Spielgeld</p>
 </div>
 <script>
+
+var chartKey=null;
+function pr(v){var n=Number(v);if(!n)return'–';return n<0.0001?n.toExponential(3).replace('e','e'):n.toLocaleString('de-DE',{maximumSignificantDigits:5})+' $'}
+function chUrl(p){var u=String(p.pair_url||p.dexscreener_url||'');var m=u.match(/dexscreener\.com\/([a-z]+)\/([A-Za-z0-9]+)/);var c=m?m[1]:(p.chain||'solana'),a=m?m[2]:p.mint;return {embed:'https://dexscreener.com/'+c+'/'+a+'?embed=1&theme=dark&trades=0&info=0',open:'https://dexscreener.com/'+c+'/'+a}}
+function renderCharts(d){var op=d.open_positions||[];var key=op.map(function(p){return p.trade_id+':'+p.mint}).join('|');var box=$('charts');
+if(key!==chartKey){chartKey=key;
+if(!op.length){var e=(d.entries||[])[0];box.innerHTML='<div class="na" style="padding:10px 0">Gerade kein offener Trade – der Chart erscheint automatisch beim nächsten Kauf.</div>'+(e?'<div class="na"><a href="'+esc(chUrl(e).open)+'" target="_blank" rel="noopener">Letzter Trade: '+esc(e.symbol)+' auf DexScreener ansehen ↗</a></div>':'');}
+else box.innerHTML=op.map(function(p,i){var u=chUrl(p);return '<div style="margin-bottom:14px"><div class="sym" style="font-size:15px">'+cb(p)+esc(p.symbol)+'</div><div style="position:relative;width:100%;height:360px;border-radius:10px;overflow:hidden;background:#111;margin:6px 0"><iframe src="'+esc(u.embed)+'" style="width:100%;height:100%;border:0" loading="lazy" title="Kurs-Chart"></iframe></div><div id="chi'+i+'"></div><div class="na"><a href="'+esc(u.open)+'" target="_blank" rel="noopener">Auf DexScreener öffnen ↗</a></div></div>'}).join('');}
+$('chsym').textContent=op.length?op.length+' offen':'';
+op.forEach(function(p,i){var el=$('chi'+i);if(!el)return;var ep=Number(p.entry_price_usd)||0,pn=Number(p.pnl_usd)||0,pc=Number(p.pnl_pct)||0;var st=Number(p.stop_price_usd)||ep*0.85;
+el.innerHTML='<div class="kv">Kaufpreis<b>'+pr(ep)+'</b></div><div class="kv">Preis jetzt<b>'+pr(p.last_price_usd)+'</b></div><div class="kv">Stop (−15 %)<b class="neg">'+pr(st)+'</b></div><div class="kv">Ziele +10/+25/+40 %<b class="pos">'+pr(ep*1.1)+' · '+pr(ep*1.25)+' · '+pr(ep*1.4)+'</b></div><div class="kv">Gewinn/Verlust<b class="'+(pn>=0?'pos':'neg')+'">'+usd(pn,1)+' ('+(pc>=0?'+':'−')+Math.abs(pc).toFixed(1).replace('.',',')+' %)</b></div>'})}
 var D=null,shown=0,ringCoins=[];
 function $(i){return document.getElementById(i)}
 function usd(v,s){var n=Number(v)||0;var t=Math.abs(n).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' $';return (s?(n>=0?'+':'−'):(n<0?'−':''))+t}
@@ -64,7 +76,7 @@ function tm(s){if(!s)return'–';var d=new Date(s);return d.toLocaleTimeString('
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function countTo(target){var from=shown,t0=performance.now();function f(t){var k=Math.min(1,(t-t0)/1200);k=1-Math.pow(1-k,3);var v=from+(target-from)*k;$('eq').textContent=usd(v);if(k<1)requestAnimationFrame(f);else shown=target}requestAnimationFrame(f)}
 function bar(name,val,pct,col,note){return '<div class="bar"><div class="t"><span>▬ '+esc(name)+'</span><i>'+esc(val)+'</i></div><div class="track"><div class="fill" style="width:'+Math.max(0,Math.min(100,pct))+'%;background:'+col+'"></div></div>'+(note?'<div class="na">'+esc(note)+'</div>':'')+'</div>'}
-function render(d){D=d;var w=d.wallet||{},s=d.stats||{};
+function render(d){D=d;try{renderCharts(d)}catch(e){console.error(e)}var w=d.wallet||{},s=d.stats||{};
 $('badge').textContent='🧪 Nur Spielgeld · kein echtes Geld'+(d.paper_only===false?' (?)':'');
 countTo(Number(w.equity_usd)||0);
 var p=Number(w.total_pnl_usd)||0;$('pnl').textContent=usd(p,1)+' ('+(p>=0?'+':'−')+String(Math.abs(w.total_pnl_pct)).replace('.',',')+' %)';$('pnl').className=p>=0?'pos':'neg';
