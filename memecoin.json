@@ -3,7 +3,7 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.3-2026-12-19-fast",
   "strategy_updated_at": "2026-12-19T10:48:46Z",
-  "updated_at": "2026-12-20T08:46:25Z",
+  "updated_at": "2026-12-20T08:46:30Z",
   "started_at": "2026-12-18T21:36:57Z",
   "uptime_hours": 35.16,
   "bot_status": "running",
@@ -18,14 +18,14 @@
     "total_pnl_pct": -29.38
   },
   "stats": {
-    "cycles": 4507,
+    "cycles": 4508,
     "trade_count": 104,
     "open_count": 0,
     "closed_count": 104,
     "green_count": 29,
     "red_count": 75,
     "win_rate_pct": 27.9,
-    "coins_scanned": 274020,
+    "coins_scanned": 274109,
     "coins_signaled": 723,
     "coins_rejected": 642,
     "rejects_by_gate": {
@@ -38,20 +38,19 @@
       "gate7_freshness": 29
     },
     "chain_scanned": {
-      "solana": 175688,
-      "base": 18209,
-      "bsc": 25603
+      "solana": 175740,
+      "base": 18223,
+      "bsc": 25626
     },
     "chain_prefilter_pass": {
       "bsc": 184,
       "base": 188
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.41,
-      "base": 0.35
+      "bsc": 0.34,
+      "base": 0.34
     },
     "cycle_sec_recent": [
-      1.16,
       1.05,
       1.44,
       1.14,
@@ -80,7 +79,8 @@
       1.01,
       1.19,
       1.27,
-      1.59
+      1.59,
+      1.1
     ],
     "latency_ms": [
       4114,
