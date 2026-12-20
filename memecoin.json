@@ -3,7 +3,7 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-20T19:44:00Z",
+  "updated_at": "2026-12-20T19:44:06Z",
   "started_at": "2026-12-18T21:36:57Z",
   "uptime_hours": 46.12,
   "bot_status": "running",
@@ -18,14 +18,14 @@
     "total_pnl_pct": -30.35
   },
   "stats": {
-    "cycles": 6681,
+    "cycles": 6682,
     "trade_count": 106,
     "open_count": 0,
     "closed_count": 106,
     "green_count": 29,
     "red_count": 77,
     "win_rate_pct": 27.4,
-    "coins_scanned": 416752,
+    "coins_scanned": 416812,
     "coins_signaled": 787,
     "coins_rejected": 704,
     "rejects_by_gate": {
@@ -38,7 +38,7 @@
       "gate7_freshness": 29
     },
     "chain_scanned": {
-      "solana": 289188,
+      "solana": 289248,
       "base": 29662,
       "bsc": 43382
     },
@@ -51,7 +51,6 @@
       "base": 0.46
     },
     "cycle_sec_recent": [
-      1.17,
       1.24,
       1.3,
       0.98,
@@ -80,7 +79,8 @@
       1.09,
       1.1,
       1.24,
-      1.12
+      1.12,
+      1.23
     ],
     "latency_ms": [
       4114,
@@ -107,8 +107,8 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 53,
-      "low_liq": 24060,
-      "chg_m5_band": 592,
+      "low_liq": 24077,
+      "chg_m5_band": 593,
       "low_buy_ratio": 593,
       "low_mcap": 43,
       "chg_h1_band": 59,
