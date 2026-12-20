@@ -3,84 +3,84 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v2.3-2026-12-19-fast",
   "strategy_updated_at": "2026-12-19T10:48:46Z",
-  "updated_at": "2026-12-20T01:42:43Z",
+  "updated_at": "2026-12-20T02:04:50Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 28.1,
+  "uptime_hours": 28.46,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 718.556,
+    "cash_usd": 713.7618,
     "open_value_usd": 0,
-    "equity_usd": 718.556,
-    "realized_pnl_usd": -281.444,
+    "equity_usd": 713.7618,
+    "realized_pnl_usd": -286.2382,
     "unrealized_pnl_usd": 0,
-    "total_pnl_usd": -281.444,
-    "total_pnl_pct": -28.14
+    "total_pnl_usd": -286.2382,
+    "total_pnl_pct": -28.62
   },
   "stats": {
-    "cycles": 3140,
-    "trade_count": 100,
+    "cycles": 3244,
+    "trade_count": 101,
     "open_count": 0,
-    "closed_count": 100,
+    "closed_count": 101,
     "green_count": 28,
-    "red_count": 72,
-    "win_rate_pct": 28.0,
-    "coins_scanned": 185991,
-    "coins_signaled": 548,
-    "coins_rejected": 471,
+    "red_count": 73,
+    "win_rate_pct": 27.7,
+    "coins_scanned": 192946,
+    "coins_signaled": 569,
+    "coins_rejected": 491,
     "rejects_by_gate": {
       "gate1_authority": 18,
-      "gate2_sell_sim": 120,
-      "gate3_liquidity": 121,
-      "gate4_holders": 112,
+      "gate2_sell_sim": 127,
+      "gate3_liquidity": 123,
+      "gate4_holders": 120,
       "gate5_creator": 9,
-      "gate6_chase_impact": 62,
+      "gate6_chase_impact": 65,
       "gate7_freshness": 29
     },
     "chain_scanned": {
-      "solana": 104724,
-      "base": 10963,
-      "bsc": 15784
+      "solana": 110133,
+      "base": 11659,
+      "bsc": 16634
     },
     "chain_prefilter_pass": {
-      "bsc": 106,
-      "base": 108
+      "bsc": 115,
+      "base": 116
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.35,
-      "base": 0.4
+      "bsc": 0.87,
+      "base": 0.52
     },
     "cycle_sec_recent": [
-      2.89,
-      2.39,
-      2.46,
-      2.73,
-      2.79,
-      94.92,
-      4.73,
+      1.07,
+      1.11,
+      1.2,
+      1.13,
+      1.02,
+      1.4,
+      1.51,
+      1.0,
       1.31,
-      1.31,
-      1.28,
+      1.35,
+      1.16,
+      1.07,
+      1.29,
+      1.09,
+      1.27,
+      1.63,
+      1.36,
       1.14,
-      1.12,
+      1.38,
+      1.16,
+      1.37,
       1.11,
       1.21,
-      1.26,
-      1.52,
-      1.42,
-      1.05,
-      1.23,
-      1.09,
-      4.82,
-      1.34,
-      1.22,
-      1.13,
-      1.17,
-      1.08,
-      1.36,
-      1.17,
-      1.07,
-      1.3
+      1.15,
+      1.33,
+      6.54,
+      1.32,
+      1.4,
+      1.0,
+      90.84
     ],
     "latency_ms": [
       4114,
@@ -97,7 +97,8 @@
       5265,
       4534,
       4525,
-      4761
+      4761,
+      4617
     ]
   },
   "signal_panel": {
@@ -126,7 +127,87 @@
   "open_positions": [],
   "recent_logs": [
     {
-      "ts": "2026-12-20T01:41:53Z",
+      "ts": "2026-12-20T02:04:47Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "蚂蚁帝国🔥",
+      "mint": "0x5b68d0362dd81a22209ea996d6d7f9e2f4ce251e",
+      "note": "score=67 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-20T02:04:47Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 95s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-20T02:03:16Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "DARKELON",
+      "mint": "0x31404704013e1a8c7d998e70c4191bbaf8c84720",
+      "note": "score=68 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-20T02:02:57Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "Imagine",
+      "mint": "7e2mR8Y6V2h1JY7711BbjAQ2ccgUxY1M8Stn4ygKpump",
+      "note": "score=56 | Chased +15.37% vs signal price (limit <=+8.0%)"
+    },
+    {
+      "ts": "2026-12-20T02:02:29Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "法华经",
+      "mint": "0x55de5eef7e437d41c2c115ec0bcb96b4a9787777",
+      "note": "score=71 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-20T02:01:44Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "LOLCOIN",
+      "mint": "0x27f0e2098ece3959f2365ed2e06c628144e2dc6a",
+      "note": "score=56 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-20T02:01:14Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 90s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-20T02:01:13Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "羊财神",
+      "mint": "0x02e6f1c86a6c5ab61e75540bf14b4b18eb8d7777",
+      "note": "score=55 | Total holders 0 below floor (50)"
+    },
+    {
+      "ts": "2026-12-20T01:58:47Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "LOLCOIN",
+      "mint": "0x651977efca4fb284d336ca4b830036369f0b178d",
+      "note": "score=69 | GoPlus: buy/sell tax unknown (no trade simulation)"
+    },
+    {
+      "ts": "2026-12-20T01:58:47Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "LIPREADER",
+      "mint": "FKk7SPEQcRK1tuyBJ61s7VimFxKBJjbL9mCNrYh5pump",
+      "note": "P-0101 STOP_LOSS (-31.8%) | exit=$10.29 | total PnL=$-4.79 (-31.8%)"
+    },
+    {
+      "ts": "2026-12-20T01:57:24Z",
       "level": "INFO",
       "action": "REJECT[gate3_liquidity]",
       "symbol": "WAVE",
@@ -134,159 +215,101 @@
       "note": "score=77 | No verified burned/locked (>=30d) LP found"
     },
     {
-      "ts": "2026-12-20T01:40:40Z",
+      "ts": "2026-12-20T01:57:15Z",
       "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "喜羊羊",
-      "mint": "0xc3dbced9b8584caae5001a936743fec32cfa7777",
-      "note": "score=70 | Total holders 0 below floor (50)"
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "LOLCOIN",
+      "mint": "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH",
+      "note": "score=66 | Chased +11.81% vs signal price (limit <=+8.0%)"
     },
     {
-      "ts": "2026-12-20T01:40:39Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 619s gap (process frozen or blocked)"
+      "ts": "2026-12-20T01:56:43Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "LOLCOIN",
+      "mint": "0x77eff13c21ff2319f8d9159677afa74caed89137",
+      "note": "score=68 | GoPlus: buy/sell tax unknown (no trade simulation)"
     },
     {
-      "ts": "2026-12-20T01:40:36Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "SANTANA",
-      "mint": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-      "note": "P-0099 TRAILING_STOP (-48.2%) | exit=$4.69 | total PnL=$-3.75 (-24.9%)"
+      "ts": "2026-12-20T01:56:43Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "DARKELON",
+      "mint": "0xce20476961fd23206b4a1293a8f3511f3e341c16",
+      "note": "score=70 | GoPlus: buy/sell tax unknown (no trade simulation)"
     },
     {
-      "ts": "2026-12-20T01:30:19Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 97s gap (process frozen or blocked)"
+      "ts": "2026-12-20T01:55:41Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "LIANG",
+      "mint": "0x184b90633ca77d757ec3f9f8998c8507518a8540",
+      "note": "score=69 | GoPlus: buy/sell tax unknown (no trade simulation)"
     },
     {
-      "ts": "2026-12-20T01:30:18Z",
+      "ts": "2026-12-20T01:54:39Z",
+      "level": "INFO",
+      "action": "REJECT[gate2_sell_sim]",
+      "symbol": "🐶SUPE",
+      "mint": "0x4dff25f7051ee80a3069fd90bb23c44de2139104",
+      "note": "score=64 | Owner can modify tax/blacklist"
+    },
+    {
+      "ts": "2026-12-20T01:53:29Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "COIL",
+      "mint": "BuBCt27MhC4LjF5Xdzp3juvfu6Qa3tVAxpSz8vEYCoiL",
+      "note": "score=58 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-20T01:53:23Z",
       "level": "INFO",
       "action": "REJECT[gate4_holders]",
       "symbol": "Sable",
       "mint": "0xb200000000000000000000abd712bf7c5b338a04",
-      "note": "score=81 | Total holders 0 below floor (50)"
+      "note": "score=82 | Total holders 0 below floor (50)"
     },
     {
-      "ts": "2026-12-20T01:30:18Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "领头羊",
-      "mint": "0x63029c72b5409348a33753d409f7571079837777",
-      "note": "score=68 | Only 0% of LP burned/locked (need >=80%)"
-    },
-    {
-      "ts": "2026-12-20T01:26:50Z",
+      "ts": "2026-12-20T01:53:07Z",
       "level": "INFO",
       "action": "REJECT[gate4_holders]",
-      "symbol": "喜羊羊",
-      "mint": "0x7b28b95096d27059230730caf1254df1b6de7777",
-      "note": "score=62 | Total holders 0 below floor (50)"
+      "symbol": "祥绵绵",
+      "mint": "0xdc80ba90499ded431de532ef34a1ed8f00d17777",
+      "note": "score=64 | Total holders 0 below floor (50)"
     },
     {
-      "ts": "2026-12-20T01:26:50Z",
+      "ts": "2026-12-20T01:52:53Z",
       "level": "INFO",
       "action": "REJECT[gate4_holders]",
-      "symbol": "TRUMP",
-      "mint": "0xe8205abaf70bffd2fe32ddb75eba1dbe016aed47",
-      "note": "score=75 | Total holders 0 below floor (50)"
-    },
-    {
-      "ts": "2026-12-20T01:26:49Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 601690, strategy=v2.3-2026-12-19-fast)"
-    },
-    {
-      "ts": "2026-12-20T01:26:45Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
-    },
-    {
-      "ts": "2026-12-20T01:26:45Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 302s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-20T01:26:44Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "WAVE",
-      "mint": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
-      "note": "score=72 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-20T01:26:40Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "SANTABALLS",
-      "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
-      "note": "P-0100 TRAILING_STOP (+5.9%) | exit=$4.79 | total PnL=$+1.99 (+13.2%)"
-    },
-    {
-      "ts": "2026-12-20T01:21:16Z",
-      "level": "TP",
-      "action": "PARTIAL_TP2",
-      "symbol": "SANTABALLS",
-      "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
-      "note": "sold 50% for $5.51 (PnL +$0.99, +22.7%)"
-    },
-    {
-      "ts": "2026-12-20T01:19:44Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 60s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-20T01:19:43Z",
-      "level": "TP",
-      "action": "PARTIAL_TP1",
-      "symbol": "SANTABALLS",
-      "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
-      "note": "sold 40% for $6.76 (PnL +$0.73, +12.8%)"
-    },
-    {
-      "ts": "2026-12-20T01:13:48Z",
-      "level": "INFO",
-      "action": "LATENCY",
-      "symbol": "SANTABALLS",
-      "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
-      "note": "P-0100 signal->fill 4761 ms (solana)"
-    },
-    {
-      "ts": "2026-12-20T01:13:48Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "SANTABALLS",
-      "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
-      "note": "P-0100 $15.00 @ $0.00022263 | score=72 | no_history_halved_50pct | top10=3.74%"
-    },
-    {
-      "ts": "2026-12-20T01:11:48Z",
-      "level": "INFO",
-      "action": "REJECT[gate7_freshness]",
-      "symbol": "BOOBILLIONS",
-      "mint": "9ey1Gmz9391ptEEiBDLJCg5JAVjQZ1faAeYxusBwpump",
-      "note": "score=62 | Gate data stale (>10s): creator_history=764.0s"
+      "symbol": "RUNE",
+      "mint": "0x6f8f94abb281f552b2d683da707ed000598f5570",
+      "note": "score=70 | Total holders 0 below floor (50)"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0101",
+      "strategy_version": "v2.3-2026-12-19-fast",
+      "chain": "solana",
+      "ts": "2026-12-20T01:52:45Z",
+      "mint": "FKk7SPEQcRK1tuyBJ61s7VimFxKBJjbL9mCNrYh5pump",
+      "symbol": "LIPREADER",
+      "action": "BUY",
+      "usd": 15.08,
+      "price_usd": 1.94112673003763e-05,
+      "signal_score": 63,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "LOSS",
+      "pnl_usd": -4.7942,
+      "pnl_pct": -31.79,
+      "signal_to_fill_ms": 4617,
+      "exit_reason": "STOP_LOSS (-31.8%)",
+      "closed_at": "2026-12-20T01:58:47Z",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/FKk7SPEQcRK1tuyBJ61s7VimFxKBJjbL9mCNrYh5pump",
+      "dexscreener_url": "https://dexscreener.com/solana/FKk7SPEQcRK1tuyBJ61s7VimFxKBJjbL9mCNrYh5pump"
+    },
     {
       "trade_id": "P-0100",
       "strategy_version": "v2.3-2026-12-19-fast",
@@ -898,26 +921,6 @@
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR",
       "dexscreener_url": "https://dexscreener.com/solana/EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR"
-    },
-    {
-      "trade_id": "P-0071",
-      "ts": "2026-12-19T04:19:52Z",
-      "mint": "7k6pbdm1Pe9GmisQehxit8GsUPcbKHXZ1cp9UsWNpump",
-      "symbol": "CHRISTMAS",
-      "action": "BUY",
-      "usd": 25.0,
-      "price_usd": 4.10356096254815e-06,
-      "signal_score": 55,
-      "gate5_note": "no_history_halved_50pct",
-      "status": "LOSS",
-      "pnl_usd": -13.2252,
-      "pnl_pct": -52.9,
-      "exit_reason": "STOP_LOSS (-52.9%)",
-      "closed_at": "2026-12-19T04:20:33Z",
-      "chain": "solana",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/7k6pbdm1Pe9GmisQehxit8GsUPcbKHXZ1cp9UsWNpump",
-      "dexscreener_url": "https://dexscreener.com/solana/7k6pbdm1Pe9GmisQehxit8GsUPcbKHXZ1cp9UsWNpump"
     }
   ],
   "audit": {
@@ -1040,6 +1043,15 @@
         "max_price_usd": 5.181e-05
       },
       {
+        "mint": "DuJdYMkneJ96JMbau2nu6hpKGJmfiYg7TUcSrxE7P9FX",
+        "symbol": "GORP",
+        "max_mult": 3.87,
+        "gate_failed": "gate3_liquidity",
+        "reason": "No verified burned/locked (>=30d) LP found",
+        "signal_price_usd": 1.3e-05,
+        "max_price_usd": 5.028e-05
+      },
+      {
         "mint": "HVQeM1EvZsEMECWDAYDi8NQmiMxtBJvHyCF1nwXax1UM",
         "symbol": "ESP",
         "max_mult": 3.62,
@@ -1047,15 +1059,6 @@
         "reason": "No verified burned/locked (>=30d) LP found",
         "signal_price_usd": 1.046e-05,
         "max_price_usd": 3.781e-05
-      },
-      {
-        "mint": "HV3ZoZCH3o4jKXUQApwX2toCMJ4X6mph7WVejoRpFztz",
-        "symbol": "VECTORX",
-        "max_mult": 3.59,
-        "gate_failed": "gate3_liquidity",
-        "reason": "No verified burned/locked (>=30d) LP found",
-        "signal_price_usd": 7.965e-06,
-        "max_price_usd": 2.861e-05
       }
     ],
     "passed_then_rugged": [
