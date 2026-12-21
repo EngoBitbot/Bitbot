@@ -3,31 +3,31 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-21T20:57:50Z",
+  "updated_at": "2026-12-21T21:13:36Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 71.35,
+  "uptime_hours": 71.61,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 688.8152,
-    "open_value_usd": 8.8871,
-    "equity_usd": 697.7023,
-    "realized_pnl_usd": -301.1048,
-    "unrealized_pnl_usd": -1.1929,
-    "total_pnl_usd": -302.2977,
-    "total_pnl_pct": -30.23
+    "cash_usd": 702.4029,
+    "open_value_usd": 0,
+    "equity_usd": 702.4029,
+    "realized_pnl_usd": -297.5971,
+    "unrealized_pnl_usd": 0,
+    "total_pnl_usd": -297.5971,
+    "total_pnl_pct": -29.76
   },
   "stats": {
-    "cycles": 12474,
+    "cycles": 12505,
     "trade_count": 115,
-    "open_count": 1,
-    "closed_count": 114,
-    "green_count": 32,
+    "open_count": 0,
+    "closed_count": 115,
+    "green_count": 33,
     "red_count": 82,
-    "win_rate_pct": 28.1,
-    "coins_scanned": 772197,
-    "coins_signaled": 838,
-    "coins_rejected": 747,
+    "win_rate_pct": 28.7,
+    "coins_scanned": 774257,
+    "coins_signaled": 839,
+    "coins_rejected": 748,
     "rejects_by_gate": {
       "gate1_authority": 29,
       "gate2_sell_sim": 214,
@@ -35,52 +35,52 @@
       "gate4_holders": 218,
       "gate5_creator": 14,
       "gate6_chase_impact": 100,
-      "gate7_freshness": 31
+      "gate7_freshness": 32
     },
     "chain_scanned": {
-      "solana": 571702,
-      "base": 59112,
-      "bsc": 86863
+      "solana": 573290,
+      "base": 59331,
+      "bsc": 87116
     },
     "chain_prefilter_pass": {
       "bsc": 229,
       "base": 210
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.47,
-      "base": 0.35
+      "bsc": 0.41,
+      "base": 0.33
     },
     "cycle_sec_recent": [
-      1.49,
-      1.58,
-      1.56,
-      1.54,
-      1.31,
-      1.46,
-      1.45,
-      3.11,
-      1.73,
-      1.42,
-      1.4,
-      1.56,
-      1.7,
-      1.37,
-      1.39,
       1.55,
-      1.69,
-      1.53,
-      1.76,
-      1.45,
-      1.63,
-      1.41,
-      1.62,
-      1.37,
-      1.48,
-      1.72,
       1.36,
+      1.52,
+      1.77,
+      2.47,
+      1.7,
       1.55,
-      1.3,
-      1.6
+      1.26,
+      1.41,
+      1.56,
+      1.46,
+      1.83,
+      1.17,
+      1.05,
+      0.86,
+      1.24,
+      1.04,
+      1.27,
+      2.46,
+      1.16,
+      1.19,
+      1.23,
+      1.11,
+      1.27,
+      1.2,
+      1.02,
+      1.23,
+      1.17,
+      1.39,
+      1.15
     ],
     "latency_ms": [
       4114,
@@ -116,30 +116,30 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 3712,
-      "low_liq": 94765,
-      "chg_m5_band": 4262,
-      "low_buy_ratio": 1768,
-      "low_mcap": 400,
-      "chg_h1_band": 938,
+      "low_liq": 95320,
+      "chg_m5_band": 4312,
+      "low_buy_ratio": 1774,
+      "low_mcap": 401,
+      "chg_h1_band": 942,
       "parabolic_top": 98,
-      "low_m5_vol": 698
+      "low_m5_vol": 725
     }
   },
   "signal_panel": {
-    "symbol": "Cheesemas",
-    "score": 77,
+    "symbol": "Warte auf Signal",
+    "score": 0,
     "dev_wallet": {
-      "meter_pct": 72,
-      "flat": true,
-      "label": "0-Bag (kein Dump)"
+      "meter_pct": 0,
+      "flat": false,
+      "label": "Keine offene Position"
     },
     "whales": {
-      "meter_pct": 70,
-      "label": "Top-10: 13.8% (<25%)"
+      "meter_pct": 0,
+      "label": "–"
     },
     "insiders": {
-      "meter_pct": 90,
-      "label": "Kein Cluster erkannt"
+      "meter_pct": 0,
+      "label": "–"
     },
     "kols": {
       "meter_pct": 15,
@@ -147,57 +147,49 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": {
-    "mint": "FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
-    "symbol": "Cheesemas",
-    "name": "Cheesemas",
-    "pair_url": "https://dexscreener.com/solana/as8duz7azjg3jtkzradlxmudrwchcex2ynsawvz59xkp",
-    "market_cap_usd": 304735.0,
-    "volume_h1_usd": 218000.62,
-    "liquidity_usd": 35007.42,
-    "holders": 4027,
-    "entry_price_usd": 0.00033466860434587054,
-    "last_price_usd": 0.00029506316953325167,
-    "pnl_usd": -1.1929,
-    "pnl_pct": -11.83,
-    "dev_flat": true,
-    "signal_score": 77,
-    "tp_stage": 0,
-    "stop_price_usd": 0.00028446831369398996,
-    "chain": "solana",
-    "chain_label": "SOL",
-    "explorer_url": "https://solscan.io/token/FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
-    "dexscreener_url": "https://dexscreener.com/solana/FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump"
-  },
-  "open_positions": [
-    {
-      "trade_id": "P-0115",
-      "mint": "FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
-      "symbol": "Cheesemas",
-      "name": "Cheesemas",
-      "pair_url": "https://dexscreener.com/solana/as8duz7azjg3jtkzradlxmudrwchcex2ynsawvz59xkp",
-      "entry_usd": 10.08,
-      "current_value_usd": 8.8871,
-      "entry_price_usd": 0.00033466860434587054,
-      "last_price_usd": 0.00029506316953325167,
-      "stop_price_usd": 0.00028446831369398996,
-      "pnl_usd": -1.1929,
-      "pnl_pct": -11.83,
-      "tp_stage": 0,
-      "signal_score": 77,
-      "dev_flat": true,
-      "top10_pct": 13.83,
-      "market_cap_usd": 304735.0,
-      "volume_h1_usd": 218000.62,
-      "liquidity_usd": 35007.42,
-      "holders": 4027,
-      "chain": "solana",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
-      "dexscreener_url": "https://dexscreener.com/solana/FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump"
-    }
-  ],
+  "lead_position": null,
+  "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-21T21:12:35Z",
+      "level": "INFO",
+      "action": "REJECT[gate7_freshness]",
+      "symbol": "CC",
+      "mint": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
+      "note": "score=76 | Gate data stale (>10s): creator_history=324.3s"
+    },
+    {
+      "ts": "2026-12-21T21:11:56Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "Cheesemas",
+      "mint": "FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
+      "note": "P-0115 TRAILING_STOP (+20.4%) | exit=$6.07 | total PnL=$+3.51 (+34.8%)"
+    },
+    {
+      "ts": "2026-12-21T21:11:21Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 689s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-21T20:59:52Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 107s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-21T20:59:51Z",
+      "level": "TP",
+      "action": "PARTIAL_TP1",
+      "symbol": "Cheesemas",
+      "mint": "FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
+      "note": "sold 50% for $7.52 (PnL +$2.48, +49.9%)"
+    },
     {
       "ts": "2026-12-21T20:55:38Z",
       "level": "WARN",
@@ -317,46 +309,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 105s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T19:48:37Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "mental",
-      "mint": "gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump",
-      "note": "score=72 | Chased +4.66% vs signal price (limit <=+2.5%)"
-    },
-    {
-      "ts": "2026-12-21T19:40:54Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "PUMPC",
-      "mint": "DjpztkH1iwZzDyV6XV43evLY8qNmVjmACWpr8kJkpump",
-      "note": "score=87 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-21T19:36:03Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 93s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T19:36:02Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "PUMPILLIONS",
-      "mint": "6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump",
-      "note": "P-0114 STOP_LOSS (-21.2%) | exit=$7.94 | total PnL=$-2.14 (-21.2%)"
-    },
-    {
-      "ts": "2026-12-21T19:33:33Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "mental",
-      "mint": "gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump",
-      "note": "score=76 | Chased +4.97% vs signal price (limit <=+2.5%)"
     }
   ],
   "entries": [
@@ -372,10 +324,12 @@
       "price_usd": 0.00033466860434587054,
       "signal_score": 77,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0,
+      "status": "WIN",
+      "pnl_usd": 3.5077,
+      "pnl_pct": 34.8,
       "signal_to_fill_ms": 1766,
+      "exit_reason": "TRAILING_STOP (+20.4%)",
+      "closed_at": "2026-12-21T21:11:56Z",
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
       "dexscreener_url": "https://dexscreener.com/solana/FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump"
@@ -1148,13 +1102,13 @@
         "max_price_usd": 6.04e-05
       },
       {
-        "mint": "DGPKL6ieaTEe1SbJhKtzgGwUT8RmDv6TWmoVbq61UAFG",
-        "symbol": "e/opt",
-        "max_mult": 3.91,
-        "gate_failed": "gate3_liquidity",
-        "reason": "No verified burned/locked (>=30d) LP found",
-        "signal_price_usd": 1.325e-05,
-        "max_price_usd": 5.181e-05
+        "mint": "5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u",
+        "symbol": "CCAT",
+        "max_mult": 3.99,
+        "gate_failed": "gate2_sell_sim",
+        "reason": "Round-trip loss 6.35% / excess tax 0.00% (limit <3% tax, <6% total)",
+        "signal_price_usd": 6.121e-05,
+        "max_price_usd": 0.000244
       }
     ],
     "passed_then_rugged": [
