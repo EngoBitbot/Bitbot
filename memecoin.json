@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-21T19:53:12Z",
+  "updated_at": "2026-12-21T19:58:16Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 70.27,
+  "uptime_hours": 70.36,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,14 +18,14 @@
     "total_pnl_pct": -30.11
   },
   "stats": {
-    "cycles": 12204,
+    "cycles": 12263,
     "trade_count": 114,
     "open_count": 0,
     "closed_count": 114,
     "green_count": 32,
     "red_count": 82,
     "win_rate_pct": 28.1,
-    "coins_scanned": 754644,
+    "coins_scanned": 758521,
     "coins_signaled": 833,
     "coins_rejected": 743,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 31
     },
     "chain_scanned": {
-      "solana": 557647,
-      "base": 57740,
-      "bsc": 84737
+      "solana": 560812,
+      "base": 58012,
+      "bsc": 85177
     },
     "chain_prefilter_pass": {
       "bsc": 229,
       "base": 210
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.73,
-      "base": 0.82
+      "bsc": 0.35,
+      "base": 0.34
     },
     "cycle_sec_recent": [
-      1.26,
-      2.27,
-      2.03,
-      1.88,
-      2.01,
-      2.14,
-      1.94,
-      2.23,
-      2.08,
-      1.85,
-      1.88,
-      1.93,
-      1.31,
-      0.96,
-      1.82,
-      1.17,
-      1.24,
-      1.02,
-      1.62,
-      1.19,
-      1.23,
-      1.18,
+      1.07,
+      1.06,
+      1.68,
       1.15,
-      1.21,
-      1.12,
+      1.1,
       1.2,
-      0.97,
-      1.03,
+      1.23,
+      1.14,
+      1.11,
+      1.17,
+      1.06,
+      1.04,
+      1.16,
+      1.18,
       1.13,
-      1.07
+      1.02,
+      1.27,
+      1.09,
+      1.29,
+      1.0,
+      1.17,
+      1.12,
+      1.22,
+      1.27,
+      1.1,
+      1.23,
+      1.25,
+      1.07,
+      1.05,
+      1.35
     ],
     "latency_ms": [
       4114,
@@ -115,13 +115,13 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 3711,
-      "low_liq": 90966,
-      "chg_m5_band": 3758,
-      "low_buy_ratio": 1653,
-      "low_mcap": 388,
-      "chg_h1_band": 773,
+      "low_liq": 91743,
+      "chg_m5_band": 3785,
+      "low_buy_ratio": 1654,
+      "low_mcap": 400,
+      "chg_h1_band": 781,
       "parabolic_top": 73,
-      "low_m5_vol": 515
+      "low_m5_vol": 561
     }
   },
   "signal_panel": {
@@ -1189,15 +1189,15 @@
         "rugged_on_exit": false
       },
       {
-        "mint": "D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump",
-        "symbol": "T100",
-        "min_mult": 0.02,
+        "mint": "6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump",
+        "symbol": "PUMPILLIONS",
+        "min_mult": 0.01,
         "rugged_on_exit": false
       },
       {
-        "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
-        "symbol": "Tesla",
-        "min_mult": 0.03,
+        "mint": "D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump",
+        "symbol": "T100",
+        "min_mult": 0.02,
         "rugged_on_exit": false
       }
     ]
