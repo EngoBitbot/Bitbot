@@ -3,84 +3,84 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-21T19:32:38Z",
+  "updated_at": "2026-12-21T19:38:07Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 69.93,
+  "uptime_hours": 70.02,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 690.9541,
-    "open_value_usd": 10.2751,
-    "equity_usd": 701.2292,
-    "realized_pnl_usd": -298.9659,
-    "unrealized_pnl_usd": 0.1951,
-    "total_pnl_usd": -298.7708,
-    "total_pnl_pct": -29.88
+    "cash_usd": 698.8952,
+    "open_value_usd": 0,
+    "equity_usd": 698.8952,
+    "realized_pnl_usd": -301.1048,
+    "unrealized_pnl_usd": 0,
+    "total_pnl_usd": -301.1048,
+    "total_pnl_pct": -30.11
   },
   "stats": {
-    "cycles": 11989,
+    "cycles": 12030,
     "trade_count": 114,
-    "open_count": 1,
-    "closed_count": 113,
+    "open_count": 0,
+    "closed_count": 114,
     "green_count": 32,
-    "red_count": 81,
-    "win_rate_pct": 28.3,
-    "coins_scanned": 740275,
-    "coins_signaled": 830,
-    "coins_rejected": 740,
+    "red_count": 82,
+    "win_rate_pct": 28.1,
+    "coins_scanned": 742997,
+    "coins_signaled": 831,
+    "coins_rejected": 741,
     "rejects_by_gate": {
       "gate1_authority": 29,
       "gate2_sell_sim": 214,
       "gate3_liquidity": 139,
       "gate4_holders": 218,
       "gate5_creator": 14,
-      "gate6_chase_impact": 95,
+      "gate6_chase_impact": 96,
       "gate7_freshness": 31
     },
     "chain_scanned": {
-      "solana": 546023,
-      "base": 56542,
-      "bsc": 83190
+      "solana": 548219,
+      "base": 56774,
+      "bsc": 83484
     },
     "chain_prefilter_pass": {
       "bsc": 229,
       "base": 210
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.3,
-      "base": 0.35
+      "bsc": 0.53,
+      "base": 0.41
     },
     "cycle_sec_recent": [
-      0.94,
-      1.32,
-      1.17,
-      1.07,
-      1.11,
-      2.49,
-      0.98,
-      2.84,
-      1.57,
+      1.44,
       1.36,
       1.57,
+      2.2,
+      1.43,
+      1.44,
+      1.53,
+      1.36,
+      1.34,
       1.49,
+      1.54,
       1.55,
-      1.56,
-      1.48,
-      1.48,
-      1.69,
-      1.32,
-      1.26,
-      1.71,
-      1.39,
-      1.57,
-      1.38,
-      1.26,
-      1.55,
-      1.26,
-      1.64,
-      1.27,
-      1.36,
-      2.92
+      1.31,
+      1.25,
+      0.98,
+      1.05,
+      1.24,
+      1.18,
+      1.04,
+      1.2,
+      1.01,
+      1.18,
+      1.01,
+      1.2,
+      1.18,
+      1.02,
+      1.16,
+      1.2,
+      1.01,
+      1.05
     ],
     "latency_ms": [
       4114,
@@ -115,30 +115,30 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 3703,
-      "low_liq": 88527,
-      "chg_m5_band": 3657,
-      "low_buy_ratio": 1588,
+      "low_liq": 88957,
+      "chg_m5_band": 3698,
+      "low_buy_ratio": 1617,
       "low_mcap": 388,
-      "chg_h1_band": 745,
+      "chg_h1_band": 747,
       "parabolic_top": 73,
-      "low_m5_vol": 410
+      "low_m5_vol": 417
     }
   },
   "signal_panel": {
-    "symbol": "PUMPILLIONS",
-    "score": 77,
+    "symbol": "Warte auf Signal",
+    "score": 0,
     "dev_wallet": {
-      "meter_pct": 72,
-      "flat": true,
-      "label": "0-Bag (kein Dump)"
+      "meter_pct": 0,
+      "flat": false,
+      "label": "Keine offene Position"
     },
     "whales": {
-      "meter_pct": 77,
-      "label": "Top-10: 10.6% (<25%)"
+      "meter_pct": 0,
+      "label": "–"
     },
     "insiders": {
-      "meter_pct": 90,
-      "label": "Kein Cluster erkannt"
+      "meter_pct": 0,
+      "label": "–"
     },
     "kols": {
       "meter_pct": 15,
@@ -146,57 +146,33 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": {
-    "mint": "6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump",
-    "symbol": "PUMPILLIONS",
-    "name": "Pumpillions",
-    "pair_url": "https://dexscreener.com/solana/d1h8hcg5eya3y6hi5qafgj2crq7snmqbfjh3bwfcfg4l",
-    "market_cap_usd": 112553.0,
-    "volume_h1_usd": 259442.91,
-    "liquidity_usd": 20825.93,
-    "holders": 3738,
-    "entry_price_usd": 0.00010590672514124926,
-    "last_price_usd": 0.00010795619363195512,
-    "pnl_usd": 0.1951,
-    "pnl_pct": 1.94,
-    "dev_flat": true,
-    "signal_score": 77,
-    "tp_stage": 0,
-    "stop_price_usd": 9.002071637006187e-05,
-    "chain": "solana",
-    "chain_label": "SOL",
-    "explorer_url": "https://solscan.io/token/6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump",
-    "dexscreener_url": "https://dexscreener.com/solana/6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump"
-  },
-  "open_positions": [
-    {
-      "trade_id": "P-0114",
-      "mint": "6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump",
-      "symbol": "PUMPILLIONS",
-      "name": "Pumpillions",
-      "pair_url": "https://dexscreener.com/solana/d1h8hcg5eya3y6hi5qafgj2crq7snmqbfjh3bwfcfg4l",
-      "entry_usd": 10.08,
-      "current_value_usd": 10.2751,
-      "entry_price_usd": 0.00010590672514124926,
-      "last_price_usd": 0.00010795619363195512,
-      "stop_price_usd": 9.002071637006187e-05,
-      "pnl_usd": 0.1951,
-      "pnl_pct": 1.94,
-      "tp_stage": 0,
-      "signal_score": 77,
-      "dev_flat": true,
-      "top10_pct": 10.61,
-      "market_cap_usd": 112553.0,
-      "volume_h1_usd": 259442.91,
-      "liquidity_usd": 20825.93,
-      "holders": 3738,
-      "chain": "solana",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump",
-      "dexscreener_url": "https://dexscreener.com/solana/6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump"
-    }
-  ],
+  "lead_position": null,
+  "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-21T19:36:03Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 93s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-21T19:36:02Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "PUMPILLIONS",
+      "mint": "6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump",
+      "note": "P-0114 STOP_LOSS (-21.2%) | exit=$7.94 | total PnL=$-2.14 (-21.2%)"
+    },
+    {
+      "ts": "2026-12-21T19:33:33Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "mental",
+      "mint": "gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump",
+      "note": "score=76 | Chased +4.97% vs signal price (limit <=+2.5%)"
+    },
     {
       "ts": "2026-12-21T19:32:34Z",
       "level": "INFO",
@@ -332,30 +308,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 92s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T18:48:05Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "SANTACHEESE",
-      "mint": "B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump",
-      "note": "score=81 | Chased +2.92% vs signal price (limit <=+2.5%)"
-    },
-    {
-      "ts": "2026-12-21T18:47:31Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 1177010, strategy=v3-2026-12-20-asymmetric)"
-    },
-    {
-      "ts": "2026-12-21T18:47:29Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
     }
   ],
   "entries": [
@@ -371,10 +323,12 @@
       "price_usd": 0.00010590672514124926,
       "signal_score": 77,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0,
+      "status": "LOSS",
+      "pnl_usd": -2.1389,
+      "pnl_pct": -21.22,
       "signal_to_fill_ms": 1372,
+      "exit_reason": "STOP_LOSS (-21.2%)",
+      "closed_at": "2026-12-21T19:36:02Z",
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump",
       "dexscreener_url": "https://dexscreener.com/solana/6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump"
