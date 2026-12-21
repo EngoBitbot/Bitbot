@@ -3,84 +3,84 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-21T02:05:31Z",
+  "updated_at": "2026-12-21T02:19:21Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 52.48,
+  "uptime_hours": 52.71,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 703.2092,
-    "open_value_usd": 5.9075,
-    "equity_usd": 709.1167,
-    "realized_pnl_usd": -291.7508,
-    "unrealized_pnl_usd": 0.8675,
-    "total_pnl_usd": -290.8833,
-    "total_pnl_pct": -29.09
+    "cash_usd": 708.2819,
+    "open_value_usd": 0,
+    "equity_usd": 708.2819,
+    "realized_pnl_usd": -291.7181,
+    "unrealized_pnl_usd": 0,
+    "total_pnl_usd": -291.7181,
+    "total_pnl_pct": -29.17
   },
   "stats": {
-    "cycles": 7965,
+    "cycles": 8006,
     "trade_count": 110,
-    "open_count": 1,
-    "closed_count": 109,
-    "green_count": 31,
+    "open_count": 0,
+    "closed_count": 110,
+    "green_count": 32,
     "red_count": 78,
-    "win_rate_pct": 28.4,
-    "coins_scanned": 489785,
-    "coins_signaled": 808,
-    "coins_rejected": 721,
+    "win_rate_pct": 29.1,
+    "coins_scanned": 492450,
+    "coins_signaled": 809,
+    "coins_rejected": 722,
     "rejects_by_gate": {
       "gate1_authority": 29,
       "gate2_sell_sim": 211,
       "gate3_liquidity": 134,
       "gate4_holders": 216,
       "gate5_creator": 14,
-      "gate6_chase_impact": 87,
+      "gate6_chase_impact": 88,
       "gate7_freshness": 30
     },
     "chain_scanned": {
-      "solana": 348023,
-      "base": 35569,
-      "bsc": 51673
+      "solana": 350154,
+      "base": 35793,
+      "bsc": 51983
     },
     "chain_prefilter_pass": {
       "bsc": 225,
       "base": 209
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.52,
-      "base": 0.47
+      "bsc": 0.42,
+      "base": 0.34
     },
     "cycle_sec_recent": [
-      2.23,
-      2.66,
-      2.48,
-      2.67,
-      2.46,
-      2.47,
-      92.47,
-      12.25,
-      2.46,
-      2.41,
-      2.54,
-      2.41,
-      2.67,
-      2.55,
-      3.08,
-      7.52,
-      3.26,
-      2.85,
-      2.67,
-      2.72,
-      2.87,
-      2.89,
-      3.24,
-      2.48,
-      2.81,
-      2.96,
-      3.11,
-      2.65,
-      2.55,
-      2.81
+      1.38,
+      1.28,
+      1.46,
+      1.25,
+      1.09,
+      1.24,
+      1.01,
+      1.12,
+      1.27,
+      1.19,
+      1.09,
+      1.34,
+      1.18,
+      1.31,
+      1.23,
+      1.4,
+      1.22,
+      1.29,
+      1.24,
+      1.4,
+      1.49,
+      1.09,
+      1.13,
+      1.2,
+      1.3,
+      1.11,
+      1.33,
+      1.05,
+      1.53,
+      1.04
     ],
     "latency_ms": [
       4114,
@@ -110,31 +110,31 @@
       7796
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 1056,
-      "low_liq": 40503,
-      "chg_m5_band": 1920,
+      "low_m5_buys": 1137,
+      "low_liq": 41096,
+      "chg_m5_band": 1964,
       "low_buy_ratio": 908,
-      "low_mcap": 88,
-      "chg_h1_band": 359,
+      "low_mcap": 93,
+      "chg_h1_band": 361,
       "parabolic_top": 55,
       "low_m5_vol": 127
     }
   },
   "signal_panel": {
-    "symbol": "SCLAUDE",
-    "score": 72,
+    "symbol": "Warte auf Signal",
+    "score": 0,
     "dev_wallet": {
-      "meter_pct": 72,
-      "flat": true,
-      "label": "0-Bag (kein Dump)"
+      "meter_pct": 0,
+      "flat": false,
+      "label": "Keine offene Position"
     },
     "whales": {
-      "meter_pct": 91,
-      "label": "Top-10: 4.2% (<25%)"
+      "meter_pct": 0,
+      "label": "–"
     },
     "insiders": {
-      "meter_pct": 90,
-      "label": "Kein Cluster erkannt"
+      "meter_pct": 0,
+      "label": "–"
     },
     "kols": {
       "meter_pct": 15,
@@ -142,57 +142,41 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": {
-    "mint": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
-    "symbol": "SCLAUDE",
-    "name": "Santa Claude",
-    "pair_url": "https://dexscreener.com/solana/yqdjxfqekem4mbpfzscxfpubenbxhu4ejnxycbuz8af",
-    "market_cap_usd": 503914.0,
-    "volume_h1_usd": 291191.4,
-    "liquidity_usd": 47851.45,
-    "holders": 4877,
-    "entry_price_usd": 0.0004034725122422178,
-    "last_price_usd": 0.00047291958198205394,
-    "pnl_usd": 2.2365,
-    "pnl_pct": 17.21,
-    "dev_flat": true,
-    "signal_score": 72,
-    "tp_stage": 1,
-    "stop_price_usd": 0.0004365582200396916,
-    "chain": "solana",
-    "chain_label": "SOL",
-    "explorer_url": "https://solscan.io/token/7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
-    "dexscreener_url": "https://dexscreener.com/solana/7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump"
-  },
-  "open_positions": [
-    {
-      "trade_id": "P-0110",
-      "mint": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
-      "symbol": "SCLAUDE",
-      "name": "Santa Claude",
-      "pair_url": "https://dexscreener.com/solana/yqdjxfqekem4mbpfzscxfpubenbxhu4ejnxycbuz8af",
-      "entry_usd": 10.08,
-      "current_value_usd": 5.9075,
-      "entry_price_usd": 0.0004034725122422178,
-      "last_price_usd": 0.00047291958198205394,
-      "stop_price_usd": 0.0004365582200396916,
-      "pnl_usd": 2.2365,
-      "pnl_pct": 17.21,
-      "tp_stage": 1,
-      "signal_score": 72,
-      "dev_flat": true,
-      "top10_pct": 4.17,
-      "market_cap_usd": 503914.0,
-      "volume_h1_usd": 291191.4,
-      "liquidity_usd": 47851.45,
-      "holders": 4877,
-      "chain": "solana",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
-      "dexscreener_url": "https://dexscreener.com/solana/7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump"
-    }
-  ],
+  "lead_position": null,
+  "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-21T02:18:06Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 95s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-21T02:14:32Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "Dariowa",
+      "mint": "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
+      "note": "score=77 | Falling knife -4.39% vs signal price (limit >=-2.0%)"
+    },
+    {
+      "ts": "2026-12-21T02:14:08Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 517s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-21T02:07:07Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "SCLAUDE",
+      "mint": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
+      "note": "P-0110 TRAILING_STOP (+0.6%) | exit=$5.07 | total PnL=$+1.40 (+13.9%)"
+    },
     {
       "ts": "2026-12-21T02:04:13Z",
       "level": "INFO",
@@ -320,38 +304,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 566s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T01:24:24Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "Monchy",
-      "mint": "GXD7JcqKMyy87ec1owTekM16wik4eXrPKAUZRYn8pump",
-      "note": "score=71 | Round-trip loss 7.65% / excess tax 5.10% (limit <3% tax, <6% total)"
-    },
-    {
-      "ts": "2026-12-21T01:14:40Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "SCLAUDE",
-      "mint": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
-      "note": "score=77 | Price impact 1.99% (limit <=1.2%)"
-    },
-    {
-      "ts": "2026-12-21T01:14:27Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "MISANTHROPIC",
-      "mint": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
-      "note": "score=67 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-21T01:12:40Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 308s gap (process frozen or blocked)"
     }
   ],
   "entries": [
@@ -367,10 +319,12 @@
       "price_usd": 0.0004034725122422178,
       "signal_score": 72,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0,
+      "status": "WIN",
+      "pnl_usd": 1.4017,
+      "pnl_pct": 13.91,
       "signal_to_fill_ms": 7796,
+      "exit_reason": "TRAILING_STOP (+0.6%)",
+      "closed_at": "2026-12-21T02:07:07Z",
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
       "dexscreener_url": "https://dexscreener.com/solana/7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump"
