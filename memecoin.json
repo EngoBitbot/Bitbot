@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-21T19:43:07Z",
+  "updated_at": "2026-12-21T19:48:09Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 70.1,
+  "uptime_hours": 70.19,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,14 +18,14 @@
     "total_pnl_pct": -30.11
   },
   "stats": {
-    "cycles": 12088,
+    "cycles": 12146,
     "trade_count": 114,
     "open_count": 0,
     "closed_count": 114,
     "green_count": 32,
     "red_count": 82,
     "win_rate_pct": 28.1,
-    "coins_scanned": 746614,
+    "coins_scanned": 750744,
     "coins_signaled": 832,
     "coins_rejected": 742,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 31
     },
     "chain_scanned": {
-      "solana": 551102,
-      "base": 57101,
-      "bsc": 83891
+      "solana": 554493,
+      "base": 57434,
+      "bsc": 84297
     },
     "chain_prefilter_pass": {
       "bsc": 229,
       "base": 210
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.34,
-      "base": 0.43
+      "bsc": 0.56,
+      "base": 0.35
     },
     "cycle_sec_recent": [
-      1.03,
-      1.38,
-      1.1,
-      1.28,
-      2.61,
-      1.2,
-      1.22,
-      1.23,
-      1.22,
-      1.03,
-      1.33,
-      1.15,
-      1.18,
-      1.1,
-      1.21,
-      0.96,
-      1.52,
-      1.18,
-      1.14,
-      1.21,
-      0.93,
-      1.17,
-      0.95,
       1.07,
-      1.01,
-      1.38,
-      1.13,
-      1.26,
-      1.2,
-      1.03
+      1.1,
+      1.1,
+      1.0,
+      1.24,
+      1.04,
+      1.12,
+      1.11,
+      1.16,
+      1.14,
+      1.23,
+      0.97,
+      1.09,
+      1.06,
+      0.96,
+      1.21,
+      1.41,
+      1.1,
+      1.11,
+      2.12,
+      2.08,
+      1.83,
+      1.98,
+      1.94,
+      1.79,
+      1.91,
+      1.98,
+      1.82,
+      1.22,
+      1.04
     ],
     "latency_ms": [
       4114,
@@ -115,13 +115,13 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 3711,
-      "low_liq": 89595,
-      "chg_m5_band": 3721,
-      "low_buy_ratio": 1617,
+      "low_liq": 90217,
+      "chg_m5_band": 3724,
+      "low_buy_ratio": 1640,
       "low_mcap": 388,
-      "chg_h1_band": 755,
+      "chg_h1_band": 770,
       "parabolic_top": 73,
-      "low_m5_vol": 469
+      "low_m5_vol": 509
     }
   },
   "signal_panel": {
