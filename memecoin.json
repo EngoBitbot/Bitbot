@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-21T23:22:13Z",
+  "updated_at": "2026-12-21T23:44:59Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 73.75,
+  "uptime_hours": 74.13,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -29.76
   },
   "stats": {
-    "cycles": 12908,
+    "cycles": 12949,
     "trade_count": 115,
     "open_count": 0,
     "closed_count": 115,
     "green_count": 33,
     "red_count": 82,
     "win_rate_pct": 28.7,
-    "coins_scanned": 801073,
-    "coins_signaled": 850,
-    "coins_rejected": 759,
+    "coins_scanned": 803848,
+    "coins_signaled": 852,
+    "coins_rejected": 761,
     "rejects_by_gate": {
       "gate1_authority": 29,
       "gate2_sell_sim": 214,
       "gate3_liquidity": 141,
-      "gate4_holders": 219,
+      "gate4_holders": 220,
       "gate5_creator": 14,
-      "gate6_chase_impact": 110,
+      "gate6_chase_impact": 111,
       "gate7_freshness": 32
     },
     "chain_scanned": {
-      "solana": 594820,
-      "base": 61465,
-      "bsc": 90268
+      "solana": 597029,
+      "base": 61683,
+      "bsc": 90616
     },
     "chain_prefilter_pass": {
-      "bsc": 230,
+      "bsc": 231,
       "base": 210
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.33,
-      "base": 0.42
+      "bsc": 0.35,
+      "base": 0.34
     },
     "cycle_sec_recent": [
+      1.17,
       1.03,
       1.24,
-      1.72,
-      1.0,
-      1.14,
-      1.16,
-      1.18,
-      1.28,
-      1.19,
-      1.27,
-      1.29,
-      0.99,
-      1.21,
+      0.94,
       1.11,
-      1.18,
-      1.19,
+      1.25,
+      1.32,
       1.12,
+      1.31,
+      1.04,
+      0.98,
+      1.16,
       1.13,
-      1.27,
-      1.18,
-      1.03,
-      1.1,
-      1.12,
-      1.18,
-      1.19,
-      1.29,
-      1.05,
-      1.19,
+      1.09,
+      2.4,
+      0.97,
+      1.16,
+      1.06,
+      1.02,
+      2.59,
+      1.34,
+      1.32,
+      1.15,
+      1.23,
+      1.26,
+      1.08,
+      0.98,
+      1.06,
       1.22,
-      1.33
+      1.18
     ],
     "latency_ms": [
       4114,
@@ -115,13 +115,13 @@
       1766
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 3712,
-      "low_liq": 102959,
-      "chg_m5_band": 4878,
-      "low_buy_ratio": 1971,
+      "low_m5_buys": 3713,
+      "low_liq": 103566,
+      "chg_m5_band": 4993,
+      "low_buy_ratio": 1990,
       "low_mcap": 407,
-      "chg_h1_band": 1006,
-      "parabolic_top": 116,
+      "chg_h1_band": 1024,
+      "parabolic_top": 117,
       "low_m5_vol": 786
     }
   },
@@ -150,6 +150,54 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-21T23:44:07Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 409s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-21T23:37:18Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 95s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-21T23:37:18Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "MEMEC",
+      "mint": "6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump",
+      "note": "score=72 | Falling knife -9.07% vs signal price (limit >=-2.0%)"
+    },
+    {
+      "ts": "2026-12-21T23:35:17Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "BNBC",
+      "mint": "0x4a7d144be9f9b07a203c67b1303bdb759aa27777",
+      "note": "score=70 | Total holders 0 below floor (100)"
+    },
+    {
+      "ts": "2026-12-21T23:33:23Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 577s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-21T23:23:46Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 93s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-21T23:19:05Z",
       "level": "WARN",
@@ -261,54 +309,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 97s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T22:10:12Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "CATEMAS",
-      "mint": "FZL3AouZkYyf8NpaiCSx8YzxXvVEzCv6KD8zkUXPpump",
-      "note": "score=72 | Falling knife -5.39% vs signal price (limit >=-2.0%)"
-    },
-    {
-      "ts": "2026-12-21T22:07:29Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "CC",
-      "mint": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
-      "note": "score=81 | Price impact 1.91% (limit <=1.2%)"
-    },
-    {
-      "ts": "2026-12-21T22:06:36Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 235s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T22:06:36Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "WIFC",
-      "mint": "7qkDnrEDuKy5pY3Q2AynwLnAsvWjTfEErqz1CNS8pump",
-      "note": "score=81 | Chased +6.63% vs signal price (limit <=+2.5%)"
-    },
-    {
-      "ts": "2026-12-21T22:02:42Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 93s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T21:58:48Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 457s gap (process frozen or blocked)"
     }
   ],
   "entries": [
