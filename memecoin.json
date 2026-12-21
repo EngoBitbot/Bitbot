@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-21T08:19:45Z",
+  "updated_at": "2026-12-21T08:37:31Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 58.71,
+  "uptime_hours": 59.01,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,14 +18,14 @@
     "total_pnl_pct": -29.17
   },
   "stats": {
-    "cycles": 9219,
+    "cycles": 9261,
     "trade_count": 110,
     "open_count": 0,
     "closed_count": 110,
     "green_count": 32,
     "red_count": 78,
     "win_rate_pct": 29.1,
-    "coins_scanned": 575316,
+    "coins_scanned": 578313,
     "coins_signaled": 812,
     "coins_rejected": 725,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 30
     },
     "chain_scanned": {
-      "solana": 418286,
-      "base": 41794,
-      "bsc": 60716
+      "solana": 420666,
+      "base": 42005,
+      "bsc": 61122
     },
     "chain_prefilter_pass": {
       "bsc": 225,
       "base": 209
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.33,
-      "base": 0.4
+      "bsc": 0.34,
+      "base": 0.35
     },
     "cycle_sec_recent": [
-      1.13,
-      1.02,
-      1.05,
-      1.22,
-      1.01,
-      1.04,
-      1.11,
-      1.15,
-      1.52,
-      0.99,
-      1.16,
-      1.1,
-      1.0,
-      1.25,
-      0.99,
-      1.26,
-      1.08,
-      7.89,
-      0.98,
-      6.43,
-      8.09,
-      1.19,
-      1.0,
-      1.02,
-      0.97,
-      1.74,
-      1.15,
       1.23,
-      1.18,
-      1.07
+      8.05,
+      2.08,
+      1.09,
+      1.44,
+      1.1,
+      1.14,
+      1.25,
+      7.99,
+      7.93,
+      91.24,
+      1.51,
+      1.33,
+      1.12,
+      1.2,
+      1.23,
+      1.04,
+      1.0,
+      7.92,
+      1.19,
+      1.09,
+      1.05,
+      1.08,
+      1.22,
+      1.38,
+      1.19,
+      0.96,
+      1.31,
+      1.19,
+      1.14
     ],
     "latency_ms": [
       4114,
@@ -111,11 +111,11 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 3148,
-      "low_liq": 57301,
-      "chg_m5_band": 2271,
-      "low_buy_ratio": 1063,
-      "low_mcap": 191,
-      "chg_h1_band": 419,
+      "low_liq": 57976,
+      "chg_m5_band": 2277,
+      "low_buy_ratio": 1075,
+      "low_mcap": 195,
+      "chg_h1_band": 421,
       "parabolic_top": 55,
       "low_m5_vol": 303
     }
@@ -145,6 +145,54 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-21T08:35:48Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 119s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-21T08:33:49Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 93s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-21T08:30:21Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 990931, strategy=v3-2026-12-20-asymmetric)"
+    },
+    {
+      "ts": "2026-12-21T08:30:17Z",
+      "level": "INFO",
+      "action": "BOT_STOP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Bot stopped cleanly"
+    },
+    {
+      "ts": "2026-12-21T08:30:17Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 538s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-21T08:21:19Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 94s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-21T08:17:38Z",
       "level": "WARN",
@@ -256,54 +304,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 95s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T07:19:52Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 367s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T07:13:46Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 95s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T07:10:08Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 562s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T07:00:45Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 94s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T06:56:57Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 72s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T06:55:45Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 92s gap (process frozen or blocked)"
     }
   ],
   "entries": [
@@ -1112,6 +1112,12 @@
         "rugged_on_exit": false
       },
       {
+        "mint": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
+        "symbol": "SCLAUDE",
+        "min_mult": 0.0,
+        "rugged_on_exit": false
+      },
+      {
         "mint": "Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump",
         "symbol": "AGI",
         "min_mult": 0.01,
@@ -1181,12 +1187,6 @@
         "mint": "AMgfcokxCWqmqULgPASQSxPdM8goVfxrbtnBvjx5pump",
         "symbol": "Tesla",
         "min_mult": 0.03,
-        "rugged_on_exit": false
-      },
-      {
-        "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-        "symbol": "RATTLE",
-        "min_mult": 0.05,
         "rugged_on_exit": false
       }
     ]
