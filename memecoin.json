@@ -3,29 +3,29 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-21T17:56:00Z",
+  "updated_at": "2026-12-21T18:06:56Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 68.32,
+  "uptime_hours": 68.5,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 692.9676,
-    "open_value_usd": 10.1068,
-    "equity_usd": 703.0744,
-    "realized_pnl_usd": -296.9524,
-    "unrealized_pnl_usd": 0.0268,
-    "total_pnl_usd": -296.9256,
-    "total_pnl_pct": -29.69
+    "cash_usd": 701.0341,
+    "open_value_usd": 0,
+    "equity_usd": 701.0341,
+    "realized_pnl_usd": -298.9659,
+    "unrealized_pnl_usd": 0,
+    "total_pnl_usd": -298.9659,
+    "total_pnl_pct": -29.9
   },
   "stats": {
-    "cycles": 11545,
+    "cycles": 11586,
     "trade_count": 113,
-    "open_count": 1,
-    "closed_count": 112,
+    "open_count": 0,
+    "closed_count": 113,
     "green_count": 32,
-    "red_count": 80,
-    "win_rate_pct": 28.6,
-    "coins_scanned": 720883,
+    "red_count": 81,
+    "win_rate_pct": 28.3,
+    "coins_scanned": 722803,
     "coins_signaled": 821,
     "coins_rejected": 732,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 31
     },
     "chain_scanned": {
-      "solana": 530422,
-      "base": 54928,
-      "bsc": 81013
+      "solana": 531942,
+      "base": 55098,
+      "bsc": 81243
     },
     "chain_prefilter_pass": {
       "bsc": 229,
       "base": 210
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.64,
-      "base": 0.33
+      "bsc": 0.0,
+      "base": 0.0
     },
     "cycle_sec_recent": [
-      1.16,
-      1.16,
-      1.24,
-      1.01,
-      1.15,
-      1.36,
-      1.14,
-      1.18,
-      1.35,
-      1.24,
-      1.3,
-      1.13,
-      1.19,
-      1.34,
-      1.23,
-      1.32,
-      1.08,
+      1.27,
+      1.76,
+      1.87,
+      1.56,
       1.48,
-      0.98,
-      1.62,
-      1.1,
-      1.11,
-      0.98,
-      1.26,
-      1.11,
-      3.08,
-      1.53,
       1.6,
+      1.3,
+      1.57,
+      1.51,
+      1.56,
+      1.39,
+      1.61,
+      1.49,
       1.71,
-      1.38
+      1.45,
+      1.58,
+      1.72,
+      2.5,
+      7.13,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.01,
+      0.0,
+      0.0,
+      0.0,
+      0.0
     ],
     "latency_ms": [
       4114,
@@ -114,7 +114,7 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 3702,
-      "low_liq": 85242,
+      "low_liq": 85644,
       "chg_m5_band": 3190,
       "low_buy_ratio": 1566,
       "low_mcap": 386,
@@ -124,20 +124,20 @@
     }
   },
   "signal_panel": {
-    "symbol": "Bears",
-    "score": 72,
+    "symbol": "Warte auf Signal",
+    "score": 0,
     "dev_wallet": {
-      "meter_pct": 72,
-      "flat": true,
-      "label": "0-Bag (kein Dump)"
+      "meter_pct": 0,
+      "flat": false,
+      "label": "Keine offene Position"
     },
     "whales": {
-      "meter_pct": 60,
-      "label": "Top-10: 18.2% (<25%)"
+      "meter_pct": 0,
+      "label": "–"
     },
     "insiders": {
-      "meter_pct": 90,
-      "label": "Kein Cluster erkannt"
+      "meter_pct": 0,
+      "label": "–"
     },
     "kols": {
       "meter_pct": 15,
@@ -145,57 +145,41 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": {
-    "mint": "ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
-    "symbol": "Bears",
-    "name": "The Fated Bears",
-    "pair_url": "https://dexscreener.com/solana/3994nnocsdguyirkpyzosj4fc8y3npzkpbtbjzaqf1d9",
-    "market_cap_usd": 85183.0,
-    "volume_h1_usd": 399400.49,
-    "liquidity_usd": 18858.61,
-    "holders": 3878,
-    "entry_price_usd": 8.568018001045963e-05,
-    "last_price_usd": 8.590821772455729e-05,
-    "pnl_usd": 0.0268,
-    "pnl_pct": 0.27,
-    "dev_flat": true,
-    "signal_score": 72,
-    "tp_stage": 0,
-    "stop_price_usd": 7.282815300889069e-05,
-    "chain": "solana",
-    "chain_label": "SOL",
-    "explorer_url": "https://solscan.io/token/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
-    "dexscreener_url": "https://dexscreener.com/solana/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump"
-  },
-  "open_positions": [
-    {
-      "trade_id": "P-0113",
-      "mint": "ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
-      "symbol": "Bears",
-      "name": "The Fated Bears",
-      "pair_url": "https://dexscreener.com/solana/3994nnocsdguyirkpyzosj4fc8y3npzkpbtbjzaqf1d9",
-      "entry_usd": 10.08,
-      "current_value_usd": 10.1068,
-      "entry_price_usd": 8.568018001045963e-05,
-      "last_price_usd": 8.590821772455729e-05,
-      "stop_price_usd": 7.282815300889069e-05,
-      "pnl_usd": 0.0268,
-      "pnl_pct": 0.27,
-      "tp_stage": 0,
-      "signal_score": 72,
-      "dev_flat": true,
-      "top10_pct": 18.22,
-      "market_cap_usd": 85183.0,
-      "volume_h1_usd": 399400.49,
-      "liquidity_usd": 18858.61,
-      "holders": 3878,
-      "chain": "solana",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
-      "dexscreener_url": "https://dexscreener.com/solana/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump"
-    }
-  ],
+  "lead_position": null,
+  "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-21T18:05:58Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 363s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-21T18:05:58Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "Bears",
+      "mint": "ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
+      "note": "P-0113 STOP_LOSS (-20.0%) | exit=$8.07 | total PnL=$-2.01 (-20.0%)"
+    },
+    {
+      "ts": "2026-12-21T18:05:58Z",
+      "level": "WARN",
+      "action": "LOSS_COOLDOWN",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "3 consecutive losses -> pausing new entries for 30m"
+    },
+    {
+      "ts": "2026-12-21T17:59:56Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 94s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-21T17:55:35Z",
       "level": "INFO",
@@ -323,38 +307,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "Paper memecoin bot started (PID 1120675, strategy=v3-2026-12-20-asymmetric)"
-    },
-    {
-      "ts": "2026-12-21T16:40:16Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
-    },
-    {
-      "ts": "2026-12-21T16:40:15Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 209s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T16:34:25Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 100s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T16:30:19Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 1117122, strategy=v3-2026-12-20-asymmetric)"
     }
   ],
   "entries": [
@@ -370,10 +322,12 @@
       "price_usd": 8.568018001045963e-05,
       "signal_score": 72,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0,
+      "status": "LOSS",
+      "pnl_usd": -2.0135,
+      "pnl_pct": -19.98,
       "signal_to_fill_ms": 1878,
+      "exit_reason": "STOP_LOSS (-20.0%)",
+      "closed_at": "2026-12-21T18:05:58Z",
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
       "dexscreener_url": "https://dexscreener.com/solana/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump"
