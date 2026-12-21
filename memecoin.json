@@ -3,84 +3,84 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-21T17:45:53Z",
+  "updated_at": "2026-12-21T17:56:00Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 68.15,
+  "uptime_hours": 68.32,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 703.0476,
-    "open_value_usd": 0,
-    "equity_usd": 703.0476,
+    "cash_usd": 692.9676,
+    "open_value_usd": 10.1068,
+    "equity_usd": 703.0744,
     "realized_pnl_usd": -296.9524,
-    "unrealized_pnl_usd": 0,
-    "total_pnl_usd": -296.9524,
-    "total_pnl_pct": -29.7
+    "unrealized_pnl_usd": 0.0268,
+    "total_pnl_usd": -296.9256,
+    "total_pnl_pct": -29.69
   },
   "stats": {
-    "cycles": 11488,
-    "trade_count": 112,
-    "open_count": 0,
+    "cycles": 11545,
+    "trade_count": 113,
+    "open_count": 1,
     "closed_count": 112,
     "green_count": 32,
     "red_count": 80,
     "win_rate_pct": 28.6,
-    "coins_scanned": 717049,
-    "coins_signaled": 819,
-    "coins_rejected": 731,
+    "coins_scanned": 720883,
+    "coins_signaled": 821,
+    "coins_rejected": 732,
     "rejects_by_gate": {
       "gate1_authority": 29,
       "gate2_sell_sim": 214,
-      "gate3_liquidity": 136,
+      "gate3_liquidity": 137,
       "gate4_holders": 217,
       "gate5_creator": 14,
       "gate6_chase_impact": 90,
       "gate7_freshness": 31
     },
     "chain_scanned": {
-      "solana": 527402,
-      "base": 54574,
-      "bsc": 80553
+      "solana": 530422,
+      "base": 54928,
+      "bsc": 81013
     },
     "chain_prefilter_pass": {
       "bsc": 229,
       "base": 210
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.45,
-      "base": 0.47
+      "bsc": 0.64,
+      "base": 0.33
     },
     "cycle_sec_recent": [
-      1.36,
+      1.16,
+      1.16,
       1.24,
-      1.43,
-      1.06,
-      1.19,
-      1.08,
-      1.7,
-      1.18,
-      1.45,
-      1.18,
-      1.1,
-      1.18,
-      1.51,
+      1.01,
       1.15,
+      1.36,
+      1.14,
+      1.18,
       1.35,
-      0.98,
       1.24,
-      1.18,
-      1.21,
-      1.17,
+      1.3,
+      1.13,
+      1.19,
+      1.34,
+      1.23,
+      1.32,
+      1.08,
+      1.48,
+      0.98,
+      1.62,
+      1.1,
+      1.11,
+      0.98,
+      1.26,
+      1.11,
+      3.08,
       1.53,
-      1.17,
-      1.3,
-      1.17,
-      1.17,
-      1.3,
-      1.05,
-      1.18,
-      1.03,
-      1.17
+      1.6,
+      1.71,
+      1.38
     ],
     "latency_ms": [
       4114,
@@ -109,13 +109,14 @@
       444,
       7796,
       438,
-      436
+      436,
+      1878
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 3702,
-      "low_liq": 84432,
-      "chg_m5_band": 3134,
-      "low_buy_ratio": 1556,
+      "low_liq": 85242,
+      "chg_m5_band": 3190,
+      "low_buy_ratio": 1566,
       "low_mcap": 386,
       "chg_h1_band": 713,
       "parabolic_top": 58,
@@ -123,20 +124,20 @@
     }
   },
   "signal_panel": {
-    "symbol": "Warte auf Signal",
-    "score": 0,
+    "symbol": "Bears",
+    "score": 72,
     "dev_wallet": {
-      "meter_pct": 0,
-      "flat": false,
-      "label": "Keine offene Position"
+      "meter_pct": 72,
+      "flat": true,
+      "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 0,
-      "label": "–"
+      "meter_pct": 60,
+      "label": "Top-10: 18.2% (<25%)"
     },
     "insiders": {
-      "meter_pct": 0,
-      "label": "–"
+      "meter_pct": 90,
+      "label": "Kein Cluster erkannt"
     },
     "kols": {
       "meter_pct": 15,
@@ -144,9 +145,97 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": null,
-  "open_positions": [],
+  "lead_position": {
+    "mint": "ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
+    "symbol": "Bears",
+    "name": "The Fated Bears",
+    "pair_url": "https://dexscreener.com/solana/3994nnocsdguyirkpyzosj4fc8y3npzkpbtbjzaqf1d9",
+    "market_cap_usd": 85183.0,
+    "volume_h1_usd": 399400.49,
+    "liquidity_usd": 18858.61,
+    "holders": 3878,
+    "entry_price_usd": 8.568018001045963e-05,
+    "last_price_usd": 8.590821772455729e-05,
+    "pnl_usd": 0.0268,
+    "pnl_pct": 0.27,
+    "dev_flat": true,
+    "signal_score": 72,
+    "tp_stage": 0,
+    "stop_price_usd": 7.282815300889069e-05,
+    "chain": "solana",
+    "chain_label": "SOL",
+    "explorer_url": "https://solscan.io/token/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
+    "dexscreener_url": "https://dexscreener.com/solana/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump"
+  },
+  "open_positions": [
+    {
+      "trade_id": "P-0113",
+      "mint": "ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
+      "symbol": "Bears",
+      "name": "The Fated Bears",
+      "pair_url": "https://dexscreener.com/solana/3994nnocsdguyirkpyzosj4fc8y3npzkpbtbjzaqf1d9",
+      "entry_usd": 10.08,
+      "current_value_usd": 10.1068,
+      "entry_price_usd": 8.568018001045963e-05,
+      "last_price_usd": 8.590821772455729e-05,
+      "stop_price_usd": 7.282815300889069e-05,
+      "pnl_usd": 0.0268,
+      "pnl_pct": 0.27,
+      "tp_stage": 0,
+      "signal_score": 72,
+      "dev_flat": true,
+      "top10_pct": 18.22,
+      "market_cap_usd": 85183.0,
+      "volume_h1_usd": 399400.49,
+      "liquidity_usd": 18858.61,
+      "holders": 3878,
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
+      "dexscreener_url": "https://dexscreener.com/solana/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump"
+    }
+  ],
   "recent_logs": [
+    {
+      "ts": "2026-12-21T17:55:35Z",
+      "level": "INFO",
+      "action": "LATENCY",
+      "symbol": "Bears",
+      "mint": "ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
+      "note": "P-0113 signal->fill 1878 ms (solana)"
+    },
+    {
+      "ts": "2026-12-21T17:55:35Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "Bears",
+      "mint": "ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
+      "note": "P-0113 $10.00 @ $0.00008568 | score=72 | no_history_halved_50pct | top10=18.22%"
+    },
+    {
+      "ts": "2026-12-21T17:52:30Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "BUBU",
+      "mint": "8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc",
+      "note": "score=80 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-21T17:51:11Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 223s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-21T17:47:27Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 95s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-21T17:43:49Z",
       "level": "WARN",
@@ -266,49 +355,29 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "Paper memecoin bot started (PID 1117122, strategy=v3-2026-12-20-asymmetric)"
-    },
-    {
-      "ts": "2026-12-21T16:30:18Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
-    },
-    {
-      "ts": "2026-12-21T16:30:16Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 122s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T16:25:53Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 428s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-21T16:18:45Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 1114331, strategy=v3-2026-12-20-asymmetric)"
-    },
-    {
-      "ts": "2026-12-21T16:18:44Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0113",
+      "strategy_version": "v3-2026-12-20-asymmetric",
+      "chain": "solana",
+      "ts": "2026-12-21T17:55:35Z",
+      "mint": "ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
+      "symbol": "Bears",
+      "action": "BUY",
+      "usd": 10.08,
+      "price_usd": 8.568018001045963e-05,
+      "signal_score": 72,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "signal_to_fill_ms": 1878,
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
+      "dexscreener_url": "https://dexscreener.com/solana/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump"
+    },
     {
       "trade_id": "P-0112",
       "strategy_version": "v3-2026-12-20-asymmetric",
@@ -944,26 +1013,6 @@
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
       "dexscreener_url": "https://dexscreener.com/solana/GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump"
-    },
-    {
-      "trade_id": "P-0083",
-      "ts": "2026-12-19T05:33:56Z",
-      "mint": "4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "symbol": "www",
-      "action": "BUY",
-      "usd": 25.0,
-      "price_usd": 6.437375728397427e-06,
-      "signal_score": 63,
-      "gate5_note": "no_history_halved_50pct",
-      "status": "WIN",
-      "pnl_usd": 7.8188,
-      "pnl_pct": 31.28,
-      "exit_reason": "TP3 (+57.2%)",
-      "closed_at": "2026-12-19T05:35:27Z",
-      "chain": "solana",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump",
-      "dexscreener_url": "https://dexscreener.com/solana/4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump"
     }
   ],
   "audit": {
