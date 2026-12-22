@@ -3,84 +3,84 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-22T15:42:16Z",
+  "updated_at": "2026-12-22T15:49:30Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 90.09,
+  "uptime_hours": 90.21,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 690.0186,
-    "open_value_usd": 9.4177,
-    "equity_usd": 699.4363,
-    "realized_pnl_usd": -299.9014,
-    "unrealized_pnl_usd": -0.6623,
-    "total_pnl_usd": -300.5637,
-    "total_pnl_pct": -30.06
+    "cash_usd": 698.5479,
+    "open_value_usd": 0,
+    "equity_usd": 698.5479,
+    "realized_pnl_usd": -301.4521,
+    "unrealized_pnl_usd": 0,
+    "total_pnl_usd": -301.4521,
+    "total_pnl_pct": -30.15
   },
   "stats": {
-    "cycles": 16000,
+    "cycles": 16032,
     "trade_count": 118,
-    "open_count": 1,
-    "closed_count": 117,
+    "open_count": 0,
+    "closed_count": 118,
     "green_count": 33,
-    "red_count": 84,
-    "win_rate_pct": 28.2,
-    "coins_scanned": 1011550,
-    "coins_signaled": 880,
-    "coins_rejected": 787,
+    "red_count": 85,
+    "win_rate_pct": 28.0,
+    "coins_scanned": 1013141,
+    "coins_signaled": 881,
+    "coins_rejected": 788,
     "rejects_by_gate": {
       "gate1_authority": 29,
       "gate2_sell_sim": 219,
       "gate3_liquidity": 144,
       "gate4_holders": 232,
       "gate5_creator": 14,
-      "gate6_chase_impact": 115,
+      "gate6_chase_impact": 116,
       "gate7_freshness": 34
     },
     "chain_scanned": {
-      "solana": 761660,
-      "base": 79295,
-      "bsc": 116075
+      "solana": 762954,
+      "base": 79417,
+      "bsc": 116250
     },
     "chain_prefilter_pass": {
       "bsc": 235,
       "base": 217
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.53,
-      "base": 0.36
+      "bsc": 0.0,
+      "base": 0.0
     },
     "cycle_sec_recent": [
-      1.63,
-      1.69,
-      1.72,
-      1.29,
-      1.54,
-      1.42,
-      2.09,
-      1.5,
-      1.55,
-      1.52,
-      1.45,
-      1.58,
-      1.63,
-      1.41,
-      1.27,
-      1.29,
-      1.92,
-      1.5,
-      1.32,
-      1.57,
-      1.56,
+      1.4,
+      1.46,
+      1.79,
+      1.78,
+      1.46,
       1.43,
-      2.51,
-      1.49,
-      1.41,
-      1.55,
+      3.03,
+      1.68,
+      1.76,
       1.73,
+      8.4,
+      1.42,
+      1.28,
       1.63,
-      1.75,
-      1.38
+      1.47,
+      1.4,
+      1.33,
+      1.36,
+      1.64,
+      1.61,
+      1.62,
+      1.55,
+      0.37,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
     ],
     "latency_ms": [
       4114,
@@ -119,8 +119,8 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 5840,
-      "low_liq": 144588,
-      "chg_m5_band": 7178,
+      "low_liq": 144933,
+      "chg_m5_band": 7207,
       "low_buy_ratio": 3834,
       "low_mcap": 859,
       "chg_h1_band": 1424,
@@ -130,20 +130,20 @@
     }
   },
   "signal_panel": {
-    "symbol": "KESTREL",
-    "score": 72,
+    "symbol": "Warte auf Signal",
+    "score": 0,
     "dev_wallet": {
-      "meter_pct": 72,
-      "flat": true,
-      "label": "0-Bag (kein Dump)"
+      "meter_pct": 0,
+      "flat": false,
+      "label": "Keine offene Position"
     },
     "whales": {
-      "meter_pct": 77,
-      "label": "Top-10: 10.6% (<25%)"
+      "meter_pct": 0,
+      "label": "–"
     },
     "insiders": {
-      "meter_pct": 90,
-      "label": "Kein Cluster erkannt"
+      "meter_pct": 0,
+      "label": "–"
     },
     "kols": {
       "meter_pct": 15,
@@ -151,57 +151,57 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": {
-    "mint": "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
-    "symbol": "KESTREL",
-    "name": "Kestrel",
-    "pair_url": "https://dexscreener.com/solana/3cveubrgu4bmqezdk41gnwjqxsmetanmzqr3xndtxdju",
-    "market_cap_usd": 161800.0,
-    "volume_h1_usd": 45380.6,
-    "liquidity_usd": 24771.16,
-    "holders": 324,
-    "entry_price_usd": 0.00017161870992501912,
-    "last_price_usd": 0.0001603426770173405,
-    "pnl_usd": -0.6623,
-    "pnl_pct": -6.57,
-    "dev_flat": true,
-    "signal_score": 72,
-    "tp_stage": 0,
-    "stop_price_usd": 0.00014587590343626624,
-    "chain": "solana",
-    "chain_label": "SOL",
-    "explorer_url": "https://solscan.io/token/G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
-    "dexscreener_url": "https://dexscreener.com/solana/G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump"
-  },
-  "open_positions": [
-    {
-      "trade_id": "P-0118",
-      "mint": "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
-      "symbol": "KESTREL",
-      "name": "Kestrel",
-      "pair_url": "https://dexscreener.com/solana/3cveubrgu4bmqezdk41gnwjqxsmetanmzqr3xndtxdju",
-      "entry_usd": 10.08,
-      "current_value_usd": 9.4177,
-      "entry_price_usd": 0.00017161870992501912,
-      "last_price_usd": 0.0001603426770173405,
-      "stop_price_usd": 0.00014587590343626624,
-      "pnl_usd": -0.6623,
-      "pnl_pct": -6.57,
-      "tp_stage": 0,
-      "signal_score": 72,
-      "dev_flat": true,
-      "top10_pct": 10.57,
-      "market_cap_usd": 161800.0,
-      "volume_h1_usd": 45380.6,
-      "liquidity_usd": 24771.16,
-      "holders": 324,
-      "chain": "solana",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
-      "dexscreener_url": "https://dexscreener.com/solana/G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump"
-    }
-  ],
+  "lead_position": null,
+  "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-22T15:48:50Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "KESTREL",
+      "mint": "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
+      "note": "P-0118 STOP_LOSS (-15.4%) | exit=$8.53 | total PnL=$-1.55 (-15.4%)"
+    },
+    {
+      "ts": "2026-12-22T15:48:50Z",
+      "level": "WARN",
+      "action": "LOSS_COOLDOWN",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "3 consecutive losses -> pausing new entries for 30m"
+    },
+    {
+      "ts": "2026-12-22T15:47:50Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 141s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-22T15:45:29Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 144s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-22T15:45:27Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 1451147, strategy=v3-2026-12-20-asymmetric)"
+    },
+    {
+      "ts": "2026-12-22T15:42:56Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "Trilly",
+      "mint": "DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump",
+      "note": "score=72 | Chased +3.79% vs signal price (limit <=+2.5%)"
+    },
     {
       "ts": "2026-12-22T15:32:28Z",
       "level": "WARN",
@@ -313,54 +313,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 101s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-22T14:46:31Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 82s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-22T14:45:09Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 95s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-22T14:41:28Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 468s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-22T14:33:40Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 94s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-22T14:29:55Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 191s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-22T14:26:44Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 100s gap (process frozen or blocked)"
     }
   ],
   "entries": [
@@ -376,10 +328,12 @@
       "price_usd": 0.00017161870992501912,
       "signal_score": 72,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0,
+      "status": "LOSS",
+      "pnl_usd": -1.5507,
+      "pnl_pct": -15.38,
       "signal_to_fill_ms": 1613,
+      "exit_reason": "STOP_LOSS (-15.4%)",
+      "closed_at": "2026-12-22T15:48:50Z",
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
       "dexscreener_url": "https://dexscreener.com/solana/G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump"
