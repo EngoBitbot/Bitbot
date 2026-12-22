@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-22T17:14:06Z",
+  "updated_at": "2026-12-22T17:19:09Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 91.62,
+  "uptime_hours": 91.7,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,14 +18,14 @@
     "total_pnl_pct": -30.15
   },
   "stats": {
-    "cycles": 16385,
+    "cycles": 16443,
     "trade_count": 118,
     "open_count": 0,
     "closed_count": 118,
     "green_count": 33,
     "red_count": 85,
     "win_rate_pct": 28.0,
-    "coins_scanned": 1032390,
+    "coins_scanned": 1036114,
     "coins_signaled": 884,
     "coins_rejected": 791,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 34
     },
     "chain_scanned": {
-      "solana": 778256,
-      "base": 81163,
-      "bsc": 118451
+      "solana": 781170,
+      "base": 81535,
+      "bsc": 118889
     },
     "chain_prefilter_pass": {
       "bsc": 235,
       "base": 217
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.37,
-      "base": 0.5
+      "bsc": 0.49,
+      "base": 0.49
     },
     "cycle_sec_recent": [
-      1.21,
-      1.18,
-      1.31,
-      1.08,
-      1.18,
-      1.17,
-      1.14,
-      1.17,
-      1.14,
-      1.21,
-      0.99,
-      1.03,
-      1.22,
-      1.23,
-      1.15,
-      0.99,
-      1.06,
-      1.22,
-      1.1,
-      1.33,
-      91.54,
-      1.36,
-      1.55,
-      1.13,
+      1.05,
       1.24,
+      1.26,
+      1.45,
+      1.13,
+      1.07,
       1.2,
-      1.03,
-      1.33,
+      1.61,
+      1.16,
+      1.23,
+      1.22,
+      1.25,
+      1.28,
       1.11,
-      1.06
+      1.29,
+      0.98,
+      1.12,
+      1.17,
+      1.1,
+      1.43,
+      1.34,
+      1.21,
+      1.31,
+      1.07,
+      0.97,
+      1.44,
+      1.19,
+      1.15,
+      1.19,
+      1.2
     ],
     "latency_ms": [
       4114,
@@ -119,7 +119,7 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 5840,
-      "low_liq": 148773,
+      "low_liq": 149539,
       "chg_m5_band": 7317,
       "low_buy_ratio": 3863,
       "low_mcap": 859,
@@ -1088,6 +1088,15 @@
         "max_price_usd": 0.0001768
       },
       {
+        "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
+        "symbol": "OBLIT",
+        "max_mult": 4.25,
+        "gate_failed": "gate2_sell_sim",
+        "reason": "Round-trip loss 12.49% / excess tax 7.22% (limit <3% tax, <6% total)",
+        "signal_price_usd": 9.516e-05,
+        "max_price_usd": 0.0004047
+      },
+      {
         "mint": "EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump",
         "symbol": "SLOP",
         "max_mult": 4.2,
@@ -1104,15 +1113,6 @@
         "reason": "Chased +167.59% vs signal price (limit <=+15%)",
         "signal_price_usd": 3.274e-06,
         "max_price_usd": 1.356e-05
-      },
-      {
-        "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
-        "symbol": "OBLIT",
-        "max_mult": 4.12,
-        "gate_failed": "gate2_sell_sim",
-        "reason": "Round-trip loss 12.49% / excess tax 7.22% (limit <3% tax, <6% total)",
-        "signal_price_usd": 9.516e-05,
-        "max_price_usd": 0.0003918
       }
     ],
     "passed_then_rugged": [
