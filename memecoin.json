@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-22T15:49:30Z",
+  "updated_at": "2026-12-22T16:00:32Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 90.21,
+  "uptime_hours": 90.39,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,7 +18,7 @@
     "total_pnl_pct": -30.15
   },
   "stats": {
-    "cycles": 16032,
+    "cycles": 16072,
     "trade_count": 118,
     "open_count": 0,
     "closed_count": 118,
@@ -51,36 +51,36 @@
       "base": 0.0
     },
     "cycle_sec_recent": [
-      1.4,
-      1.46,
-      1.79,
-      1.78,
-      1.46,
-      1.43,
-      3.03,
-      1.68,
-      1.76,
-      1.73,
-      8.4,
-      1.42,
-      1.28,
-      1.63,
-      1.47,
-      1.4,
-      1.33,
-      1.36,
-      1.64,
-      1.61,
-      1.62,
-      1.55,
-      0.37,
+      0.35,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
       0.0,
       0.0,
       0.0,
       0.0,
       0.0,
       0.0,
-      0.0
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.01
     ],
     "latency_ms": [
       4114,
@@ -154,6 +154,22 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-22T15:56:17Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 273s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-22T15:51:44Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 93s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-22T15:48:50Z",
       "level": "EXIT",
@@ -297,22 +313,6 @@
       "symbol": "PURRLO",
       "mint": "eJYXFmo74VD7icP9zepGnVuk8r3NchGt19GEq9kpump",
       "note": "score=72 | Falling knife -6.00% vs signal price (limit >=-2.0%)"
-    },
-    {
-      "ts": "2026-12-22T14:57:45Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 444s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-22T14:50:16Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 101s gap (process frozen or blocked)"
     }
   ],
   "entries": [
