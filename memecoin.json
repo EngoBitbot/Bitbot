@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-22T23:36:07Z",
+  "updated_at": "2026-12-22T23:41:38Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 97.99,
+  "uptime_hours": 98.08,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -30.37
   },
   "stats": {
-    "cycles": 17630,
+    "cycles": 17668,
     "trade_count": 121,
     "open_count": 0,
     "closed_count": 121,
     "green_count": 34,
     "red_count": 87,
     "win_rate_pct": 28.1,
-    "coins_scanned": 1114571,
-    "coins_signaled": 915,
-    "coins_rejected": 819,
+    "coins_scanned": 1116985,
+    "coins_signaled": 916,
+    "coins_rejected": 820,
     "rejects_by_gate": {
       "gate1_authority": 29,
       "gate2_sell_sim": 220,
-      "gate3_liquidity": 151,
+      "gate3_liquidity": 152,
       "gate4_holders": 240,
       "gate5_creator": 14,
       "gate6_chase_impact": 131,
       "gate7_freshness": 34
     },
     "chain_scanned": {
-      "solana": 843512,
-      "base": 88799,
-      "bsc": 127740
+      "solana": 845422,
+      "base": 89023,
+      "bsc": 128020
     },
     "chain_prefilter_pass": {
       "bsc": 238,
       "base": 218
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.4,
+      "bsc": 0.38,
       "base": 0.36
     },
     "cycle_sec_recent": [
-      1.46,
-      4.83,
-      1.2,
       1.34,
-      1.39,
-      1.48,
-      1.12,
-      1.19,
-      1.02,
-      1.19,
-      1.18,
-      4.59,
-      1.06,
-      1.11,
-      1.11,
-      1.21,
-      1.15,
-      1.12,
-      1.04,
-      1.49,
       1.09,
-      1.3,
-      1.08,
-      6.17,
-      1.39,
-      1.22,
-      1.14,
-      1.08,
-      1.29,
-      1.21
+      1.15,
+      1.54,
+      1.48,
+      1.1,
+      1.16,
+      1.04,
+      1.23,
+      1.41,
+      1.05,
+      111.14,
+      1.24,
+      1.23,
+      1.21,
+      1.35,
+      1.06,
+      1.33,
+      4.85,
+      1.49,
+      1.28,
+      1.04,
+      1.18,
+      1.2,
+      1.37,
+      1.11,
+      1.17,
+      1.21,
+      1.13,
+      1.09
     ],
     "latency_ms": [
       4114,
@@ -121,12 +121,12 @@
       4745
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 6427,
-      "low_liq": 164720,
-      "chg_m5_band": 8961,
+      "low_m5_buys": 6465,
+      "low_liq": 165179,
+      "chg_m5_band": 9007,
       "low_buy_ratio": 4984,
-      "low_mcap": 860,
-      "chg_h1_band": 1593,
+      "low_mcap": 866,
+      "chg_h1_band": 1597,
       "parabolic_top": 306,
       "low_m5_vol": 836,
       "low_h1_vol": 4
@@ -157,6 +157,22 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-22T23:40:38Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "KISHU",
+      "mint": "DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW",
+      "note": "score=66 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-22T23:39:35Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 115s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-22T23:35:32Z",
       "level": "INFO",
@@ -300,22 +316,6 @@
       "symbol": "PILLMAS",
       "mint": "GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump",
       "note": "score=76 | Chased +4.11% vs signal price (limit <=+2.5%)"
-    },
-    {
-      "ts": "2026-12-22T22:47:47Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 92s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-22T22:46:01Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "ROBO",
-      "mint": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
-      "note": "score=67 | No verified burned/locked (>=30d) LP found"
     }
   ],
   "entries": [
