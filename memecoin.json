@@ -3,29 +3,29 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-22T18:36:09Z",
+  "updated_at": "2026-12-22T18:43:24Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 92.99,
+  "uptime_hours": 93.11,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 688.4679,
-    "open_value_usd": 10.6547,
-    "equity_usd": 699.1226,
-    "realized_pnl_usd": -301.4521,
-    "unrealized_pnl_usd": 0.5747,
-    "total_pnl_usd": -300.8774,
-    "total_pnl_pct": -30.09
+    "cash_usd": 696.9427,
+    "open_value_usd": 0,
+    "equity_usd": 696.9427,
+    "realized_pnl_usd": -303.0573,
+    "unrealized_pnl_usd": 0,
+    "total_pnl_usd": -303.0573,
+    "total_pnl_pct": -30.31
   },
   "stats": {
-    "cycles": 16685,
+    "cycles": 16716,
     "trade_count": 119,
-    "open_count": 1,
-    "closed_count": 118,
+    "open_count": 0,
+    "closed_count": 119,
     "green_count": 33,
-    "red_count": 85,
-    "win_rate_pct": 28.0,
-    "coins_scanned": 1052330,
+    "red_count": 86,
+    "win_rate_pct": 27.7,
+    "coins_scanned": 1054502,
     "coins_signaled": 891,
     "coins_rejected": 797,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 34
     },
     "chain_scanned": {
-      "solana": 793832,
-      "base": 83185,
-      "bsc": 120793
+      "solana": 795574,
+      "base": 83373,
+      "bsc": 121035
     },
     "chain_prefilter_pass": {
       "bsc": 236,
       "base": 217
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.45,
-      "base": 0.38
+      "bsc": 0.37,
+      "base": 0.45
     },
     "cycle_sec_recent": [
+      1.5,
+      1.66,
+      1.89,
+      1.7,
+      7.22,
       1.18,
-      1.35,
-      1.37,
-      1.2,
-      1.33,
-      1.21,
+      1.15,
+      1.44,
+      1.5,
+      1.04,
+      1.13,
       1.23,
-      1.32,
-      1.06,
-      1.21,
-      3.71,
-      1.46,
-      1.3,
-      1.17,
-      1.37,
-      1.29,
-      1.28,
-      2.69,
-      1.41,
-      1.49,
-      1.49,
+      1.35,
+      1.24,
+      0.93,
+      1.08,
+      1.15,
+      1.13,
       1.34,
-      1.45,
-      1.45,
-      1.51,
-      1.41,
-      1.38,
-      1.43,
-      1.64,
-      1.54
+      1.24,
+      1.11,
+      6.93,
+      1.13,
+      1.19,
+      1.0,
+      1.19,
+      1.12,
+      1.23,
+      1.18,
+      1.1
     ],
     "latency_ms": [
       4114,
@@ -119,32 +119,32 @@
       1529
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 5849,
-      "low_liq": 152587,
-      "chg_m5_band": 7544,
-      "low_buy_ratio": 3964,
+      "low_m5_buys": 5852,
+      "low_liq": 152904,
+      "chg_m5_band": 7548,
+      "low_buy_ratio": 4025,
       "low_mcap": 859,
-      "chg_h1_band": 1447,
-      "parabolic_top": 246,
+      "chg_h1_band": 1448,
+      "parabolic_top": 250,
       "low_m5_vol": 825,
       "low_h1_vol": 4
     }
   },
   "signal_panel": {
-    "symbol": "MUNARA",
-    "score": 81,
+    "symbol": "Warte auf Signal",
+    "score": 0,
     "dev_wallet": {
-      "meter_pct": 72,
-      "flat": true,
-      "label": "0-Bag (kein Dump)"
+      "meter_pct": 0,
+      "flat": false,
+      "label": "Keine offene Position"
     },
     "whales": {
-      "meter_pct": 47,
-      "label": "Top-10: 23.9% (<25%)"
+      "meter_pct": 0,
+      "label": "–"
     },
     "insiders": {
-      "meter_pct": 90,
-      "label": "Kein Cluster erkannt"
+      "meter_pct": 0,
+      "label": "–"
     },
     "kols": {
       "meter_pct": 15,
@@ -152,57 +152,33 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": {
-    "mint": "6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump",
-    "symbol": "MUNARA",
-    "name": "Munara",
-    "pair_url": "https://dexscreener.com/solana/c5u6lybj5wsvumrupf5rgguccg4biv2wiqz8fgtjhbnr",
-    "market_cap_usd": 69850.0,
-    "volume_h1_usd": 162243.79,
-    "liquidity_usd": 16190.44,
-    "holders": 1662,
-    "entry_price_usd": 6.40466884141511e-05,
-    "last_price_usd": 6.769797862019482e-05,
-    "pnl_usd": 0.5747,
-    "pnl_pct": 5.7,
-    "dev_flat": true,
-    "signal_score": 81,
-    "tp_stage": 0,
-    "stop_price_usd": 5.4439685152028433e-05,
-    "chain": "solana",
-    "chain_label": "SOL",
-    "explorer_url": "https://solscan.io/token/6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump",
-    "dexscreener_url": "https://dexscreener.com/solana/6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump"
-  },
-  "open_positions": [
-    {
-      "trade_id": "P-0119",
-      "mint": "6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump",
-      "symbol": "MUNARA",
-      "name": "Munara",
-      "pair_url": "https://dexscreener.com/solana/c5u6lybj5wsvumrupf5rgguccg4biv2wiqz8fgtjhbnr",
-      "entry_usd": 10.08,
-      "current_value_usd": 10.6547,
-      "entry_price_usd": 6.40466884141511e-05,
-      "last_price_usd": 6.769797862019482e-05,
-      "stop_price_usd": 5.4439685152028433e-05,
-      "pnl_usd": 0.5747,
-      "pnl_pct": 5.7,
-      "tp_stage": 0,
-      "signal_score": 81,
-      "dev_flat": true,
-      "top10_pct": 23.87,
-      "market_cap_usd": 69850.0,
-      "volume_h1_usd": 162243.79,
-      "liquidity_usd": 16190.44,
-      "holders": 1662,
-      "chain": "solana",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump",
-      "dexscreener_url": "https://dexscreener.com/solana/6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump"
-    }
-  ],
+  "lead_position": null,
+  "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-22T18:41:06Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 187s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-22T18:37:59Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 94s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-22T18:37:58Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "MUNARA",
+      "mint": "6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump",
+      "note": "P-0119 STOP_LOSS (-15.9%) | exit=$8.47 | total PnL=$-1.61 (-15.9%)"
+    },
     {
       "ts": "2026-12-22T18:35:00Z",
       "level": "INFO",
@@ -338,30 +314,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 390s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-22T17:26:22Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 95s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-22T17:22:27Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 68s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-22T17:22:27Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "SGRINCH",
-      "mint": "49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump",
-      "note": "score=72 | Price impact 2.06% (limit <=1.2%)"
     }
   ],
   "entries": [
@@ -377,10 +329,12 @@
       "price_usd": 6.40466884141511e-05,
       "signal_score": 81,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0,
+      "status": "LOSS",
+      "pnl_usd": -1.6052,
+      "pnl_pct": -15.92,
       "signal_to_fill_ms": 1529,
+      "exit_reason": "STOP_LOSS (-15.9%)",
+      "closed_at": "2026-12-22T18:37:58Z",
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump",
       "dexscreener_url": "https://dexscreener.com/solana/6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump"
