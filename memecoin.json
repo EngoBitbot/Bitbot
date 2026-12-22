@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-22T17:04:10Z",
+  "updated_at": "2026-12-22T17:14:06Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 91.45,
+  "uptime_hours": 91.62,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,29 +18,29 @@
     "total_pnl_pct": -30.15
   },
   "stats": {
-    "cycles": 16344,
+    "cycles": 16385,
     "trade_count": 118,
     "open_count": 0,
     "closed_count": 118,
     "green_count": 33,
     "red_count": 85,
     "win_rate_pct": 28.0,
-    "coins_scanned": 1029526,
-    "coins_signaled": 883,
-    "coins_rejected": 790,
+    "coins_scanned": 1032390,
+    "coins_signaled": 884,
+    "coins_rejected": 791,
     "rejects_by_gate": {
       "gate1_authority": 29,
       "gate2_sell_sim": 219,
       "gate3_liquidity": 144,
       "gate4_holders": 232,
       "gate5_creator": 14,
-      "gate6_chase_impact": 118,
+      "gate6_chase_impact": 119,
       "gate7_freshness": 34
     },
     "chain_scanned": {
-      "solana": 776003,
-      "base": 80867,
-      "bsc": 118136
+      "solana": 778256,
+      "base": 81163,
+      "bsc": 118451
     },
     "chain_prefilter_pass": {
       "bsc": 235,
@@ -48,39 +48,39 @@
     },
     "evm_last_cycle_sec": {
       "bsc": 0.37,
-      "base": 0.36
+      "base": 0.5
     },
     "cycle_sec_recent": [
-      1.01,
-      1.02,
-      1.25,
-      1.32,
       1.21,
-      1.2,
-      1.01,
-      1.24,
-      1.31,
-      1.23,
-      1.24,
-      1.23,
-      1.2,
-      1.1,
-      1.24,
-      1.14,
-      1.15,
-      1.06,
-      1.43,
-      1.24,
-      1.24,
-      1.34,
-      2.14,
-      1.2,
-      1.09,
-      1.28,
-      1.12,
-      1.32,
       1.18,
-      0.97
+      1.31,
+      1.08,
+      1.18,
+      1.17,
+      1.14,
+      1.17,
+      1.14,
+      1.21,
+      0.99,
+      1.03,
+      1.22,
+      1.23,
+      1.15,
+      0.99,
+      1.06,
+      1.22,
+      1.1,
+      1.33,
+      91.54,
+      1.36,
+      1.55,
+      1.13,
+      1.24,
+      1.2,
+      1.03,
+      1.33,
+      1.11,
+      1.06
     ],
     "latency_ms": [
       4114,
@@ -119,8 +119,8 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 5840,
-      "low_liq": 148257,
-      "chg_m5_band": 7312,
+      "low_liq": 148773,
+      "chg_m5_band": 7317,
       "low_buy_ratio": 3863,
       "low_mcap": 859,
       "chg_h1_band": 1424,
@@ -154,6 +154,30 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-22T17:13:25Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 299s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-22T17:08:23Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 96s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-22T17:04:44Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "SGRINCH",
+      "mint": "49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump",
+      "note": "score=72 | Falling knife -2.12% vs signal price (limit >=-2.0%)"
+    },
     {
       "ts": "2026-12-22T16:53:02Z",
       "level": "WARN",
@@ -289,30 +313,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 273s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-22T15:51:44Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 93s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-22T15:48:50Z",
-      "level": "EXIT",
-      "action": "PAPER_SELL",
-      "symbol": "KESTREL",
-      "mint": "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
-      "note": "P-0118 STOP_LOSS (-15.4%) | exit=$8.53 | total PnL=$-1.55 (-15.4%)"
-    },
-    {
-      "ts": "2026-12-22T15:48:50Z",
-      "level": "WARN",
-      "action": "LOSS_COOLDOWN",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "3 consecutive losses -> pausing new entries for 30m"
     }
   ],
   "entries": [
@@ -1106,13 +1106,13 @@
         "max_price_usd": 1.356e-05
       },
       {
-        "mint": "4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump",
-        "symbol": "1B",
-        "max_mult": 4.0,
-        "gate_failed": "gate4_holders",
-        "reason": "Real top-10 holders = 31.45% (limit <30%)",
-        "signal_price_usd": 1.511e-05,
-        "max_price_usd": 6.04e-05
+        "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
+        "symbol": "OBLIT",
+        "max_mult": 4.12,
+        "gate_failed": "gate2_sell_sim",
+        "reason": "Round-trip loss 12.49% / excess tax 7.22% (limit <3% tax, <6% total)",
+        "signal_price_usd": 9.516e-05,
+        "max_price_usd": 0.0003918
       }
     ],
     "passed_then_rugged": [
