@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-23T08:40:27Z",
+  "updated_at": "2026-12-23T08:48:37Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 107.06,
+  "uptime_hours": 107.19,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,14 +18,14 @@
     "total_pnl_pct": -30.37
   },
   "stats": {
-    "cycles": 19276,
+    "cycles": 19316,
     "trade_count": 121,
     "open_count": 0,
     "closed_count": 121,
     "green_count": 34,
     "red_count": 87,
     "win_rate_pct": 28.1,
-    "coins_scanned": 1224523,
+    "coins_scanned": 1227381,
     "coins_signaled": 931,
     "coins_rejected": 835,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 34
     },
     "chain_scanned": {
-      "solana": 932167,
-      "base": 97755,
-      "bsc": 140081
+      "solana": 934464,
+      "base": 97982,
+      "bsc": 140415
     },
     "chain_prefilter_pass": {
       "bsc": 239,
       "base": 220
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.51,
-      "base": 0.43
+      "bsc": 0.36,
+      "base": 0.34
     },
     "cycle_sec_recent": [
-      2.16,
-      1.1,
-      1.1,
-      1.18,
-      1.41,
-      1.13,
-      1.1,
       1.06,
-      1.01,
-      1.08,
-      1.11,
-      1.27,
+      1.17,
+      0.99,
       1.04,
+      1.14,
+      1.14,
+      1.82,
+      1.31,
+      1.01,
+      1.03,
+      1.06,
+      1.05,
       1.24,
-      1.16,
-      1.21,
-      1.15,
-      1.37,
       1.07,
-      90.82,
-      1.19,
-      1.49,
-      1.11,
-      1.24,
-      1.09,
-      1.24,
-      1.1,
-      1.26,
-      1.23,
-      1.26
+      0.99,
+      1.22,
+      1.08,
+      1.18,
+      1.01,
+      1.07,
+      1.13,
+      1.06,
+      1.03,
+      1.29,
+      1.31,
+      1.06,
+      1.32,
+      1.33,
+      1.06,
+      1.14
     ],
     "latency_ms": [
       4114,
@@ -122,13 +122,13 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 8703,
-      "low_liq": 189107,
-      "chg_m5_band": 10354,
-      "low_buy_ratio": 6044,
+      "low_liq": 189710,
+      "chg_m5_band": 10362,
+      "low_buy_ratio": 6051,
       "low_mcap": 996,
-      "chg_h1_band": 1855,
+      "chg_h1_band": 1859,
       "parabolic_top": 401,
-      "low_m5_vol": 936,
+      "low_m5_vol": 937,
       "low_h1_vol": 4
     }
   },
@@ -157,6 +157,22 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-23T08:46:34Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 201s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-23T08:43:13Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 93s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-23T08:39:40Z",
       "level": "WARN",
@@ -300,22 +316,6 @@
       "symbol": "LMEOW",
       "mint": "4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND",
       "note": "score=69 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-23T07:04:58Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 594s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-23T06:52:44Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 1640577, strategy=v3-2026-12-20-asymmetric)"
     }
   ],
   "entries": [
