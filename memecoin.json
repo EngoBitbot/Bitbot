@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-23T21:52:43Z",
+  "updated_at": "2026-12-23T22:03:47Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 120.26,
+  "uptime_hours": 120.45,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,7 +18,7 @@
     "total_pnl_pct": -30.86
   },
   "stats": {
-    "cycles": 21657,
+    "cycles": 21699,
     "trade_count": 123,
     "open_count": 0,
     "closed_count": 123,
@@ -53,6 +53,9 @@
     "cycle_sec_recent": [
       0.0,
       0.0,
+      0.05,
+      0.03,
+      0.37,
       0.0,
       0.0,
       0.0,
@@ -65,10 +68,7 @@
       0.0,
       0.0,
       0.0,
-      0.01,
       0.0,
-      0.0,
-      0.35,
       0.0,
       0.0,
       0.0,
@@ -159,6 +159,22 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-23T22:01:37Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 364s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-23T21:55:33Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 100s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-23T21:51:38Z",
       "level": "WARN",
@@ -302,22 +318,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 95s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-23T20:51:14Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 681s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-23T20:39:53Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 93s gap (process frozen or blocked)"
     }
   ],
   "entries": [
