@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-23T04:06:15Z",
+  "updated_at": "2026-12-23T04:13:29Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 102.49,
+  "uptime_hours": 102.61,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -30.37
   },
   "stats": {
-    "cycles": 18388,
+    "cycles": 18415,
     "trade_count": 121,
     "open_count": 0,
     "closed_count": 121,
     "green_count": 34,
     "red_count": 87,
     "win_rate_pct": 28.1,
-    "coins_scanned": 1164793,
-    "coins_signaled": 920,
-    "coins_rejected": 824,
+    "coins_scanned": 1166550,
+    "coins_signaled": 922,
+    "coins_rejected": 826,
     "rejects_by_gate": {
       "gate1_authority": 29,
       "gate2_sell_sim": 221,
       "gate3_liquidity": 152,
       "gate4_holders": 240,
       "gate5_creator": 15,
-      "gate6_chase_impact": 133,
+      "gate6_chase_impact": 135,
       "gate7_freshness": 34
     },
     "chain_scanned": {
-      "solana": 883904,
-      "base": 93117,
-      "bsc": 133252
+      "solana": 885311,
+      "base": 93257,
+      "bsc": 133462
     },
     "chain_prefilter_pass": {
       "bsc": 238,
       "base": 218
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.35,
-      "base": 0.51
+      "bsc": 0.43,
+      "base": 0.34
     },
     "cycle_sec_recent": [
-      1.07,
-      1.11,
-      2.23,
-      1.1,
-      1.52,
-      1.42,
-      1.38,
-      1.3,
-      1.07,
-      1.29,
-      1.37,
-      1.1,
-      1.28,
-      1.14,
-      1.08,
-      1.01,
-      1.14,
-      1.05,
-      1.32,
-      1.07,
-      1.26,
-      1.25,
-      1.06,
-      1.0,
-      1.19,
-      1.0,
-      1.16,
       1.15,
       1.08,
-      1.07
+      1.07,
+      1.23,
+      1.02,
+      1.22,
+      1.36,
+      6.54,
+      1.39,
+      1.08,
+      1.05,
+      1.03,
+      1.02,
+      1.09,
+      1.15,
+      1.13,
+      1.26,
+      1.02,
+      1.09,
+      1.44,
+      1.07,
+      1.04,
+      1.25,
+      1.07,
+      1.21,
+      1.41,
+      1.14,
+      5.87,
+      1.05,
+      1.06
     ],
     "latency_ms": [
       4114,
@@ -121,12 +121,12 @@
       4745
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 7388,
-      "low_liq": 174839,
-      "chg_m5_band": 9695,
+      "low_m5_buys": 7449,
+      "low_liq": 175244,
+      "chg_m5_band": 9719,
       "low_buy_ratio": 5600,
-      "low_mcap": 914,
-      "chg_h1_band": 1791,
+      "low_mcap": 919,
+      "chg_h1_band": 1798,
       "parabolic_top": 330,
       "low_m5_vol": 861,
       "low_h1_vol": 4
@@ -157,6 +157,38 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-23T04:13:16Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "zSDOGE",
+      "mint": "tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump",
+      "note": "score=77 | Falling knife -15.94% vs signal price (limit >=-2.0%)"
+    },
+    {
+      "ts": "2026-12-23T04:11:30Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 209s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-23T04:11:30Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "SOLG",
+      "mint": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
+      "note": "score=66 | Price impact 1.93% (limit <=1.2%)"
+    },
+    {
+      "ts": "2026-12-23T04:08:01Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 95s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-23T04:04:06Z",
       "level": "WARN",
@@ -284,38 +316,6 @@
       "symbol": "ZECC",
       "mint": "HoJRTPVJT5piBm6zUBsJdtVR2eApcLqa5JRYQ1dVpump",
       "note": "score=77 | Falling knife -10.46% vs signal price (limit >=-2.0%)"
-    },
-    {
-      "ts": "2026-12-23T02:44:55Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 929s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-23T02:29:25Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 95s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-23T02:25:41Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 194s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-23T02:22:26Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 93s gap (process frozen or blocked)"
     }
   ],
   "entries": [
