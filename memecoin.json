@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-24T17:19:28Z",
+  "updated_at": "2026-12-24T17:30:19Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 139.71,
+  "uptime_hours": 139.89,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,14 +18,14 @@
     "total_pnl_pct": -29.64
   },
   "stats": {
-    "cycles": 25146,
+    "cycles": 25177,
     "trade_count": 127,
     "open_count": 0,
     "closed_count": 127,
     "green_count": 37,
     "red_count": 90,
     "win_rate_pct": 29.1,
-    "coins_scanned": 1605521,
+    "coins_scanned": 1607567,
     "coins_signaled": 997,
     "coins_rejected": 899,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 43
     },
     "chain_scanned": {
-      "solana": 1235645,
-      "base": 129093,
-      "bsc": 186263
+      "solana": 1237317,
+      "base": 129247,
+      "bsc": 186483
     },
     "chain_prefilter_pass": {
       "bsc": 243,
       "base": 220
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.47,
+      "bsc": 0.36,
       "base": 0.35
     },
     "cycle_sec_recent": [
-      1.08,
-      1.04,
-      1.03,
-      1.53,
-      1.04,
-      1.21,
-      102.25,
-      1.51,
-      1.7,
-      1.18,
-      2.24,
-      1.33,
-      1.06,
-      1.07,
-      1.32,
-      1.28,
-      1.07,
-      1.22,
-      1.12,
-      1.24,
-      1.35,
-      7.23,
-      1.23,
-      1.08,
-      1.04,
-      1.21,
+      1.17,
       1.02,
-      1.12,
-      1.39,
-      1.03
+      1.06,
+      90.95,
+      1.23,
+      1.81,
+      1.38,
+      1.14,
+      1.34,
+      1.06,
+      1.08,
+      1.24,
+      1.07,
+      1.46,
+      1.02,
+      1.06,
+      1.22,
+      1.33,
+      1.09,
+      1.1,
+      1.3,
+      1.13,
+      1.23,
+      0.98,
+      1.02,
+      1.13,
+      1.04,
+      1.17,
+      1.34,
+      1.3
     ],
     "latency_ms": [
       4114,
@@ -128,12 +128,12 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 9580,
-      "low_liq": 264410,
-      "chg_m5_band": 15650,
-      "low_buy_ratio": 8597,
+      "low_liq": 264787,
+      "chg_m5_band": 15663,
+      "low_buy_ratio": 8653,
       "low_mcap": 1388,
       "chg_h1_band": 2888,
-      "parabolic_top": 608,
+      "parabolic_top": 623,
       "low_m5_vol": 1187,
       "low_h1_vol": 4
     }
@@ -163,6 +163,22 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-24T17:28:10Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 408s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-24T17:21:19Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 95s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-24T17:18:44Z",
       "level": "INFO",
@@ -306,22 +322,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 394s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-24T16:11:46Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "DONOR",
-      "mint": "0x70e07d1f3b4b88c991d8a5825e99a9d17cac7777",
-      "note": "score=70 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-24T16:11:46Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 97s gap (process frozen or blocked)"
     }
   ],
   "entries": [
@@ -1034,6 +1034,15 @@
         "max_price_usd": 0.007402
       },
       {
+        "mint": "BRpkvjGxGx2xNLPru6Ju5x5KAWDyLsqr4X9A8VpRGHrw",
+        "symbol": "USQR",
+        "max_mult": 61.34,
+        "gate_failed": "gate3_liquidity",
+        "reason": "No verified burned/locked (>=30d) LP found",
+        "signal_price_usd": 9.944e-05,
+        "max_price_usd": 0.0061
+      },
+      {
         "mint": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump",
         "symbol": "TRD",
         "max_mult": 13.93,
@@ -1113,15 +1122,6 @@
         "reason": "Creator rugged 2 of last 9 launches (limit <2)",
         "signal_price_usd": 6.539e-06,
         "max_price_usd": 2.745e-05
-      },
-      {
-        "mint": "5YGpfVhgegkmXxc8MHfHxqJ1f5KirBkraXZX5KoVpump",
-        "symbol": "elon",
-        "max_mult": 4.14,
-        "gate_failed": "gate6_chase_impact",
-        "reason": "Chased +167.59% vs signal price (limit <=+15%)",
-        "signal_price_usd": 3.274e-06,
-        "max_price_usd": 1.356e-05
       }
     ],
     "passed_then_rugged": [
