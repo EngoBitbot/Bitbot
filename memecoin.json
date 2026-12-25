@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-25T04:04:35Z",
+  "updated_at": "2026-12-25T04:11:53Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 150.46,
+  "uptime_hours": 150.58,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -29.64
   },
   "stats": {
-    "cycles": 27070,
+    "cycles": 27110,
     "trade_count": 127,
     "open_count": 0,
     "closed_count": 127,
     "green_count": 37,
     "red_count": 90,
     "win_rate_pct": 29.1,
-    "coins_scanned": 1728268,
-    "coins_signaled": 1037,
-    "coins_rejected": 942,
+    "coins_scanned": 1730831,
+    "coins_signaled": 1039,
+    "coins_rejected": 944,
     "rejects_by_gate": {
       "gate1_authority": 32,
       "gate2_sell_sim": 228,
       "gate3_liquidity": 174,
       "gate4_holders": 259,
       "gate5_creator": 23,
-      "gate6_chase_impact": 179,
-      "gate7_freshness": 47
+      "gate6_chase_impact": 180,
+      "gate7_freshness": 48
     },
     "chain_scanned": {
-      "solana": 1332837,
-      "base": 139003,
-      "bsc": 201908
+      "solana": 1334898,
+      "base": 139185,
+      "bsc": 202228
     },
     "chain_prefilter_pass": {
       "bsc": 249,
       "base": 220
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.42,
-      "base": 0.33
+      "bsc": 0.46,
+      "base": 0.34
     },
     "cycle_sec_recent": [
-      1.02,
-      1.1,
-      1.31,
-      1.03,
-      1.21,
-      1.12,
-      0.97,
-      1.25,
       1.01,
-      1.29,
-      1.05,
-      1.21,
-      0.99,
-      1.03,
-      1.07,
-      1.16,
-      1.84,
-      1.29,
-      1.09,
-      1.31,
       1.2,
-      1.05,
-      1.23,
-      1.06,
-      1.33,
-      1.14,
+      1.13,
+      1.2,
+      6.0,
+      90.87,
+      12.14,
       1.02,
+      1.25,
+      0.99,
+      1.06,
+      1.09,
       1.05,
-      1.11,
-      1.04
+      1.14,
+      1.04,
+      1.08,
+      1.0,
+      1.29,
+      1.08,
+      1.26,
+      1.05,
+      1.04,
+      1.01,
+      1.07,
+      1.09,
+      1.27,
+      1.04,
+      1.18,
+      1.12,
+      1.03
     ],
     "latency_ms": [
       4114,
@@ -127,12 +127,12 @@
       4904
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 10045,
-      "low_liq": 292692,
-      "chg_m5_band": 19066,
+      "low_m5_buys": 10125,
+      "low_liq": 293056,
+      "chg_m5_band": 19126,
       "low_buy_ratio": 10252,
-      "low_mcap": 1551,
-      "chg_h1_band": 3428,
+      "low_mcap": 1576,
+      "chg_h1_band": 3430,
       "parabolic_top": 748,
       "low_m5_vol": 1263,
       "low_h1_vol": 4
@@ -163,6 +163,38 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-25T04:09:52Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 147s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-25T04:09:51Z",
+      "level": "INFO",
+      "action": "REJECT[gate7_freshness]",
+      "symbol": "JESUS",
+      "mint": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
+      "note": "score=77 | Gate data stale (>10s): creator_history=692.8s"
+    },
+    {
+      "ts": "2026-12-25T04:07:25Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 93s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-25T04:05:52Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "PS5",
+      "mint": "7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump",
+      "note": "score=67 | Falling knife -11.84% vs signal price (limit >=-2.0%)"
+    },
     {
       "ts": "2026-12-25T04:03:23Z",
       "level": "WARN",
@@ -290,38 +322,6 @@
       "symbol": "call",
       "mint": "3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump",
       "note": "score=66 | Falling knife -76.12% vs signal price (limit >=-2.0%)"
-    },
-    {
-      "ts": "2026-12-25T02:56:33Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 275s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-25T02:56:32Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "SANTAKEK",
-      "mint": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
-      "note": "score=81 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-25T02:56:28Z",
-      "level": "INFO",
-      "action": "REJECT[gate7_freshness]",
-      "symbol": "JESUS",
-      "mint": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
-      "note": "score=0 | RugCheck report failed: The read operation timed out"
-    },
-    {
-      "ts": "2026-12-25T02:51:58Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 102s gap (process frozen or blocked)"
     }
   ],
   "entries": [
