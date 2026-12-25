@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-25T17:26:34Z",
+  "updated_at": "2026-12-25T17:45:24Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 163.83,
+  "uptime_hours": 164.14,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,14 +18,14 @@
     "total_pnl_pct": -29.91
   },
   "stats": {
-    "cycles": 29363,
+    "cycles": 29404,
     "trade_count": 128,
     "open_count": 0,
     "closed_count": 128,
     "green_count": 37,
     "red_count": 91,
     "win_rate_pct": 28.9,
-    "coins_scanned": 1872056,
+    "coins_scanned": 1874452,
     "coins_signaled": 1068,
     "coins_rejected": 973,
     "rejects_by_gate": {
@@ -38,48 +38,48 @@
       "gate7_freshness": 49
     },
     "chain_scanned": {
-      "solana": 1446693,
-      "base": 150789,
-      "bsc": 220054
+      "solana": 1448571,
+      "base": 150993,
+      "bsc": 220368
     },
     "chain_prefilter_pass": {
       "bsc": 249,
       "base": 222
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.46,
-      "base": 0.35
+      "bsc": 0.43,
+      "base": 0.46
     },
     "cycle_sec_recent": [
-      2.02,
-      1.89,
-      1.72,
-      1.92,
-      2.0,
-      1.98,
-      1.92,
-      12.46,
-      1.43,
-      1.2,
-      1.05,
+      1.08,
       1.16,
-      1.14,
-      1.13,
-      1.06,
-      1.23,
-      1.21,
-      1.31,
-      1.1,
-      1.18,
-      1.07,
-      1.1,
-      1.15,
-      1.2,
-      1.05,
-      1.16,
-      1.02,
       1.22,
-      1.21,
+      1.04,
+      1.12,
+      1.3,
+      1.18,
+      1.42,
+      1.22,
+      1.0,
+      1.72,
+      1.29,
+      1.12,
+      1.46,
+      1.16,
+      90.99,
+      8.35,
+      2.01,
+      1.22,
+      1.26,
+      1.04,
+      1.25,
+      1.03,
+      1.19,
+      1.72,
+      1.2,
+      1.81,
+      1.09,
+      1.43,
       1.28
     ],
     "latency_ms": [
@@ -129,11 +129,11 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 11173,
-      "low_liq": 312860,
-      "chg_m5_band": 20660,
-      "low_buy_ratio": 11092,
+      "low_liq": 313368,
+      "chg_m5_band": 20707,
+      "low_buy_ratio": 11137,
       "low_mcap": 1665,
-      "chg_h1_band": 3717,
+      "chg_h1_band": 3721,
       "parabolic_top": 803,
       "low_m5_vol": 1268,
       "low_h1_vol": 4
@@ -164,6 +164,30 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-25T17:44:13Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 757s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-25T17:31:36Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 95s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-25T17:27:57Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 83s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-25T17:24:37Z",
       "level": "WARN",
@@ -299,30 +323,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 136s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-25T16:15:48Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 105s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-25T16:12:00Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 230s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-25T16:11:59Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "REPL",
-      "mint": "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL",
-      "note": "score=66 | No verified burned/locked (>=30d) LP found"
     }
   ],
   "entries": [
