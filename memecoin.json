@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-25T10:26:18Z",
+  "updated_at": "2026-12-25T10:31:25Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 156.82,
+  "uptime_hours": 156.91,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -29.64
   },
   "stats": {
-    "cycles": 28190,
+    "cycles": 28248,
     "trade_count": 127,
     "open_count": 0,
     "closed_count": 127,
     "green_count": 37,
     "red_count": 90,
     "win_rate_pct": 29.1,
-    "coins_scanned": 1799096,
-    "coins_signaled": 1058,
-    "coins_rejected": 964,
+    "coins_scanned": 1803018,
+    "coins_signaled": 1060,
+    "coins_rejected": 966,
     "rejects_by_gate": {
       "gate1_authority": 32,
       "gate2_sell_sim": 229,
-      "gate3_liquidity": 188,
+      "gate3_liquidity": 190,
       "gate4_holders": 262,
       "gate5_creator": 23,
       "gate6_chase_impact": 181,
       "gate7_freshness": 49
     },
     "chain_scanned": {
-      "solana": 1389435,
-      "base": 144546,
-      "bsc": 210595
+      "solana": 1392690,
+      "base": 144806,
+      "bsc": 211002
     },
     "chain_prefilter_pass": {
       "bsc": 249,
       "base": 222
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.46,
+      "bsc": 0.45,
       "base": 0.34
     },
     "cycle_sec_recent": [
-      1.37,
-      1.19,
-      4.85,
-      0.99,
-      1.2,
+      1.81,
+      2.41,
+      2.11,
+      4.67,
+      2.07,
+      1.7,
+      2.22,
+      1.95,
+      5.07,
+      1.05,
+      1.11,
+      1.14,
+      1.14,
+      1.03,
       1.17,
-      1.02,
-      1.17,
-      1.57,
-      1.16,
-      1.1,
-      1.23,
-      1.13,
-      1.2,
-      1.15,
-      1.32,
-      1.22,
-      1.21,
-      2.2,
-      1.09,
-      1.32,
+      1.06,
+      1.38,
       1.04,
-      1.16,
-      1.16,
-      1.15,
-      1.17,
-      1.52,
-      1.1,
-      1.13,
-      1.04
+      1.69,
+      1.31,
+      1.02,
+      1.19,
+      1.07,
+      1.39,
+      1.12,
+      1.2,
+      1.24,
+      1.11,
+      1.0,
+      1.2
     ],
     "latency_ms": [
       4114,
@@ -128,11 +128,11 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 11173,
-      "low_liq": 302063,
-      "chg_m5_band": 19893,
-      "low_buy_ratio": 10561,
+      "low_liq": 302445,
+      "chg_m5_band": 19931,
+      "low_buy_ratio": 10618,
       "low_mcap": 1657,
-      "chg_h1_band": 3601,
+      "chg_h1_band": 3619,
       "parabolic_top": 780,
       "low_m5_vol": 1264,
       "low_h1_vol": 4
@@ -163,6 +163,22 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-25T10:29:33Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "KEKMAS",
+      "mint": "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump",
+      "note": "score=85 | No verified burned/locked (>=30d) LP found"
+    },
+    {
+      "ts": "2026-12-25T10:29:05Z",
+      "level": "INFO",
+      "action": "REJECT[gate3_liquidity]",
+      "symbol": "DSI",
+      "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
+      "note": "score=77 | No verified burned/locked (>=30d) LP found"
+    },
     {
       "ts": "2026-12-25T10:25:18Z",
       "level": "WARN",
@@ -306,22 +322,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 82s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-25T09:17:01Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "DSI",
-      "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
-      "note": "score=77 | No verified burned/locked (>=30d) LP found"
-    },
-    {
-      "ts": "2026-12-25T09:16:22Z",
-      "level": "INFO",
-      "action": "REJECT[gate3_liquidity]",
-      "symbol": "ULTRON",
-      "mint": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
-      "note": "score=90 | No verified burned/locked (>=30d) LP found"
     }
   ],
   "entries": [
@@ -1090,11 +1090,11 @@
       {
         "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
         "symbol": "DSI",
-        "max_mult": 5.01,
+        "max_mult": 5.12,
         "gate_failed": "gate3_liquidity",
         "reason": "No verified burned/locked (>=30d) LP found",
         "signal_price_usd": 7.937e-05,
-        "max_price_usd": 0.000398
+        "max_price_usd": 0.0004061
       },
       {
         "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
