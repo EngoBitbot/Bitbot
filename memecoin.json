@@ -3,87 +3,86 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-26T23:13:41Z",
+  "updated_at": "2026-12-26T23:28:36Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 193.61,
+  "uptime_hours": 193.86,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 699.6995,
+    "cash_usd": 698.1569,
     "open_value_usd": 0,
-    "equity_usd": 699.6995,
-    "realized_pnl_usd": -300.3005,
+    "equity_usd": 698.1569,
+    "realized_pnl_usd": -301.8431,
     "unrealized_pnl_usd": 0,
-    "total_pnl_usd": -300.3005,
-    "total_pnl_pct": -30.03
+    "total_pnl_usd": -301.8431,
+    "total_pnl_pct": -30.18
   },
   "stats": {
-    "cycles": 34785,
-    "trade_count": 137,
+    "cycles": 34857,
+    "trade_count": 138,
     "open_count": 0,
-    "closed_count": 137,
+    "closed_count": 138,
     "green_count": 40,
-    "red_count": 97,
-    "win_rate_pct": 29.2,
-    "coins_scanned": 2204005,
-    "coins_signaled": 1135,
-    "coins_rejected": 1031,
+    "red_count": 98,
+    "win_rate_pct": 29.0,
+    "coins_scanned": 2208454,
+    "coins_signaled": 1137,
+    "coins_rejected": 1033,
     "rejects_by_gate": {
       "gate1_authority": 35,
       "gate2_sell_sim": 233,
       "gate3_liquidity": 210,
       "gate4_holders": 275,
       "gate5_creator": 31,
-      "gate6_chase_impact": 198,
-      "gate7_freshness": 49
+      "gate6_chase_impact": 199,
+      "gate7_freshness": 50
     },
     "chain_scanned": {
-      "solana": 1709101,
-      "base": 178640,
-      "bsc": 261744
+      "solana": 1712671,
+      "base": 178973,
+      "bsc": 262290
     },
     "chain_prefilter_pass": {
       "bsc": 261,
       "base": 222
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.34,
-      "base": 0.42
+      "bsc": 0.47,
+      "base": 0.34
     },
     "cycle_sec_recent": [
-      1.2,
-      1.09,
       1.27,
-      1.05,
-      91.34,
-      7.56,
-      5.78,
-      1.29,
-      1.41,
-      1.17,
-      1.12,
-      1.18,
+      1.3,
+      1.08,
       1.06,
-      1.04,
-      1.23,
-      1.04,
-      1.1,
-      1.36,
-      1.28,
-      1.12,
-      1.24,
+      1.26,
+      1.08,
+      1.3,
       1.2,
-      1.22,
-      1.0,
-      1.14,
-      1.27,
-      1.16,
-      1.19,
+      1.23,
+      1.07,
       1.04,
+      1.36,
+      1.03,
+      1.11,
+      1.09,
+      1.13,
+      1.23,
+      1.32,
+      1.14,
+      1.08,
+      1.02,
+      1.3,
+      1.42,
+      1.08,
+      1.17,
+      1.04,
+      1.27,
+      1.27,
+      1.22,
       1.08
     ],
     "latency_ms": [
-      4380,
       4462,
       4784,
       4719,
@@ -132,17 +131,18 @@
       5006,
       5071,
       4593,
-      5025
+      5025,
+      4800
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 13935,
-      "low_liq": 382502,
-      "chg_m5_band": 24909,
-      "low_buy_ratio": 13504,
+      "low_liq": 383348,
+      "chg_m5_band": 25070,
+      "low_buy_ratio": 13508,
       "low_mcap": 1992,
-      "chg_h1_band": 4751,
+      "chg_h1_band": 4762,
       "parabolic_top": 910,
-      "low_m5_vol": 1491,
+      "low_m5_vol": 1492,
       "low_h1_vol": 66
     }
   },
@@ -171,6 +171,54 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-26T23:24:28Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "Hako",
+      "mint": "89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump",
+      "note": "P-0138 STOP_LOSS (-15.3%) | exit=$8.54 | total PnL=$-1.54 (-15.3%)"
+    },
+    {
+      "ts": "2026-12-26T23:23:10Z",
+      "level": "INFO",
+      "action": "LATENCY",
+      "symbol": "Hako",
+      "mint": "89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump",
+      "note": "P-0138 signal->fill 4800 ms (solana)"
+    },
+    {
+      "ts": "2026-12-26T23:23:10Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "Hako",
+      "mint": "89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump",
+      "note": "P-0138 $10.00 @ $0.00006922 | score=72 | no_history_halved_50pct | top10=12.96%"
+    },
+    {
+      "ts": "2026-12-26T23:22:31Z",
+      "level": "INFO",
+      "action": "REJECT[gate7_freshness]",
+      "symbol": "FORK",
+      "mint": "5aXKxK2JM4cezktAzzwu6oSL1BtivLyJa1byCSeFfork",
+      "note": "score=0 | RugCheck report failed: The read operation timed out"
+    },
+    {
+      "ts": "2026-12-26T23:22:21Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 520s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-26T23:22:21Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "$1PILLY",
+      "mint": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
+      "note": "score=76 | Chased +10.81% vs signal price (limit <=+2.5%)"
+    },
     {
       "ts": "2026-12-26T23:11:38Z",
       "level": "INFO",
@@ -282,57 +330,31 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 92s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-26T22:14:12Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 805s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-26T22:00:42Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 92s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-26T21:57:07Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 325s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-26T21:51:42Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 94s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-26T21:46:14Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "GMC",
-      "mint": "0x1c1530a8df5833102e396e2c5c7d7ed689277777",
-      "note": "score=70 | Total holders 1 below floor (100)"
-    },
-    {
-      "ts": "2026-12-26T21:45:41Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "Happyfeet",
-      "mint": "HhAzD3aDCJMjmtHmfFrtjxkj3dT2JBYDjNwnfyz8pump",
-      "note": "score=66 | Chased +4.12% vs signal price (limit <=+2.5%)"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0138",
+      "strategy_version": "v3-2026-12-20-asymmetric",
+      "chain": "solana",
+      "ts": "2026-12-26T23:23:10Z",
+      "mint": "89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump",
+      "symbol": "Hako",
+      "action": "BUY",
+      "usd": 10.08,
+      "price_usd": 6.922042111393108e-05,
+      "signal_score": 72,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "LOSS",
+      "pnl_usd": -1.5426,
+      "pnl_pct": -15.3,
+      "signal_to_fill_ms": 4800,
+      "exit_reason": "STOP_LOSS (-15.3%)",
+      "closed_at": "2026-12-26T23:24:28Z",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump",
+      "dexscreener_url": "https://dexscreener.com/solana/89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump"
+    },
     {
       "trade_id": "P-0137",
       "strategy_version": "v3-2026-12-20-asymmetric",
@@ -970,28 +992,6 @@
       "chain_label": "BSC",
       "explorer_url": "https://bscscan.com/token/0xefd66675c3966b14534ad4608f14971a817d7777",
       "dexscreener_url": "https://dexscreener.com/bsc/0xefd66675c3966b14534ad4608f14971a817d7777"
-    },
-    {
-      "trade_id": "P-0108",
-      "strategy_version": "v3-2026-12-20-asymmetric",
-      "chain": "solana",
-      "ts": "2026-12-20T21:59:32Z",
-      "mint": "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH",
-      "symbol": "ETHCH",
-      "action": "BUY",
-      "usd": 10.08,
-      "price_usd": 0.00013158953107414247,
-      "signal_score": 66,
-      "gate5_note": "no_history_halved_50pct",
-      "status": "WIN",
-      "pnl_usd": 3.4457,
-      "pnl_pct": 34.18,
-      "signal_to_fill_ms": 5015,
-      "exit_reason": "TRAILING_STOP (+47.7%)",
-      "closed_at": "2026-12-20T22:10:22Z",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH",
-      "dexscreener_url": "https://dexscreener.com/solana/J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH"
     }
   ],
   "audit": {
