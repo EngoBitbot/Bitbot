@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-26T09:56:50Z",
+  "updated_at": "2026-12-26T10:10:33Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 180.33,
+  "uptime_hours": 180.56,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,14 +18,14 @@
     "total_pnl_pct": -30.1
   },
   "stats": {
-    "cycles": 32435,
+    "cycles": 32512,
     "trade_count": 134,
     "open_count": 0,
     "closed_count": 134,
     "green_count": 39,
     "red_count": 95,
     "win_rate_pct": 29.1,
-    "coins_scanned": 2067907,
+    "coins_scanned": 2073056,
     "coins_signaled": 1112,
     "coins_rejected": 1011,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 49
     },
     "chain_scanned": {
-      "solana": 1603922,
-      "base": 166410,
-      "bsc": 243055
+      "solana": 1608076,
+      "base": 166833,
+      "bsc": 243627
     },
     "chain_prefilter_pass": {
       "bsc": 254,
       "base": 222
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.34,
-      "base": 0.4
+      "bsc": 0.52,
+      "base": 0.44
     },
     "cycle_sec_recent": [
-      1.47,
-      1.48,
-      1.21,
-      2.24,
-      1.02,
-      1.26,
-      1.21,
-      1.08,
-      1.02,
-      1.32,
-      1.24,
-      1.15,
-      1.23,
-      1.09,
-      0.97,
-      1.08,
-      1.22,
-      1.11,
-      1.15,
-      1.09,
-      1.22,
-      1.26,
-      1.2,
-      1.18,
+      0.99,
       1.19,
-      1.08,
-      1.21,
-      1.04,
-      1.22,
-      1.17
+      1.07,
+      1.33,
+      1.29,
+      1.28,
+      1.18,
+      1.07,
+      1.24,
+      1.07,
+      1.15,
+      1.39,
+      1.15,
+      1.03,
+      1.33,
+      0.99,
+      1.26,
+      1.05,
+      1.14,
+      1.02,
+      1.11,
+      1.05,
+      1.45,
+      1.03,
+      1.32,
+      1.02,
+      1.34,
+      1.03,
+      1.27,
+      1.27
     ],
     "latency_ms": [
       4114,
@@ -134,10 +134,10 @@
       5006
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 13676,
-      "low_liq": 351357,
-      "chg_m5_band": 23003,
-      "low_buy_ratio": 12442,
+      "low_m5_buys": 13753,
+      "low_liq": 352045,
+      "chg_m5_band": 23005,
+      "low_buy_ratio": 12517,
       "low_mcap": 1730,
       "chg_h1_band": 4285,
       "parabolic_top": 879,
@@ -170,6 +170,22 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-26T10:04:09Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 342s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-26T09:58:27Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 92s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-26T09:54:32Z",
       "level": "WARN",
@@ -313,22 +329,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 94s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-26T08:08:51Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 539s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-26T07:59:52Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 91s gap (process frozen or blocked)"
     }
   ],
   "entries": [
@@ -1104,6 +1104,15 @@
         "max_price_usd": 5.162e-05
       },
       {
+        "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
+        "symbol": "Freenet",
+        "max_mult": 5.64,
+        "gate_failed": "gate4_holders",
+        "reason": "Real top-10 holders = 25.55% (limit <25%)",
+        "signal_price_usd": 5.773e-05,
+        "max_price_usd": 0.0003258
+      },
+      {
         "mint": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
         "symbol": "Ultron",
         "max_mult": 5.12,
@@ -1120,15 +1129,6 @@
         "reason": "Round-trip loss 12.49% / excess tax 7.22% (limit <3% tax, <6% total)",
         "signal_price_usd": 9.516e-05,
         "max_price_usd": 0.0004544
-      },
-      {
-        "mint": "GgtUuzTC5v4KbAyrARs4GeBc7WQn447XHEayyBVwkWHe",
-        "symbol": "TRD",
-        "max_mult": 4.74,
-        "gate_failed": "gate3_liquidity",
-        "reason": "No verified burned/locked (>=30d) LP found",
-        "signal_price_usd": 3.969e-05,
-        "max_price_usd": 0.000188
       }
     ],
     "passed_then_rugged": [
