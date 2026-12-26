@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-26T22:49:30Z",
+  "updated_at": "2026-12-26T22:53:12Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 193.21,
+  "uptime_hours": 193.27,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -30.03
   },
   "stats": {
-    "cycles": 34695,
+    "cycles": 34733,
     "trade_count": 137,
     "open_count": 0,
     "closed_count": 137,
     "green_count": 40,
     "red_count": 97,
     "win_rate_pct": 29.2,
-    "coins_scanned": 2198583,
-    "coins_signaled": 1132,
-    "coins_rejected": 1028,
+    "coins_scanned": 2201015,
+    "coins_signaled": 1134,
+    "coins_rejected": 1030,
     "rejects_by_gate": {
       "gate1_authority": 35,
       "gate2_sell_sim": 233,
       "gate3_liquidity": 210,
       "gate4_holders": 275,
       "gate5_creator": 31,
-      "gate6_chase_impact": 195,
+      "gate6_chase_impact": 197,
       "gate7_freshness": 49
     },
     "chain_scanned": {
-      "solana": 1704866,
-      "base": 178128,
-      "bsc": 261069
+      "solana": 1706776,
+      "base": 178356,
+      "bsc": 261363
     },
     "chain_prefilter_pass": {
       "bsc": 261,
       "base": 222
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.44,
-      "base": 0.46
+      "bsc": 0.36,
+      "base": 0.44
     },
     "cycle_sec_recent": [
-      1.32,
-      1.11,
-      1.19,
-      1.12,
-      1.28,
-      1.1,
-      1.37,
-      1.09,
-      1.22,
-      1.26,
-      1.1,
-      1.23,
-      1.15,
-      1.32,
-      1.23,
-      1.07,
-      1.2,
       1.14,
-      1.22,
-      1.06,
-      1.41,
-      1.42,
+      1.02,
+      1.07,
+      1.23,
+      1.03,
+      1.14,
+      1.14,
+      1.32,
+      1.32,
+      1.1,
+      6.0,
       1.15,
-      1.15,
-      1.11,
-      1.0,
-      1.26,
+      1.02,
+      1.1,
+      1.09,
       1.12,
-      1.19,
-      1.21
+      1.23,
+      1.22,
+      6.04,
+      1.06,
+      1.25,
+      1.13,
+      1.07,
+      1.14,
+      1.29,
+      1.24,
+      1.2,
+      1.03,
+      1.4,
+      1.26
     ],
     "latency_ms": [
       4380,
@@ -135,12 +135,12 @@
       5025
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 13924,
-      "low_liq": 381413,
-      "chg_m5_band": 24739,
-      "low_buy_ratio": 13352,
-      "low_mcap": 1979,
-      "chg_h1_band": 4670,
+      "low_m5_buys": 13935,
+      "low_liq": 381893,
+      "chg_m5_band": 24784,
+      "low_buy_ratio": 13416,
+      "low_mcap": 1992,
+      "chg_h1_band": 4714,
       "parabolic_top": 910,
       "low_m5_vol": 1490,
       "low_h1_vol": 66
@@ -171,6 +171,22 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-26T22:52:12Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "ZAPP",
+      "mint": "BgHCnHmCWa9hsC9s9LaBuVCoLv36wNp2FRp57V3vpump",
+      "note": "score=77 | Falling knife -10.22% vs signal price (limit >=-2.0%)"
+    },
+    {
+      "ts": "2026-12-26T22:51:28Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "Hako",
+      "mint": "89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump",
+      "note": "score=72 | Chased +10.14% vs signal price (limit <=+2.5%)"
+    },
     {
       "ts": "2026-12-26T22:43:39Z",
       "level": "WARN",
@@ -314,22 +330,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 93s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-26T21:20:49Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 219s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-26T21:17:10Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 92s gap (process frozen or blocked)"
     }
   ],
   "entries": [
