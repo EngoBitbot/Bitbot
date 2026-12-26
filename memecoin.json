@@ -3,44 +3,44 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-26T17:54:23Z",
+  "updated_at": "2026-12-26T18:08:36Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 188.29,
+  "uptime_hours": 188.53,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 697.3518,
-    "open_value_usd": 0,
-    "equity_usd": 697.3518,
+    "cash_usd": 687.2718,
+    "open_value_usd": 9.8296,
+    "equity_usd": 697.1014,
     "realized_pnl_usd": -302.6482,
-    "unrealized_pnl_usd": 0,
-    "total_pnl_usd": -302.6482,
-    "total_pnl_pct": -30.26
+    "unrealized_pnl_usd": -0.2504,
+    "total_pnl_usd": -302.8986,
+    "total_pnl_pct": -30.29
   },
   "stats": {
-    "cycles": 33772,
-    "trade_count": 135,
-    "open_count": 0,
+    "cycles": 33845,
+    "trade_count": 136,
+    "open_count": 1,
     "closed_count": 135,
     "green_count": 39,
     "red_count": 96,
     "win_rate_pct": 28.9,
-    "coins_scanned": 2143238,
-    "coins_signaled": 1119,
-    "coins_rejected": 1017,
+    "coins_scanned": 2147463,
+    "coins_signaled": 1121,
+    "coins_rejected": 1018,
     "rejects_by_gate": {
       "gate1_authority": 35,
       "gate2_sell_sim": 233,
       "gate3_liquidity": 207,
       "gate4_holders": 271,
       "gate5_creator": 31,
-      "gate6_chase_impact": 191,
+      "gate6_chase_impact": 192,
       "gate7_freshness": 49
     },
     "chain_scanned": {
-      "solana": 1662225,
-      "base": 172949,
-      "bsc": 253544
+      "solana": 1665425,
+      "base": 173354,
+      "bsc": 254164
     },
     "chain_prefilter_pass": {
       "bsc": 257,
@@ -48,42 +48,41 @@
     },
     "evm_last_cycle_sec": {
       "bsc": 0.35,
-      "base": 0.54
+      "base": 0.47
     },
     "cycle_sec_recent": [
-      1.09,
-      1.08,
-      2.15,
-      1.06,
-      1.11,
-      7.75,
-      1.54,
-      1.38,
-      1.21,
       1.32,
       1.34,
-      1.33,
-      1.37,
-      1.26,
-      1.18,
-      1.22,
-      1.23,
-      2.51,
-      0.99,
-      1.09,
-      1.74,
-      1.15,
+      1.12,
+      1.21,
+      1.34,
+      1.41,
       1.11,
-      1.25,
-      1.15,
-      1.46,
-      1.26,
-      1.36,
-      1.32,
-      1.14
+      1.39,
+      6.05,
+      2.77,
+      3.79,
+      3.14,
+      2.57,
+      2.66,
+      2.73,
+      3.44,
+      3.27,
+      2.24,
+      2.79,
+      2.59,
+      2.98,
+      2.94,
+      2.96,
+      2.95,
+      3.02,
+      2.97,
+      2.76,
+      2.72,
+      3.06,
+      2.66
     ],
     "latency_ms": [
-      4114,
       4794,
       4380,
       4462,
@@ -132,35 +131,36 @@
       4436,
       4570,
       5006,
-      5071
+      5071,
+      4593
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 13896,
-      "low_liq": 367763,
-      "chg_m5_band": 23408,
-      "low_buy_ratio": 12792,
+      "low_liq": 369013,
+      "chg_m5_band": 23488,
+      "low_buy_ratio": 12876,
       "low_mcap": 1759,
-      "chg_h1_band": 4356,
+      "chg_h1_band": 4368,
       "parabolic_top": 904,
       "low_m5_vol": 1484,
       "low_h1_vol": 66
     }
   },
   "signal_panel": {
-    "symbol": "Warte auf Signal",
-    "score": 0,
+    "symbol": "FRIED",
+    "score": 72,
     "dev_wallet": {
-      "meter_pct": 0,
-      "flat": false,
-      "label": "Keine offene Position"
+      "meter_pct": 72,
+      "flat": true,
+      "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 0,
-      "label": "–"
+      "meter_pct": 84,
+      "label": "Top-10: 7.2% (<25%)"
     },
     "insiders": {
-      "meter_pct": 0,
-      "label": "–"
+      "meter_pct": 90,
+      "label": "Kein Cluster erkannt"
     },
     "kols": {
       "meter_pct": 15,
@@ -168,9 +168,89 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": null,
-  "open_positions": [],
+  "lead_position": {
+    "mint": "Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump",
+    "symbol": "FRIED",
+    "name": "Deep Fried",
+    "pair_url": "https://dexscreener.com/solana/8xzx8xdwxurpbo8zygl2kurbsfbrr77wvm9jlyp6cwya",
+    "market_cap_usd": 66714.0,
+    "volume_h1_usd": 184747.13,
+    "liquidity_usd": 16212.72,
+    "holders": 1435,
+    "entry_price_usd": 6.326677523055035e-05,
+    "last_price_usd": 6.169516702445867e-05,
+    "pnl_usd": -0.2504,
+    "pnl_pct": -2.48,
+    "dev_flat": true,
+    "signal_score": 72,
+    "tp_stage": 0,
+    "stop_price_usd": 5.37767589459678e-05,
+    "chain": "solana",
+    "chain_label": "SOL",
+    "explorer_url": "https://solscan.io/token/Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump",
+    "dexscreener_url": "https://dexscreener.com/solana/Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump"
+  },
+  "open_positions": [
+    {
+      "trade_id": "P-0136",
+      "mint": "Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump",
+      "symbol": "FRIED",
+      "name": "Deep Fried",
+      "pair_url": "https://dexscreener.com/solana/8xzx8xdwxurpbo8zygl2kurbsfbrr77wvm9jlyp6cwya",
+      "entry_usd": 10.08,
+      "current_value_usd": 9.8296,
+      "entry_price_usd": 6.326677523055035e-05,
+      "last_price_usd": 6.169516702445867e-05,
+      "stop_price_usd": 5.37767589459678e-05,
+      "pnl_usd": -0.2504,
+      "pnl_pct": -2.48,
+      "tp_stage": 0,
+      "signal_score": 72,
+      "dev_flat": true,
+      "top10_pct": 7.16,
+      "market_cap_usd": 66714.0,
+      "volume_h1_usd": 184747.13,
+      "liquidity_usd": 16212.72,
+      "holders": 1435,
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump",
+      "dexscreener_url": "https://dexscreener.com/solana/Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump"
+    }
+  ],
   "recent_logs": [
+    {
+      "ts": "2026-12-26T18:06:40Z",
+      "level": "INFO",
+      "action": "LATENCY",
+      "symbol": "FRIED",
+      "mint": "Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump",
+      "note": "P-0136 signal->fill 4593 ms (solana)"
+    },
+    {
+      "ts": "2026-12-26T18:06:40Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "FRIED",
+      "mint": "Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump",
+      "note": "P-0136 $10.00 @ $0.00006327 | score=72 | no_history_halved_50pct | top10=7.16%"
+    },
+    {
+      "ts": "2026-12-26T18:02:18Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 474s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-26T18:02:17Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "didi",
+      "mint": "FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump",
+      "note": "score=67 | Falling knife -3.80% vs signal price (limit >=-2.0%)"
+    },
     {
       "ts": "2026-12-26T17:52:14Z",
       "level": "WARN",
@@ -298,41 +378,29 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 507s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-26T16:31:20Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 95s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-26T16:27:27Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 186s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-26T16:24:20Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 94s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-26T16:20:25Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 515s gap (process frozen or blocked)"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0136",
+      "strategy_version": "v3-2026-12-20-asymmetric",
+      "chain": "solana",
+      "ts": "2026-12-26T18:06:40Z",
+      "mint": "Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump",
+      "symbol": "FRIED",
+      "action": "BUY",
+      "usd": 10.08,
+      "price_usd": 6.326677523055035e-05,
+      "signal_score": 72,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "signal_to_fill_ms": 4593,
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump",
+      "dexscreener_url": "https://dexscreener.com/solana/Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump"
+    },
     {
       "trade_id": "P-0135",
       "strategy_version": "v3-2026-12-20-asymmetric",
@@ -970,28 +1038,6 @@
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
       "dexscreener_url": "https://dexscreener.com/solana/6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump"
-    },
-    {
-      "trade_id": "P-0106",
-      "strategy_version": "v3-2026-12-20-asymmetric",
-      "chain": "bsc",
-      "ts": "2026-12-20T16:27:57Z",
-      "mint": "0x15f178819349de92b49f2a8f6f51a17d2d657777",
-      "symbol": "量子羊",
-      "action": "BUY",
-      "usd": 20.1,
-      "price_usd": 5.0104215192075076e-05,
-      "signal_score": 94,
-      "gate5_note": "creator_ok",
-      "status": "LOSS",
-      "pnl_usd": -3.3536,
-      "pnl_pct": -16.68,
-      "signal_to_fill_ms": 418,
-      "exit_reason": "STOP_LOSS (-16.7%)",
-      "closed_at": "2026-12-20T16:36:11Z",
-      "chain_label": "BSC",
-      "explorer_url": "https://bscscan.com/token/0x15f178819349de92b49f2a8f6f51a17d2d657777",
-      "dexscreener_url": "https://dexscreener.com/bsc/0x15f178819349de92b49f2a8f6f51a17d2d657777"
     }
   ],
   "audit": {
