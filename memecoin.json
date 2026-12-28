@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-28T16:21:10Z",
+  "updated_at": "2026-12-28T16:26:11Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 234.74,
+  "uptime_hours": 234.82,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,14 +18,14 @@
     "total_pnl_pct": -31.3
   },
   "stats": {
-    "cycles": 42299,
+    "cycles": 42322,
     "trade_count": 141,
     "open_count": 0,
     "closed_count": 141,
     "green_count": 40,
     "red_count": 101,
     "win_rate_pct": 28.4,
-    "coins_scanned": 2680990,
+    "coins_scanned": 2682416,
     "coins_signaled": 1219,
     "coins_rejected": 1113,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 54
     },
     "chain_scanned": {
-      "solana": 2082703,
-      "base": 222696,
-      "bsc": 321071
+      "solana": 2083747,
+      "base": 222868,
+      "bsc": 321281
     },
     "chain_prefilter_pass": {
       "bsc": 276,
       "base": 233
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.47,
-      "base": 0.74
+      "bsc": 0.37,
+      "base": 0.38
     },
     "cycle_sec_recent": [
-      1.13,
-      1.27,
-      1.2,
-      1.22,
-      1.15,
-      1.25,
-      1.1,
-      1.18,
-      1.33,
-      1.26,
-      1.47,
-      1.08,
-      1.25,
-      1.12,
-      1.2,
-      1.07,
-      6.21,
-      1.23,
-      1.14,
-      1.06,
-      1.22,
-      1.33,
-      1.03,
       1.42,
       2.37,
       1.3,
       2.25,
       1.11,
       1.32,
-      1.28
+      1.28,
+      1.04,
+      1.26,
+      1.45,
+      1.18,
+      1.1,
+      1.2,
+      1.3,
+      1.21,
+      1.47,
+      1.32,
+      1.07,
+      1.41,
+      1.34,
+      1.36,
+      1.36,
+      1.47,
+      1.3,
+      1.22,
+      1.42,
+      1.44,
+      1.22,
+      1.33,
+      181.68
     ],
     "latency_ms": [
       5071,
@@ -136,13 +136,13 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 17905,
-      "low_liq": 479467,
-      "chg_m5_band": 30475,
-      "low_buy_ratio": 16588,
+      "low_liq": 479693,
+      "chg_m5_band": 30520,
+      "low_buy_ratio": 16590,
       "low_mcap": 3008,
-      "chg_h1_band": 5736,
+      "chg_h1_band": 5739,
       "parabolic_top": 1258,
-      "low_m5_vol": 1725,
+      "low_m5_vol": 1730,
       "low_h1_vol": 91
     }
   },
@@ -171,6 +171,30 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-28T16:26:10Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 938575, strategy=v3-2026-12-20-asymmetric)"
+    },
+    {
+      "ts": "2026-12-28T16:26:07Z",
+      "level": "INFO",
+      "action": "BOT_STOP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Bot stopped cleanly"
+    },
+    {
+      "ts": "2026-12-28T16:26:07Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 186s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-28T16:20:50Z",
       "level": "WARN",
@@ -306,30 +330,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 247s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T15:39:50Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 929401, strategy=v3-2026-12-20-asymmetric)"
-    },
-    {
-      "ts": "2026-12-28T15:39:48Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
-    },
-    {
-      "ts": "2026-12-28T15:39:46Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 229s gap (process frozen or blocked)"
     }
   ],
   "entries": [
