@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-28T08:22:31Z",
+  "updated_at": "2026-12-28T08:36:55Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 226.76,
+  "uptime_hours": 227.0,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,14 +18,14 @@
     "total_pnl_pct": -31.3
   },
   "stats": {
-    "cycles": 40797,
+    "cycles": 40833,
     "trade_count": 141,
     "open_count": 0,
     "closed_count": 141,
     "green_count": 40,
     "red_count": 101,
     "win_rate_pct": 28.4,
-    "coins_scanned": 2582446,
+    "coins_scanned": 2584901,
     "coins_signaled": 1207,
     "coins_rejected": 1101,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 54
     },
     "chain_scanned": {
-      "solana": 2004051,
-      "base": 213925,
-      "bsc": 309950
+      "solana": 2006039,
+      "base": 214137,
+      "bsc": 310205
     },
     "chain_prefilter_pass": {
       "bsc": 274,
       "base": 228
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.35,
-      "base": 0.45
+      "bsc": 0.34,
+      "base": 0.43
     },
     "cycle_sec_recent": [
-      1.09,
-      1.14,
-      1.2,
-      1.31,
-      1.06,
-      1.41,
-      8.25,
-      1.19,
-      1.1,
-      1.12,
-      1.4,
-      1.26,
-      1.24,
-      1.19,
-      1.0,
+      1.68,
+      1.17,
+      1.83,
+      1.21,
       1.18,
+      1.04,
       1.18,
-      1.08,
-      1.13,
-      1.08,
-      1.02,
       1.11,
+      1.33,
+      1.19,
+      1.29,
+      1.04,
+      1.36,
       1.14,
+      1.03,
       1.27,
-      1.16,
-      1.25,
-      1.28,
       1.18,
+      1.3,
+      1.05,
+      1.39,
+      1.29,
+      1.1,
       1.08,
-      1.24
+      1.19,
+      1.25,
+      1.56,
+      1.3,
+      1.13,
+      1.14,
+      1.14
     ],
     "latency_ms": [
       5071,
@@ -135,10 +135,10 @@
       4525
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 17755,
-      "low_liq": 459368,
-      "chg_m5_band": 29855,
-      "low_buy_ratio": 16121,
+      "low_m5_buys": 17759,
+      "low_liq": 459846,
+      "chg_m5_band": 29864,
+      "low_buy_ratio": 16180,
       "low_mcap": 2927,
       "chg_h1_band": 5631,
       "parabolic_top": 1208,
@@ -171,6 +171,22 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-28T08:34:30Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 595s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T08:24:30Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 93s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-28T08:20:29Z",
       "level": "WARN",
@@ -314,22 +330,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 514s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T06:46:21Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 93s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T06:37:28Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 368s gap (process frozen or blocked)"
     }
   ],
   "entries": [
@@ -1062,11 +1062,11 @@
       {
         "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
         "symbol": "BONNIE",
-        "max_mult": 8.45,
+        "max_mult": 8.57,
         "gate_failed": "gate5_creator",
         "reason": "Creator rugged 2 of last 10 launches (limit <2)",
         "signal_price_usd": 0.0001795,
-        "max_price_usd": 0.001516
+        "max_price_usd": 0.001539
       },
       {
         "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
