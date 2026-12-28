@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-28T18:44:50Z",
+  "updated_at": "2026-12-28T19:35:47Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 237.13,
+  "uptime_hours": 237.98,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -31.3
   },
   "stats": {
-    "cycles": 42694,
+    "cycles": 42839,
     "trade_count": 141,
     "open_count": 0,
     "closed_count": 141,
     "green_count": 40,
     "red_count": 101,
     "win_rate_pct": 28.4,
-    "coins_scanned": 2705806,
-    "coins_signaled": 1222,
-    "coins_rejected": 1116,
+    "coins_scanned": 2715223,
+    "coins_signaled": 1226,
+    "coins_rejected": 1120,
     "rejects_by_gate": {
       "gate1_authority": 46,
       "gate2_sell_sim": 247,
       "gate3_liquidity": 225,
-      "gate4_holders": 289,
+      "gate4_holders": 292,
       "gate5_creator": 39,
-      "gate6_chase_impact": 216,
+      "gate6_chase_impact": 217,
       "gate7_freshness": 54
     },
     "chain_scanned": {
-      "solana": 2102283,
-      "base": 225014,
-      "bsc": 323989
+      "solana": 2109811,
+      "base": 225770,
+      "bsc": 325122
     },
     "chain_prefilter_pass": {
       "bsc": 278,
       "base": 233
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.38,
-      "base": 0.36
+      "bsc": 0.5,
+      "base": 0.38
     },
     "cycle_sec_recent": [
-      1.51,
-      1.32,
-      1.34,
-      1.14,
-      1.13,
-      1.24,
-      1.3,
-      1.07,
-      1.04,
-      1.27,
-      1.37,
-      1.23,
-      1.25,
-      1.48,
-      2.26,
-      1.12,
-      1.08,
-      1.05,
-      1.06,
-      1.24,
       1.09,
-      1.03,
-      1.49,
-      1.21,
+      3.16,
+      1.04,
       1.1,
-      1.43,
-      1.34,
+      4.6,
+      2.1,
+      1.18,
+      1.07,
+      1.07,
+      1.13,
+      1.36,
+      1.05,
+      1.25,
+      1.46,
+      1.07,
+      1.11,
+      1.35,
       1.27,
-      1.22,
-      1.24
+      1.31,
+      1.21,
+      1.29,
+      1.14,
+      1.11,
+      1.19,
+      1.35,
+      1.43,
+      1.01,
+      1.02,
+      1.13,
+      1.1
     ],
     "latency_ms": [
       5071,
@@ -135,14 +135,14 @@
       4525
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 17999,
-      "low_liq": 484721,
-      "chg_m5_band": 30870,
-      "low_buy_ratio": 16786,
+      "low_m5_buys": 18049,
+      "low_liq": 487227,
+      "chg_m5_band": 31116,
+      "low_buy_ratio": 16842,
       "low_mcap": 3008,
-      "chg_h1_band": 5811,
-      "parabolic_top": 1272,
-      "low_m5_vol": 1856,
+      "chg_h1_band": 5842,
+      "parabolic_top": 1284,
+      "low_m5_vol": 1890,
       "low_h1_vol": 91
     }
   },
@@ -171,6 +171,102 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-28T19:33:39Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 431s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T19:26:27Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 96s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T19:26:27Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "WAGMI",
+      "mint": "8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump",
+      "note": "score=87 | Real top-10 holders = 55.47% (limit <25%)"
+    },
+    {
+      "ts": "2026-12-28T19:22:28Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 608s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T19:12:20Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 96s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T19:09:17Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "WAGMI",
+      "mint": "8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump",
+      "note": "score=87 | Real top-10 holders = 66.19% (limit <25%)"
+    },
+    {
+      "ts": "2026-12-28T19:08:32Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 103s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T19:05:49Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "PEACE",
+      "mint": "4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump",
+      "note": "score=81 | Chased +4.66% vs signal price (limit <=+2.5%)"
+    },
+    {
+      "ts": "2026-12-28T19:04:42Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 772s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T18:51:50Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 95s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T18:49:45Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "WAGMI",
+      "mint": "8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump",
+      "note": "score=87 | Real top-10 holders = 77.06% (limit <25%)"
+    },
+    {
+      "ts": "2026-12-28T18:47:37Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 109s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-28T18:43:28Z",
       "level": "WARN",
@@ -234,102 +330,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 93s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T18:10:50Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 179s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T18:07:46Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 93s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T18:04:15Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 480s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T17:56:15Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 92s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T17:53:16Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "BULLY",
-      "mint": "5jn5vDMfbYxzV8T5pw35BMS4ohL4z23UJ9jF1N1Tpump",
-      "note": "score=66 | Price impact 2.33% (limit <=1.2%)"
-    },
-    {
-      "ts": "2026-12-28T17:52:36Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 617s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T17:42:14Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 93s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T17:38:20Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 165s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T17:38:19Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 951566, strategy=v3-2026-12-20-asymmetric)"
-    },
-    {
-      "ts": "2026-12-28T17:33:19Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 162s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T17:30:36Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 949384, strategy=v3-2026-12-20-asymmetric)"
-    },
-    {
-      "ts": "2026-12-28T17:30:33Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
     }
   ],
   "entries": [
