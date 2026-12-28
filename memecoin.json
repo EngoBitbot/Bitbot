@@ -3,87 +3,86 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-28T22:57:39Z",
+  "updated_at": "2026-12-28T23:21:51Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 241.34,
+  "uptime_hours": 241.75,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 686.9946,
-    "open_value_usd": 0,
-    "equity_usd": 686.9946,
+    "cash_usd": 676.9146,
+    "open_value_usd": 9.6546,
+    "equity_usd": 686.5692,
     "realized_pnl_usd": -313.0054,
-    "unrealized_pnl_usd": 0,
-    "total_pnl_usd": -313.0054,
-    "total_pnl_pct": -31.3
+    "unrealized_pnl_usd": -0.4254,
+    "total_pnl_usd": -313.4308,
+    "total_pnl_pct": -31.34
   },
   "stats": {
-    "cycles": 43467,
-    "trade_count": 141,
-    "open_count": 0,
+    "cycles": 43523,
+    "trade_count": 142,
+    "open_count": 1,
     "closed_count": 141,
     "green_count": 40,
     "red_count": 101,
     "win_rate_pct": 28.4,
-    "coins_scanned": 2755715,
-    "coins_signaled": 1237,
-    "coins_rejected": 1131,
+    "coins_scanned": 2759123,
+    "coins_signaled": 1240,
+    "coins_rejected": 1133,
     "rejects_by_gate": {
       "gate1_authority": 46,
       "gate2_sell_sim": 247,
       "gate3_liquidity": 225,
-      "gate4_holders": 296,
+      "gate4_holders": 297,
       "gate5_creator": 39,
       "gate6_chase_impact": 224,
-      "gate7_freshness": 54
+      "gate7_freshness": 55
     },
     "chain_scanned": {
-      "solana": 2142168,
-      "base": 229172,
-      "bsc": 329855
+      "solana": 2144865,
+      "base": 229451,
+      "bsc": 330287
     },
     "chain_prefilter_pass": {
       "bsc": 280,
       "base": 233
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.33,
-      "base": 0.32
+      "bsc": 0.36,
+      "base": 0.45
     },
     "cycle_sec_recent": [
-      1.09,
-      1.28,
-      1.08,
-      1.17,
-      1.46,
-      7.23,
-      1.2,
-      1.16,
-      1.5,
-      1.19,
-      1.26,
-      1.18,
-      1.69,
-      1.14,
-      1.35,
-      1.08,
-      1.22,
-      1.18,
-      1.17,
-      1.42,
-      1.13,
-      1.06,
-      1.26,
-      1.05,
       1.27,
-      1.16,
-      1.25,
+      1.55,
+      1.29,
+      1.21,
+      1.24,
+      1.42,
+      2.06,
+      1.17,
+      1.11,
       1.04,
-      1.16,
-      2.1
+      1.35,
+      1.32,
+      1.09,
+      1.36,
+      1.24,
+      1.05,
+      1.21,
+      1.14,
+      1.11,
+      1.46,
+      1.04,
+      1.36,
+      1.1,
+      1.34,
+      1.14,
+      1.45,
+      1.32,
+      1.25,
+      1.19,
+      5.81
     ],
     "latency_ms": [
-      5071,
       4432,
       5171,
       4994,
@@ -132,35 +131,36 @@
       4800,
       5083,
       4670,
-      4525
+      4525,
+      4732
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 18130,
-      "low_liq": 499812,
-      "chg_m5_band": 31797,
-      "low_buy_ratio": 16957,
-      "low_mcap": 3090,
-      "chg_h1_band": 5969,
-      "parabolic_top": 1311,
-      "low_m5_vol": 1890,
+      "low_m5_buys": 18241,
+      "low_liq": 500564,
+      "chg_m5_band": 31879,
+      "low_buy_ratio": 17008,
+      "low_mcap": 3110,
+      "chg_h1_band": 5997,
+      "parabolic_top": 1325,
+      "low_m5_vol": 1891,
       "low_h1_vol": 91
     }
   },
   "signal_panel": {
-    "symbol": "Warte auf Signal",
-    "score": 0,
+    "symbol": "warcoin",
+    "score": 76,
     "dev_wallet": {
-      "meter_pct": 0,
-      "flat": false,
-      "label": "Keine offene Position"
+      "meter_pct": 72,
+      "flat": true,
+      "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 0,
-      "label": "–"
+      "meter_pct": 65,
+      "label": "Top-10: 16.1% (<25%)"
     },
     "insiders": {
-      "meter_pct": 0,
-      "label": "–"
+      "meter_pct": 90,
+      "label": "Kein Cluster erkannt"
     },
     "kols": {
       "meter_pct": 15,
@@ -168,9 +168,121 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": null,
-  "open_positions": [],
+  "lead_position": {
+    "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
+    "symbol": "warcoin",
+    "name": "warcoin",
+    "pair_url": "https://dexscreener.com/solana/d5jqjkl3zn4xkrrbnm2qlnshevfdmw9yxm8ofn9lproc",
+    "market_cap_usd": 1235019.0,
+    "volume_h1_usd": 450803.92,
+    "liquidity_usd": 75245.62,
+    "holders": 6586,
+    "entry_price_usd": 0.0012736156028860404,
+    "last_price_usd": 0.0012198670495819606,
+    "pnl_usd": -0.4254,
+    "pnl_pct": -4.22,
+    "dev_flat": true,
+    "signal_score": 76,
+    "tp_stage": 0,
+    "stop_price_usd": 0.0010825732624531344,
+    "chain": "solana",
+    "chain_label": "SOL",
+    "explorer_url": "https://solscan.io/token/65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
+    "dexscreener_url": "https://dexscreener.com/solana/65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump"
+  },
+  "open_positions": [
+    {
+      "trade_id": "P-0142",
+      "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
+      "symbol": "warcoin",
+      "name": "warcoin",
+      "pair_url": "https://dexscreener.com/solana/d5jqjkl3zn4xkrrbnm2qlnshevfdmw9yxm8ofn9lproc",
+      "entry_usd": 10.08,
+      "current_value_usd": 9.6546,
+      "entry_price_usd": 0.0012736156028860404,
+      "last_price_usd": 0.0012198670495819606,
+      "stop_price_usd": 0.0010825732624531344,
+      "pnl_usd": -0.4254,
+      "pnl_pct": -4.22,
+      "tp_stage": 0,
+      "signal_score": 76,
+      "dev_flat": true,
+      "top10_pct": 16.08,
+      "market_cap_usd": 1235019.0,
+      "volume_h1_usd": 450803.92,
+      "liquidity_usd": 75245.62,
+      "holders": 6586,
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
+      "dexscreener_url": "https://dexscreener.com/solana/65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump"
+    }
+  ],
   "recent_logs": [
+    {
+      "ts": "2026-12-28T23:21:46Z",
+      "level": "INFO",
+      "action": "LATENCY",
+      "symbol": "warcoin",
+      "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
+      "note": "P-0142 signal->fill 4732 ms (solana)"
+    },
+    {
+      "ts": "2026-12-28T23:21:46Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "warcoin",
+      "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
+      "note": "P-0142 $10.00 @ $0.00127362 | score=76 | no_history_halved_50pct | top10=16.08%"
+    },
+    {
+      "ts": "2026-12-28T23:19:43Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 361s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T23:13:42Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 93s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T23:11:29Z",
+      "level": "INFO",
+      "action": "REJECT[gate7_freshness]",
+      "symbol": "Liberator",
+      "mint": "DsMShNXCkb9LTiEqBsZ3n4M4mesh7w6BTvBaXrLgpump",
+      "note": "score=76 | Gate data stale (>10s): creator_history=483.6s"
+    },
+    {
+      "ts": "2026-12-28T23:10:44Z",
+      "level": "INFO",
+      "action": "REJECT[gate4_holders]",
+      "symbol": "CI",
+      "mint": "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump",
+      "note": "score=81 | Real top-10 holders = 28.89% (limit <25%)"
+    },
+    {
+      "ts": "2026-12-28T23:09:39Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 628s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T22:59:11Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 92s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-28T22:54:41Z",
       "level": "WARN",
@@ -266,73 +378,29 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 73s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T21:54:21Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 465s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T21:46:35Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 93s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T21:42:59Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 419s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T21:42:59Z",
-      "level": "INFO",
-      "action": "REJECT[gate4_holders]",
-      "symbol": "PQC",
-      "mint": "EE9tNsaUG7R1puWzM928yh243Tb34ySQNSag4r7tpump",
-      "note": "score=81 | Real top-10 holders = 33.54% (limit <25%)"
-    },
-    {
-      "ts": "2026-12-28T21:35:59Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 993505, strategy=v3-2026-12-20-asymmetric)"
-    },
-    {
-      "ts": "2026-12-28T21:35:57Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
-    },
-    {
-      "ts": "2026-12-28T21:35:56Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 146s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T21:31:06Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 536s gap (process frozen or blocked)"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0142",
+      "strategy_version": "v3-2026-12-20-asymmetric",
+      "chain": "solana",
+      "ts": "2026-12-28T23:21:46Z",
+      "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
+      "symbol": "warcoin",
+      "action": "BUY",
+      "usd": 10.08,
+      "price_usd": 0.0012736156028860404,
+      "signal_score": 76,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "signal_to_fill_ms": 4732,
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
+      "dexscreener_url": "https://dexscreener.com/solana/65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump"
+    },
     {
       "trade_id": "P-0141",
       "strategy_version": "v3-2026-12-20-asymmetric",
@@ -970,28 +1038,6 @@
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
       "dexscreener_url": "https://dexscreener.com/solana/ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump"
-    },
-    {
-      "trade_id": "P-0112",
-      "strategy_version": "v3-2026-12-20-asymmetric",
-      "chain": "bsc",
-      "ts": "2026-12-21T15:42:26Z",
-      "mint": "0x5175eda29877384ac7bedd93f86154c4d59e7777",
-      "symbol": "屎币",
-      "action": "BUY",
-      "usd": 20.1,
-      "price_usd": 1.286909631889392e-10,
-      "signal_score": 100,
-      "gate5_note": "creator_ok",
-      "status": "LOSS",
-      "pnl_usd": -3.0639,
-      "pnl_pct": -15.24,
-      "signal_to_fill_ms": 436,
-      "exit_reason": "STOP_LOSS (-15.2%)",
-      "closed_at": "2026-12-21T15:51:17Z",
-      "chain_label": "BSC",
-      "explorer_url": "https://bscscan.com/token/0x5175eda29877384ac7bedd93f86154c4d59e7777",
-      "dexscreener_url": "https://dexscreener.com/bsc/0x5175eda29877384ac7bedd93f86154c4d59e7777"
     }
   ],
   "audit": {
