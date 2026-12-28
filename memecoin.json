@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-28T03:28:07Z",
+  "updated_at": "2026-12-28T03:41:04Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 221.85,
+  "uptime_hours": 222.07,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -31.3
   },
   "stats": {
-    "cycles": 39943,
+    "cycles": 39996,
     "trade_count": 141,
     "open_count": 0,
     "closed_count": 141,
     "green_count": 40,
     "red_count": 101,
     "win_rate_pct": 28.4,
-    "coins_scanned": 2528172,
+    "coins_scanned": 2531525,
     "coins_signaled": 1203,
-    "coins_rejected": 1095,
+    "coins_rejected": 1097,
     "rejects_by_gate": {
       "gate1_authority": 44,
       "gate2_sell_sim": 238,
       "gate3_liquidity": 225,
       "gate4_holders": 288,
       "gate5_creator": 37,
-      "gate6_chase_impact": 210,
-      "gate7_freshness": 53
+      "gate6_chase_impact": 211,
+      "gate7_freshness": 54
     },
     "chain_scanned": {
-      "solana": 1961512,
-      "base": 208902,
-      "bsc": 303238
+      "solana": 1964142,
+      "base": 209207,
+      "bsc": 303656
     },
     "chain_prefilter_pass": {
       "bsc": 274,
       "base": 227
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.46,
-      "base": 0.47
+      "bsc": 0.36,
+      "base": 0.36
     },
     "cycle_sec_recent": [
-      1.2,
-      1.42,
-      1.11,
-      1.24,
-      1.33,
-      1.22,
-      2.26,
-      1.99,
-      1.04,
-      1.33,
-      1.07,
-      1.2,
-      1.25,
-      1.37,
-      1.22,
-      1.4,
-      1.32,
-      1.17,
-      1.26,
-      1.17,
-      1.37,
-      1.15,
-      1.37,
+      1.19,
+      1.06,
+      1.19,
+      1.36,
       1.23,
-      1.18,
+      1.42,
+      1.15,
+      1.04,
+      1.34,
       1.24,
-      1.51,
+      1.1,
+      1.08,
+      1.2,
+      1.02,
+      1.34,
       1.32,
-      1.43,
-      1.21
+      1.34,
+      1.08,
+      1.2,
+      1.28,
+      1.21,
+      1.24,
+      1.15,
+      1.05,
+      1.3,
+      1.01,
+      1.22,
+      1.11,
+      1.13,
+      1.11
     ],
     "latency_ms": [
       5071,
@@ -135,13 +135,13 @@
       4525
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 16240,
-      "low_liq": 451642,
-      "chg_m5_band": 29214,
+      "low_m5_buys": 16300,
+      "low_liq": 452260,
+      "chg_m5_band": 29280,
       "low_buy_ratio": 15850,
-      "low_mcap": 2711,
-      "chg_h1_band": 5562,
-      "parabolic_top": 1172,
+      "low_mcap": 2724,
+      "chg_h1_band": 5587,
+      "parabolic_top": 1184,
       "low_m5_vol": 1710,
       "low_h1_vol": 88
     }
@@ -171,6 +171,54 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-28T03:38:54Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 196s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T03:35:38Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 92s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T03:31:59Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "CLAVICULAR",
+      "mint": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
+      "note": "score=76 | Chased +13.17% vs signal price (limit <=+2.5%)"
+    },
+    {
+      "ts": "2026-12-28T03:31:58Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 231s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T03:31:57Z",
+      "level": "INFO",
+      "action": "REJECT[gate7_freshness]",
+      "symbol": "CLAVICULAR",
+      "mint": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
+      "note": "score=0 | RugCheck report failed: The read operation timed out"
+    },
+    {
+      "ts": "2026-12-28T03:28:07Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 97s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-28T03:28:07Z",
       "level": "WARN",
@@ -282,54 +330,6 @@
       "symbol": "POTTER",
       "mint": "F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump",
       "note": "score=89 | Price impact 2.11% (limit <=1.2%)"
-    },
-    {
-      "ts": "2026-12-28T02:40:22Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 647s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T02:29:34Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 95s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T02:27:23Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "CLAVICULAR",
-      "mint": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
-      "note": "score=81 | Chased +6.17% vs signal price (limit <=+2.5%)"
-    },
-    {
-      "ts": "2026-12-28T02:25:49Z",
-      "level": "INFO",
-      "action": "LATENCY",
-      "symbol": "RUSHMINE",
-      "mint": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump",
-      "note": "P-0141 signal->fill 4525 ms (solana)"
-    },
-    {
-      "ts": "2026-12-28T02:25:49Z",
-      "level": "BUY",
-      "action": "PAPER_BUY",
-      "symbol": "RUSHMINE",
-      "mint": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump",
-      "note": "P-0141 $10.00 @ $0.00052323 | score=76 | no_history_halved_50pct | top10=16.72%"
-    },
-    {
-      "ts": "2026-12-28T02:25:35Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 210s gap (process frozen or blocked)"
     }
   ],
   "entries": [
