@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-28T14:18:31Z",
+  "updated_at": "2026-12-28T14:33:40Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 232.69,
+  "uptime_hours": 232.95,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -31.3
   },
   "stats": {
-    "cycles": 41958,
+    "cycles": 41998,
     "trade_count": 141,
     "open_count": 0,
     "closed_count": 141,
     "green_count": 40,
     "red_count": 101,
     "win_rate_pct": 28.4,
-    "coins_scanned": 2660075,
-    "coins_signaled": 1215,
-    "coins_rejected": 1109,
+    "coins_scanned": 2662539,
+    "coins_signaled": 1216,
+    "coins_rejected": 1110,
     "rejects_by_gate": {
       "gate1_authority": 46,
       "gate2_sell_sim": 246,
       "gate3_liquidity": 225,
       "gate4_holders": 288,
       "gate5_creator": 39,
-      "gate6_chase_impact": 211,
+      "gate6_chase_impact": 212,
       "gate7_freshness": 54
     },
     "chain_scanned": {
-      "solana": 2066685,
-      "base": 220432,
-      "bsc": 318438
+      "solana": 2068634,
+      "base": 220660,
+      "bsc": 318725
     },
     "chain_prefilter_pass": {
       "bsc": 276,
       "base": 233
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.45,
-      "base": 0.38
+      "bsc": 0.42,
+      "base": 0.36
     },
     "cycle_sec_recent": [
-      1.34,
-      1.16,
-      1.05,
-      1.4,
-      1.07,
-      1.41,
-      1.02,
-      1.23,
-      1.11,
-      1.14,
-      1.41,
+      1.2,
       1.21,
-      1.06,
-      1.24,
-      1.0,
-      1.24,
-      1.19,
-      1.23,
+      1.44,
+      1.26,
+      1.29,
+      1.1,
+      1.15,
       1.25,
-      1.45,
-      1.02,
+      1.2,
+      1.18,
+      1.14,
+      1.07,
+      1.15,
+      1.06,
+      6.42,
+      1.25,
+      1.11,
+      1.24,
+      6.97,
       1.42,
-      1.4,
-      1.04,
-      1.41,
-      0.99,
-      1.34,
-      1.53,
-      2.49,
-      1.1
+      1.03,
+      1.28,
+      1.16,
+      1.22,
+      1.21,
+      1.16,
+      1.24,
+      1.14,
+      1.28,
+      1.22
     ],
     "latency_ms": [
       5071,
@@ -136,12 +136,12 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 17866,
-      "low_liq": 476160,
-      "chg_m5_band": 30048,
-      "low_buy_ratio": 16379,
+      "low_liq": 476636,
+      "chg_m5_band": 30090,
+      "low_buy_ratio": 16402,
       "low_mcap": 3008,
       "chg_h1_band": 5657,
-      "parabolic_top": 1240,
+      "parabolic_top": 1245,
       "low_m5_vol": 1724,
       "low_h1_vol": 91
     }
@@ -171,6 +171,30 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-28T14:32:39Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 615s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T14:22:24Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 95s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-28T14:20:41Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "NORA",
+      "mint": "J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump",
+      "note": "score=72 | Chased +2.88% vs signal price (limit <=+2.5%)"
+    },
     {
       "ts": "2026-12-28T14:18:23Z",
       "level": "WARN",
@@ -306,30 +330,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "Bot stopped cleanly"
-    },
-    {
-      "ts": "2026-12-28T13:16:23Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 127s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-28T13:14:18Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "PATOSHI",
-      "mint": "0x729461bd93b3a2bac89913c2b04cd10c2f4684ae",
-      "note": "score=68 | GoPlus: buy/sell tax unknown (no trade simulation)"
-    },
-    {
-      "ts": "2026-12-28T13:08:04Z",
-      "level": "INFO",
-      "action": "REJECT[gate2_sell_sim]",
-      "symbol": "BUNK",
-      "mint": "E6bNjV8UHJ6V4kzGGH4dU2ZwnP9hTAAWnv5kQtCWpump",
-      "note": "score=71 | Round-trip loss 6.44% / excess tax 0.00% (limit <3% tax, <6% total)"
     }
   ],
   "entries": [
