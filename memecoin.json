@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-29T17:02:24Z",
+  "updated_at": "2026-12-29T17:12:52Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 259.42,
+  "uptime_hours": 259.6,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,14 +18,14 @@
     "total_pnl_pct": -31.43
   },
   "stats": {
-    "cycles": 46586,
+    "cycles": 46614,
     "trade_count": 146,
     "open_count": 0,
     "closed_count": 146,
     "green_count": 42,
     "red_count": 104,
     "win_rate_pct": 28.8,
-    "coins_scanned": 2939805,
+    "coins_scanned": 2941276,
     "coins_signaled": 1269,
     "coins_rejected": 1159,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 57
     },
     "chain_scanned": {
-      "solana": 2285916,
-      "base": 246034,
-      "bsc": 353335
+      "solana": 2287021,
+      "base": 246177,
+      "bsc": 353558
     },
     "chain_prefilter_pass": {
       "bsc": 286,
       "base": 233
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.35,
+      "bsc": 0.33,
       "base": 0.46
     },
     "cycle_sec_recent": [
-      0.98,
+      1.65,
+      1.63,
+      1.25,
+      2.47,
+      1.26,
+      1.77,
+      1.13,
+      1.09,
+      0.99,
       0.96,
-      1.41,
-      1.43,
-      1.24,
-      1.03,
-      1.02,
-      1.0,
-      1.28,
-      1.92,
-      1.76,
-      1.6,
-      1.7,
-      1.97,
-      2.21,
-      1.73,
-      1.65,
-      1.93,
-      2.1,
-      1.78,
-      1.73,
-      1.06,
+      1.09,
+      1.01,
+      2.07,
+      1.08,
+      1.12,
       0.98,
-      1.04,
-      1.85,
-      1.76,
-      1.75,
-      1.79,
-      1.65,
-      1.63
+      0.98,
+      1.26,
+      1.12,
+      1.2,
+      1.36,
+      1.74,
+      1.8,
+      1.69,
+      1.62,
+      1.21,
+      0.99,
+      1.08,
+      1.02,
+      1.27
     ],
     "latency_ms": [
       5265,
@@ -136,13 +136,13 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 19885,
-      "low_liq": 535439,
-      "chg_m5_band": 34076,
-      "low_buy_ratio": 19455,
+      "low_liq": 535816,
+      "chg_m5_band": 34109,
+      "low_buy_ratio": 19527,
       "low_mcap": 3534,
       "chg_h1_band": 6421,
-      "parabolic_top": 1421,
-      "low_m5_vol": 2189,
+      "parabolic_top": 1423,
+      "low_m5_vol": 2191,
       "low_h1_vol": 119
     }
   },
@@ -171,6 +171,38 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-29T17:10:42Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 308s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-29T17:05:34Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 1215623, strategy=v3-2026-12-20-asymmetric)"
+    },
+    {
+      "ts": "2026-12-29T17:05:31Z",
+      "level": "INFO",
+      "action": "BOT_STOP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Bot stopped cleanly"
+    },
+    {
+      "ts": "2026-12-29T17:05:30Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 187s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-29T16:54:57Z",
       "level": "WARN",
@@ -298,38 +330,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "Paper memecoin bot started (PID 1200392, strategy=v3-2026-12-20-asymmetric)"
-    },
-    {
-      "ts": "2026-12-29T16:07:55Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
-    },
-    {
-      "ts": "2026-12-29T16:07:54Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 581s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-29T16:07:54Z",
-      "level": "INFO",
-      "action": "REJECT[gate1_authority]",
-      "symbol": "造浪",
-      "mint": "0xca5200000000000000000072d6bfed53c0c07777",
-      "note": "score=72 | Contract not verified/open source"
-    },
-    {
-      "ts": "2026-12-29T15:56:10Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 784s gap (process frozen or blocked)"
     }
   ],
   "entries": [
