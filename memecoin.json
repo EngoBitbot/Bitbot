@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-29T16:27:48Z",
+  "updated_at": "2026-12-29T16:35:15Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 258.85,
+  "uptime_hours": 258.97,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,14 +18,14 @@
     "total_pnl_pct": -31.43
   },
   "stats": {
-    "cycles": 46443,
+    "cycles": 46469,
     "trade_count": 146,
     "open_count": 0,
     "closed_count": 146,
     "green_count": 42,
     "red_count": 104,
     "win_rate_pct": 28.8,
-    "coins_scanned": 2932241,
+    "coins_scanned": 2933612,
     "coins_signaled": 1268,
     "coins_rejected": 1158,
     "rejects_by_gate": {
@@ -38,9 +38,9 @@
       "gate7_freshness": 57
     },
     "chain_scanned": {
-      "solana": 2280155,
-      "base": 245285,
-      "bsc": 352281
+      "solana": 2281188,
+      "base": 245423,
+      "bsc": 352481
     },
     "chain_prefilter_pass": {
       "bsc": 285,
@@ -48,39 +48,39 @@
     },
     "evm_last_cycle_sec": {
       "bsc": 0.35,
-      "base": 0.47
+      "base": 0.43
     },
     "cycle_sec_recent": [
-      0.99,
-      1.22,
-      1.13,
-      0.95,
-      0.97,
-      1.42,
-      7.41,
-      1.1,
-      1.1,
-      1.01,
-      0.97,
-      1.2,
-      1.06,
-      0.98,
-      1.4,
-      0.96,
-      0.95,
-      0.95,
-      1.01,
-      1.15,
-      1.22,
-      0.97,
-      1.03,
-      0.98,
-      1.01,
-      1.05,
       1.1,
       1.0,
       1.01,
-      0.95
+      0.95,
+      1.02,
+      2.16,
+      1.88,
+      1.75,
+      1.83,
+      1.76,
+      1.59,
+      2.01,
+      1.62,
+      1.81,
+      1.21,
+      1.13,
+      0.98,
+      1.0,
+      1.12,
+      1.14,
+      1.47,
+      0.98,
+      1.16,
+      1.13,
+      1.07,
+      1.02,
+      1.24,
+      1.06,
+      1.09,
+      1.03
     ],
     "latency_ms": [
       5265,
@@ -136,11 +136,11 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 19877,
-      "low_liq": 533312,
-      "chg_m5_band": 33823,
-      "low_buy_ratio": 19167,
+      "low_liq": 533723,
+      "chg_m5_band": 33887,
+      "low_buy_ratio": 19208,
       "low_mcap": 3534,
-      "chg_h1_band": 6375,
+      "chg_h1_band": 6384,
       "parabolic_top": 1421,
       "low_m5_vol": 2189,
       "low_h1_vol": 119
@@ -171,6 +171,30 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-29T16:33:10Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 1205912, strategy=v3-2026-12-20-asymmetric)"
+    },
+    {
+      "ts": "2026-12-29T16:33:07Z",
+      "level": "INFO",
+      "action": "BOT_STOP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Bot stopped cleanly"
+    },
+    {
+      "ts": "2026-12-29T16:33:07Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 320s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-29T16:25:44Z",
       "level": "WARN",
@@ -306,30 +330,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 68s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-29T15:28:12Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 447s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-29T15:20:45Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 91s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-29T15:16:53Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 816s gap (process frozen or blocked)"
     }
   ],
   "entries": [
