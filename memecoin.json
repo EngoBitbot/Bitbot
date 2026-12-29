@@ -3,9 +3,9 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-29T23:26:27Z",
+  "updated_at": "2026-12-29T23:41:24Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 265.82,
+  "uptime_hours": 266.07,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
@@ -18,69 +18,69 @@
     "total_pnl_pct": -31.37
   },
   "stats": {
-    "cycles": 47735,
+    "cycles": 47775,
     "trade_count": 147,
     "open_count": 0,
     "closed_count": 147,
     "green_count": 43,
     "red_count": 104,
     "win_rate_pct": 29.3,
-    "coins_scanned": 3005557,
-    "coins_signaled": 1279,
-    "coins_rejected": 1168,
+    "coins_scanned": 3008233,
+    "coins_signaled": 1280,
+    "coins_rejected": 1169,
     "rejects_by_gate": {
       "gate1_authority": 52,
       "gate2_sell_sim": 251,
       "gate3_liquidity": 228,
       "gate4_holders": 304,
       "gate5_creator": 43,
-      "gate6_chase_impact": 233,
+      "gate6_chase_impact": 234,
       "gate7_freshness": 57
     },
     "chain_scanned": {
-      "solana": 2336776,
-      "base": 252024,
-      "bsc": 362237
+      "solana": 2338890,
+      "base": 252271,
+      "bsc": 362552
     },
     "chain_prefilter_pass": {
       "bsc": 287,
       "base": 233
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.52,
-      "base": 0.33
+      "bsc": 0.33,
+      "base": 0.34
     },
     "cycle_sec_recent": [
-      2.23,
-      2.2,
-      2.45,
-      3.13,
-      1.1,
-      0.95,
-      1.1,
-      1.09,
-      1.07,
-      0.95,
-      1.02,
-      0.96,
-      1.19,
-      1.04,
-      1.07,
-      1.06,
-      0.94,
-      1.14,
-      1.17,
-      1.2,
-      0.94,
-      1.1,
-      1.03,
-      1.09,
-      1.01,
-      1.01,
       0.99,
-      1.38,
+      1.23,
+      1.02,
+      0.9,
+      1.22,
+      0.96,
       0.97,
-      1.11
+      1.18,
+      0.98,
+      0.97,
+      0.97,
+      1.14,
+      0.95,
+      1.4,
+      0.95,
+      9.77,
+      1.39,
+      1.18,
+      1.11,
+      1.51,
+      0.93,
+      0.95,
+      1.36,
+      0.93,
+      1.03,
+      1.27,
+      1.14,
+      0.94,
+      1.08,
+      0.99
     ],
     "latency_ms": [
       4534,
@@ -135,14 +135,14 @@
       4698
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 20525,
-      "low_liq": 551752,
-      "chg_m5_band": 35499,
-      "low_buy_ratio": 21349,
+      "low_m5_buys": 20529,
+      "low_liq": 552474,
+      "chg_m5_band": 35573,
+      "low_buy_ratio": 21404,
       "low_mcap": 3550,
-      "chg_h1_band": 6790,
-      "parabolic_top": 1484,
-      "low_m5_vol": 2268,
+      "chg_h1_band": 6795,
+      "parabolic_top": 1485,
+      "low_m5_vol": 2293,
       "low_h1_vol": 130
     }
   },
@@ -171,6 +171,22 @@
   "lead_position": null,
   "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-29T23:40:07Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 641s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-29T23:40:06Z",
+      "level": "INFO",
+      "action": "REJECT[gate6_chase_impact]",
+      "symbol": "Max",
+      "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
+      "note": "score=87 | Chased +22.73% vs signal price (limit <=+2.5%)"
+    },
     {
       "ts": "2026-12-29T23:24:09Z",
       "level": "WARN",
@@ -314,22 +330,6 @@
       "symbol": "QZEC",
       "mint": "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump",
       "note": "score=76 | Real top-10 holders = 31.44% (limit <25%)"
-    },
-    {
-      "ts": "2026-12-29T22:30:41Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 335s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-29T22:30:38Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 1276365, strategy=v3-2026-12-20-asymmetric)"
     }
   ],
   "entries": [
