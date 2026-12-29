@@ -3,29 +3,29 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-29T23:15:32Z",
+  "updated_at": "2026-12-29T23:26:27Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 265.64,
+  "uptime_hours": 265.82,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 680.9571,
-    "open_value_usd": 6.6592,
-    "equity_usd": 687.6163,
-    "realized_pnl_usd": -314.0029,
-    "unrealized_pnl_usd": 1.6192,
-    "total_pnl_usd": -312.3837,
-    "total_pnl_pct": -31.24
+    "cash_usd": 686.3466,
+    "open_value_usd": 0,
+    "equity_usd": 686.3466,
+    "realized_pnl_usd": -313.6534,
+    "unrealized_pnl_usd": 0,
+    "total_pnl_usd": -313.6534,
+    "total_pnl_pct": -31.37
   },
   "stats": {
-    "cycles": 47696,
+    "cycles": 47735,
     "trade_count": 147,
-    "open_count": 1,
-    "closed_count": 146,
-    "green_count": 42,
+    "open_count": 0,
+    "closed_count": 147,
+    "green_count": 43,
     "red_count": 104,
-    "win_rate_pct": 28.8,
-    "coins_scanned": 3003079,
+    "win_rate_pct": 29.3,
+    "coins_scanned": 3005557,
     "coins_signaled": 1279,
     "coins_rejected": 1168,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 57
     },
     "chain_scanned": {
-      "solana": 2334767,
-      "base": 251818,
-      "bsc": 361974
+      "solana": 2336776,
+      "base": 252024,
+      "bsc": 362237
     },
     "chain_prefilter_pass": {
       "bsc": 287,
       "base": 233
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.35,
-      "base": 0.46
+      "bsc": 0.52,
+      "base": 0.33
     },
     "cycle_sec_recent": [
-      2.18,
-      2.42,
+      2.23,
+      2.2,
       2.45,
-      2.54,
-      2.46,
-      2.49,
-      2.34,
-      2.65,
-      2.38,
-      2.18,
-      2.64,
-      2.29,
-      2.54,
-      2.72,
-      2.44,
-      2.09,
-      2.22,
-      2.5,
-      2.65,
-      2.59,
-      2.46,
-      2.13,
-      2.56,
-      2.31,
-      2.55,
-      2.69,
-      4.71,
-      2.38,
-      2.51,
-      2.42
+      3.13,
+      1.1,
+      0.95,
+      1.1,
+      1.09,
+      1.07,
+      0.95,
+      1.02,
+      0.96,
+      1.19,
+      1.04,
+      1.07,
+      1.06,
+      0.94,
+      1.14,
+      1.17,
+      1.2,
+      0.94,
+      1.1,
+      1.03,
+      1.09,
+      1.01,
+      1.01,
+      0.99,
+      1.38,
+      0.97,
+      1.11
     ],
     "latency_ms": [
       4534,
@@ -135,11 +135,11 @@
       4698
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 20515,
-      "low_liq": 551060,
-      "chg_m5_band": 35432,
-      "low_buy_ratio": 21271,
-      "low_mcap": 3534,
+      "low_m5_buys": 20525,
+      "low_liq": 551752,
+      "chg_m5_band": 35499,
+      "low_buy_ratio": 21349,
+      "low_mcap": 3550,
       "chg_h1_band": 6790,
       "parabolic_top": 1484,
       "low_m5_vol": 2268,
@@ -147,20 +147,20 @@
     }
   },
   "signal_panel": {
-    "symbol": "2027",
-    "score": 81,
+    "symbol": "Warte auf Signal",
+    "score": 0,
     "dev_wallet": {
-      "meter_pct": 72,
-      "flat": true,
-      "label": "0-Bag (kein Dump)"
+      "meter_pct": 0,
+      "flat": false,
+      "label": "Keine offene Position"
     },
     "whales": {
-      "meter_pct": 49,
-      "label": "Top-10: 23.3% (<25%)"
+      "meter_pct": 0,
+      "label": "–"
     },
     "insiders": {
-      "meter_pct": 90,
-      "label": "Kein Cluster erkannt"
+      "meter_pct": 0,
+      "label": "–"
     },
     "kols": {
       "meter_pct": 15,
@@ -168,57 +168,33 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": {
-    "mint": "GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
-    "symbol": "2027",
-    "name": "Official 2027 coin",
-    "pair_url": "https://dexscreener.com/solana/g9shs1uvujr2vhwg16nharpmv1hsxmcf9f2jn2zdbgde",
-    "market_cap_usd": 611159.0,
-    "volume_h1_usd": 187789.02,
-    "liquidity_usd": 51960.54,
-    "holders": 8828,
-    "entry_price_usd": 0.0004615952423819081,
-    "last_price_usd": 0.0006098950323342664,
-    "pnl_usd": 1.9409,
-    "pnl_pct": 32.13,
-    "dev_flat": true,
-    "signal_score": 81,
-    "tp_stage": 1,
-    "stop_price_usd": 0.0005001139265140985,
-    "chain": "solana",
-    "chain_label": "SOL",
-    "explorer_url": "https://solscan.io/token/GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
-    "dexscreener_url": "https://dexscreener.com/solana/GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump"
-  },
-  "open_positions": [
-    {
-      "trade_id": "P-0147",
-      "mint": "GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
-      "symbol": "2027",
-      "name": "Official 2027 coin",
-      "pair_url": "https://dexscreener.com/solana/g9shs1uvujr2vhwg16nharpmv1hsxmcf9f2jn2zdbgde",
-      "entry_usd": 10.08,
-      "current_value_usd": 6.6592,
-      "entry_price_usd": 0.0004615952423819081,
-      "last_price_usd": 0.0006098950323342664,
-      "stop_price_usd": 0.0005001139265140985,
-      "pnl_usd": 1.9409,
-      "pnl_pct": 32.13,
-      "tp_stage": 1,
-      "signal_score": 81,
-      "dev_flat": true,
-      "top10_pct": 23.28,
-      "market_cap_usd": 611159.0,
-      "volume_h1_usd": 187789.02,
-      "liquidity_usd": 51960.54,
-      "holders": 8828,
-      "chain": "solana",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
-      "dexscreener_url": "https://dexscreener.com/solana/GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump"
-    }
-  ],
+  "lead_position": null,
+  "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-29T23:24:09Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 370s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-29T23:24:07Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "2027",
+      "mint": "GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
+      "note": "P-0147 TRAILING_STOP (+6.9%) | exit=$5.39 | total PnL=$+0.67 (+6.7%)"
+    },
+    {
+      "ts": "2026-12-29T23:17:59Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 94s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-29T23:14:02Z",
       "level": "WARN",
@@ -354,30 +330,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "Paper memecoin bot started (PID 1276365, strategy=v3-2026-12-20-asymmetric)"
-    },
-    {
-      "ts": "2026-12-29T22:25:06Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
-    },
-    {
-      "ts": "2026-12-29T22:25:06Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 137s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-29T22:22:07Z",
-      "level": "INFO",
-      "action": "LATENCY",
-      "symbol": "2027",
-      "mint": "GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
-      "note": "P-0147 signal->fill 4698 ms (solana)"
     }
   ],
   "entries": [
@@ -393,10 +345,12 @@
       "price_usd": 0.0004615952423819081,
       "signal_score": 81,
       "gate5_note": "no_history_halved_50pct",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0,
+      "status": "WIN",
+      "pnl_usd": 0.6712,
+      "pnl_pct": 6.66,
       "signal_to_fill_ms": 4698,
+      "exit_reason": "TRAILING_STOP (+6.9%)",
+      "closed_at": "2026-12-29T23:24:07Z",
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
       "dexscreener_url": "https://dexscreener.com/solana/GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump"
