@@ -3,29 +3,29 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-30T07:06:59Z",
+  "updated_at": "2026-12-30T07:20:55Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 273.5,
+  "uptime_hours": 273.73,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 667.788,
-    "open_value_usd": 19.3544,
-    "equity_usd": 687.1424,
-    "realized_pnl_usd": -312.132,
-    "unrealized_pnl_usd": -0.7256,
-    "total_pnl_usd": -312.8576,
-    "total_pnl_pct": -31.29
+    "cash_usd": 684.0316,
+    "open_value_usd": 0,
+    "equity_usd": 684.0316,
+    "realized_pnl_usd": -315.9684,
+    "unrealized_pnl_usd": 0,
+    "total_pnl_usd": -315.9684,
+    "total_pnl_pct": -31.6
   },
   "stats": {
-    "cycles": 48965,
+    "cycles": 49013,
     "trade_count": 149,
-    "open_count": 1,
-    "closed_count": 148,
+    "open_count": 0,
+    "closed_count": 149,
     "green_count": 44,
-    "red_count": 104,
-    "win_rate_pct": 29.7,
-    "coins_scanned": 3084136,
+    "red_count": 105,
+    "win_rate_pct": 29.5,
+    "coins_scanned": 3087119,
     "coins_signaled": 1290,
     "coins_rejected": 1178,
     "rejects_by_gate": {
@@ -38,49 +38,49 @@
       "gate7_freshness": 58
     },
     "chain_scanned": {
-      "solana": 2399270,
-      "base": 258861,
-      "bsc": 371485
+      "solana": 2401629,
+      "base": 259108,
+      "bsc": 371862
     },
     "chain_prefilter_pass": {
       "bsc": 287,
       "base": 235
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.54,
-      "base": 0.33
+      "bsc": 0.34,
+      "base": 0.44
     },
     "cycle_sec_recent": [
-      1.04,
-      1.66,
-      1.2,
-      1.14,
+      3.1,
+      3.07,
+      2.83,
+      2.11,
+      2.26,
+      2.64,
+      2.51,
+      4.66,
+      3.86,
+      2.65,
+      2.56,
+      1.64,
+      1.39,
+      1.24,
       1.45,
-      2.8,
+      1.24,
+      1.43,
+      1.3,
+      1.44,
+      1.3,
+      1.54,
       1.15,
-      1.5,
-      1.21,
-      2.81,
-      1.18,
-      1.06,
-      1.4,
-      1.14,
       0.99,
-      1.15,
-      1.18,
-      1.2,
-      1.21,
-      1.13,
-      1.01,
-      1.38,
-      7.55,
-      2.69,
-      2.76,
-      2.88,
-      2.4,
-      3.55,
-      2.21,
-      2.63
+      1.16,
+      2.43,
+      1.26,
+      1.63,
+      1.64,
+      1.44,
+      1.16
     ],
     "latency_ms": [
       4761,
@@ -136,7 +136,7 @@
     ],
     "pre_reject_reasons": {
       "low_m5_buys": 21114,
-      "low_liq": 574609,
+      "low_liq": 575503,
       "chg_m5_band": 36172,
       "low_buy_ratio": 22672,
       "low_mcap": 3768,
@@ -147,20 +147,20 @@
     }
   },
   "signal_panel": {
-    "symbol": "AINN",
-    "score": 80,
+    "symbol": "Warte auf Signal",
+    "score": 0,
     "dev_wallet": {
-      "meter_pct": 100,
-      "flat": true,
-      "label": "Hält (Flat)"
+      "meter_pct": 0,
+      "flat": false,
+      "label": "Keine offene Position"
     },
     "whales": {
-      "meter_pct": 67,
-      "label": "Top-10: 15.0% (<25%)"
+      "meter_pct": 0,
+      "label": "–"
     },
     "insiders": {
-      "meter_pct": 90,
-      "label": "Kein Cluster erkannt"
+      "meter_pct": 0,
+      "label": "–"
     },
     "kols": {
       "meter_pct": 15,
@@ -168,57 +168,65 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": {
-    "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-    "symbol": "AINN",
-    "name": "AI News Network",
-    "pair_url": "https://dexscreener.com/solana/8hqmhw8ragq9dfkqgjvr7qtr9wgaug5mazyw3963phl8",
-    "market_cap_usd": 571203.0,
-    "volume_h1_usd": 341047.07,
-    "liquidity_usd": 54378.19,
-    "holders": 6347,
-    "entry_price_usd": 0.0006007605264337806,
-    "last_price_usd": 0.0005790514331303708,
-    "pnl_usd": -0.7256,
-    "pnl_pct": -3.61,
-    "dev_flat": true,
-    "signal_score": 80,
-    "tp_stage": 0,
-    "stop_price_usd": 0.0005106464474687135,
-    "chain": "solana",
-    "chain_label": "SOL",
-    "explorer_url": "https://solscan.io/token/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-    "dexscreener_url": "https://dexscreener.com/solana/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump"
-  },
-  "open_positions": [
-    {
-      "trade_id": "P-0149",
-      "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "symbol": "AINN",
-      "name": "AI News Network",
-      "pair_url": "https://dexscreener.com/solana/8hqmhw8ragq9dfkqgjvr7qtr9wgaug5mazyw3963phl8",
-      "entry_usd": 20.08,
-      "current_value_usd": 19.3544,
-      "entry_price_usd": 0.0006007605264337806,
-      "last_price_usd": 0.0005790514331303708,
-      "stop_price_usd": 0.0005106464474687135,
-      "pnl_usd": -0.7256,
-      "pnl_pct": -3.61,
-      "tp_stage": 0,
-      "signal_score": 80,
-      "dev_flat": true,
-      "top10_pct": 15.03,
-      "market_cap_usd": 571203.0,
-      "volume_h1_usd": 341047.07,
-      "liquidity_usd": 54378.19,
-      "holders": 6347,
-      "chain": "solana",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "dexscreener_url": "https://dexscreener.com/solana/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump"
-    }
-  ],
+  "lead_position": null,
+  "open_positions": [],
   "recent_logs": [
+    {
+      "ts": "2026-12-30T07:19:15Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 96s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-30T07:19:14Z",
+      "level": "INFO",
+      "action": "BOT_START",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Paper memecoin bot started (PID 1368306, strategy=v3-2026-12-20-asymmetric)"
+    },
+    {
+      "ts": "2026-12-30T07:17:39Z",
+      "level": "INFO",
+      "action": "BOT_STOP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "Bot stopped cleanly"
+    },
+    {
+      "ts": "2026-12-30T07:17:39Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 130s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-30T07:17:38Z",
+      "level": "EXIT",
+      "action": "PAPER_SELL",
+      "symbol": "AINN",
+      "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+      "note": "P-0149 STOP_LOSS (-19.1%) | exit=$16.24 | total PnL=$-3.84 (-19.1%)"
+    },
+    {
+      "ts": "2026-12-30T07:13:15Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 277s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-30T07:08:37Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 99s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-30T07:06:17Z",
       "level": "INFO",
@@ -322,62 +330,6 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 717s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-30T06:02:28Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 92s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-30T05:58:56Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 352s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-30T05:53:04Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 100s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-30T05:49:11Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 313s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-30T05:43:58Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 92s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-30T05:40:34Z",
-      "level": "INFO",
-      "action": "BOT_START",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Paper memecoin bot started (PID 1352001, strategy=v3-2026-12-20-asymmetric)"
-    },
-    {
-      "ts": "2026-12-30T05:40:32Z",
-      "level": "INFO",
-      "action": "BOT_STOP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "Bot stopped cleanly"
     }
   ],
   "entries": [
@@ -393,10 +345,12 @@
       "price_usd": 0.0006007605264337806,
       "signal_score": 80,
       "gate5_note": "clean",
-      "status": "OPEN",
-      "pnl_usd": 0.0,
-      "pnl_pct": 0.0,
+      "status": "LOSS",
+      "pnl_usd": -3.8364,
+      "pnl_pct": -19.11,
       "signal_to_fill_ms": 6207,
+      "exit_reason": "STOP_LOSS (-19.1%)",
+      "closed_at": "2026-12-30T07:17:38Z",
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
       "dexscreener_url": "https://dexscreener.com/solana/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump"
