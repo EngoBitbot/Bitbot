@@ -3,30 +3,30 @@
   "badge": "PAPER / Spielgeld",
   "strategy_version": "v3-2026-12-20-asymmetric",
   "strategy_updated_at": "2026-12-20T10:47:43Z",
-  "updated_at": "2026-12-30T01:05:33Z",
+  "updated_at": "2026-12-30T01:17:38Z",
   "started_at": "2026-12-18T21:36:57Z",
-  "uptime_hours": 267.48,
+  "uptime_hours": 267.68,
   "bot_status": "running",
   "wallet": {
     "start_usd": 1000.0,
-    "cash_usd": 686.3466,
-    "open_value_usd": 0,
-    "equity_usd": 686.3466,
+    "cash_usd": 676.2666,
+    "open_value_usd": 11.1214,
+    "equity_usd": 687.388,
     "realized_pnl_usd": -313.6534,
-    "unrealized_pnl_usd": 0,
-    "total_pnl_usd": -313.6534,
-    "total_pnl_pct": -31.37
+    "unrealized_pnl_usd": 1.0414,
+    "total_pnl_usd": -312.612,
+    "total_pnl_pct": -31.26
   },
   "stats": {
-    "cycles": 47992,
-    "trade_count": 147,
-    "open_count": 0,
+    "cycles": 48031,
+    "trade_count": 148,
+    "open_count": 1,
     "closed_count": 147,
     "green_count": 43,
     "red_count": 104,
     "win_rate_pct": 29.3,
-    "coins_scanned": 3021955,
-    "coins_signaled": 1281,
+    "coins_scanned": 3024319,
+    "coins_signaled": 1282,
     "coins_rejected": 1170,
     "rejects_by_gate": {
       "gate1_authority": 52,
@@ -38,52 +38,51 @@
       "gate7_freshness": 57
     },
     "chain_scanned": {
-      "solana": 2349845,
-      "base": 253397,
-      "bsc": 364193
+      "solana": 2351714,
+      "base": 253598,
+      "bsc": 364487
     },
     "chain_prefilter_pass": {
       "bsc": 287,
       "base": 233
     },
     "evm_last_cycle_sec": {
-      "bsc": 0.45,
-      "base": 0.33
+      "bsc": 0.4,
+      "base": 0.47
     },
     "cycle_sec_recent": [
-      1.11,
-      1.3,
       1.19,
+      0.99,
+      1.03,
+      1.16,
       1.33,
-      1.32,
-      1.0,
+      1.5,
       0.98,
-      1.06,
-      0.97,
-      0.99,
-      1.33,
-      0.96,
-      1.02,
-      0.97,
-      0.96,
-      1.48,
-      90.96,
-      7.36,
-      1.34,
-      1.34,
-      0.99,
-      1.22,
-      1.23,
+      1.04,
+      1.3,
+      1.16,
+      0.95,
+      0.95,
+      1.11,
       0.94,
-      1.05,
-      1.18,
-      0.98,
-      1.15,
-      0.96,
-      1.12
+      5.21,
+      2.17,
+      2.24,
+      2.39,
+      2.12,
+      2.19,
+      2.27,
+      2.25,
+      2.21,
+      2.28,
+      2.26,
+      2.38,
+      3.23,
+      2.19,
+      2.73,
+      2.29
     ],
     "latency_ms": [
-      4534,
       4525,
       4761,
       4617,
@@ -132,35 +131,36 @@
       4677,
       6467,
       4090,
-      4698
+      4698,
+      4062
     ],
     "pre_reject_reasons": {
-      "low_m5_buys": 20529,
-      "low_liq": 556736,
-      "chg_m5_band": 35868,
-      "low_buy_ratio": 21597,
+      "low_m5_buys": 20554,
+      "low_liq": 557489,
+      "chg_m5_band": 35890,
+      "low_buy_ratio": 21636,
       "low_mcap": 3550,
-      "chg_h1_band": 6908,
+      "chg_h1_band": 6921,
       "parabolic_top": 1492,
-      "low_m5_vol": 2294,
+      "low_m5_vol": 2295,
       "low_h1_vol": 130
     }
   },
   "signal_panel": {
-    "symbol": "Warte auf Signal",
-    "score": 0,
+    "symbol": "AI",
+    "score": 66,
     "dev_wallet": {
-      "meter_pct": 0,
-      "flat": false,
-      "label": "Keine offene Position"
+      "meter_pct": 72,
+      "flat": true,
+      "label": "0-Bag (kein Dump)"
     },
     "whales": {
-      "meter_pct": 0,
-      "label": "–"
+      "meter_pct": 47,
+      "label": "Top-10: 24.2% (<25%)"
     },
     "insiders": {
-      "meter_pct": 0,
-      "label": "–"
+      "meter_pct": 90,
+      "label": "Kein Cluster erkannt"
     },
     "kols": {
       "meter_pct": 15,
@@ -168,9 +168,89 @@
       "label": "Liste leer (keine Gratis-Live-API)"
     }
   },
-  "lead_position": null,
-  "open_positions": [],
+  "lead_position": {
+    "mint": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+    "symbol": "AI",
+    "name": "Alien Inu ",
+    "pair_url": "https://dexscreener.com/solana/aifmhg7v2vbpwm5ggsv5pkgeyjhzqnydw9pnrubiaavc",
+    "market_cap_usd": 86997.0,
+    "volume_h1_usd": 165142.77,
+    "liquidity_usd": 24931.31,
+    "holders": 2946,
+    "entry_price_usd": 9.419870177685116e-05,
+    "last_price_usd": 0.00010393045273543935,
+    "pnl_usd": 1.0414,
+    "pnl_pct": 10.33,
+    "dev_flat": true,
+    "signal_score": 66,
+    "tp_stage": 0,
+    "stop_price_usd": 8.006889651032348e-05,
+    "chain": "solana",
+    "chain_label": "SOL",
+    "explorer_url": "https://solscan.io/token/BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+    "dexscreener_url": "https://dexscreener.com/solana/BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump"
+  },
+  "open_positions": [
+    {
+      "trade_id": "P-0148",
+      "mint": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+      "symbol": "AI",
+      "name": "Alien Inu ",
+      "pair_url": "https://dexscreener.com/solana/aifmhg7v2vbpwm5ggsv5pkgeyjhzqnydw9pnrubiaavc",
+      "entry_usd": 10.08,
+      "current_value_usd": 11.1214,
+      "entry_price_usd": 9.419870177685116e-05,
+      "last_price_usd": 0.00010393045273543935,
+      "stop_price_usd": 8.006889651032348e-05,
+      "pnl_usd": 1.0414,
+      "pnl_pct": 10.33,
+      "tp_stage": 0,
+      "signal_score": 66,
+      "dev_flat": true,
+      "top10_pct": 24.18,
+      "market_cap_usd": 86997.0,
+      "volume_h1_usd": 165142.77,
+      "liquidity_usd": 24931.31,
+      "holders": 2946,
+      "chain": "solana",
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+      "dexscreener_url": "https://dexscreener.com/solana/BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump"
+    }
+  ],
   "recent_logs": [
+    {
+      "ts": "2026-12-30T01:16:14Z",
+      "level": "INFO",
+      "action": "LATENCY",
+      "symbol": "AI",
+      "mint": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+      "note": "P-0148 signal->fill 4062 ms (solana)"
+    },
+    {
+      "ts": "2026-12-30T01:16:14Z",
+      "level": "BUY",
+      "action": "PAPER_BUY",
+      "symbol": "AI",
+      "mint": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+      "note": "P-0148 $10.00 @ $0.00009420 | score=66 | no_history_halved_50pct | top10=24.18%"
+    },
+    {
+      "ts": "2026-12-30T01:15:23Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 433s gap (process frozen or blocked)"
+    },
+    {
+      "ts": "2026-12-30T01:08:10Z",
+      "level": "WARN",
+      "action": "MAIN_LOOP_GAP",
+      "symbol": "SYS",
+      "mint": "000000",
+      "note": "main loop resumed after 94s gap (process frozen or blocked)"
+    },
     {
       "ts": "2026-12-30T01:04:26Z",
       "level": "WARN",
@@ -298,41 +378,29 @@
       "symbol": "SYS",
       "mint": "000000",
       "note": "main loop resumed after 192s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-29T23:44:00Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 93s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-29T23:40:07Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 641s gap (process frozen or blocked)"
-    },
-    {
-      "ts": "2026-12-29T23:40:06Z",
-      "level": "INFO",
-      "action": "REJECT[gate6_chase_impact]",
-      "symbol": "Max",
-      "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
-      "note": "score=87 | Chased +22.73% vs signal price (limit <=+2.5%)"
-    },
-    {
-      "ts": "2026-12-29T23:24:09Z",
-      "level": "WARN",
-      "action": "MAIN_LOOP_GAP",
-      "symbol": "SYS",
-      "mint": "000000",
-      "note": "main loop resumed after 370s gap (process frozen or blocked)"
     }
   ],
   "entries": [
+    {
+      "trade_id": "P-0148",
+      "strategy_version": "v3-2026-12-20-asymmetric",
+      "chain": "solana",
+      "ts": "2026-12-30T01:16:14Z",
+      "mint": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+      "symbol": "AI",
+      "action": "BUY",
+      "usd": 10.08,
+      "price_usd": 9.419870177685116e-05,
+      "signal_score": 66,
+      "gate5_note": "no_history_halved_50pct",
+      "status": "OPEN",
+      "pnl_usd": 0.0,
+      "pnl_pct": 0.0,
+      "signal_to_fill_ms": 4062,
+      "chain_label": "SOL",
+      "explorer_url": "https://solscan.io/token/BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+      "dexscreener_url": "https://dexscreener.com/solana/BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump"
+    },
     {
       "trade_id": "P-0147",
       "strategy_version": "v3-2026-12-20-asymmetric",
@@ -970,28 +1038,6 @@
       "chain_label": "SOL",
       "explorer_url": "https://solscan.io/token/6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump",
       "dexscreener_url": "https://dexscreener.com/solana/6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump"
-    },
-    {
-      "trade_id": "P-0118",
-      "strategy_version": "v3-2026-12-20-asymmetric",
-      "chain": "solana",
-      "ts": "2026-12-22T15:08:35Z",
-      "mint": "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
-      "symbol": "KESTREL",
-      "action": "BUY",
-      "usd": 10.08,
-      "price_usd": 0.00017161870992501912,
-      "signal_score": 72,
-      "gate5_note": "no_history_halved_50pct",
-      "status": "LOSS",
-      "pnl_usd": -1.5507,
-      "pnl_pct": -15.38,
-      "signal_to_fill_ms": 1613,
-      "exit_reason": "STOP_LOSS (-15.4%)",
-      "closed_at": "2026-12-22T15:48:50Z",
-      "chain_label": "SOL",
-      "explorer_url": "https://solscan.io/token/G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
-      "dexscreener_url": "https://dexscreener.com/solana/G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump"
     }
   ],
   "audit": {
